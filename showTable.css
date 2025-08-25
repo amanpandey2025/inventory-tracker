@@ -1,0 +1,44 @@
+/* showTable.css: Styles for the Show Table page and DataTable */
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+h1 {
+  margin-bottom: 10px;
+}
+
+#filters {
+  margin: 10px 0;
+}
+
+#summary {
+  margin: 10px 0;
+  font-weight: bold;
+}
+
+#backButton {
+  margin-bottom: 10px;
+}
+
+/* DataTable styles for a clean, spreadsheet-like look */
+table.dataTable {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table.dataTable th, table.dataTable td {
+  padding: 8px 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+table.dataTable th {
+  background-color: #f4f4f4;
+}
+
+table.dataTable tr:nth-child(even) td {
+  background-color: #fafafa;
+}
+

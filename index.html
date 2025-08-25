@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tata Steel Inventory Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- CSS -->
+<link rel="stylesheet" href="style.css" />
+<link rel="stylesheet" href="showTables.html">
+
+<!-- JS -->
+<script src="script.js" defer></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <!-- Add logo image -->
+      <img src="logo.png" alt="Tata Steel Logo" height="80">
+    </div>
+    <h1>TATA STEEL</h1>
+    <p>Real Time Inventory Tracker</p>
+  </header>
+
+  <main>
+    <section id="homePage" class="page">
+      <div class="search-box">
+        <input id="coilInput" placeholder="Enter Coil Number" />
+        <button onclick="searchCoil()">Search</button>
+      </div>
+
+      <div class="button-grid">
+        <button onclick="loadProducts()">📦 View Products</button>
+        <button onclick="loadCoils()">🌀 View Coils</button>
+        <button onclick="loadCustomers()">👤 View Customers</button>
+        <button onclick="loadMaterials()">🧾 View Materials</button>
+        <button onclick="loadOnlyMasterData()">📘 Master Data</button>
+        <button onclick="loadFullData()">🔄 Full Combined Data</button>
+        <button onclick="showPage('summaryPage')">📊 Show Summary</button>
+        <button onclick="window.location.href='showTables.html'">📁 Show Tables</button>
+
+      </div>
+
+      <div class="filter-bar">
+        <input id="filterYear" placeholder="Enter Year e.g. 2024" />
+        <input id="excludeTDC" placeholder="Exclude TDCs (comma separated)" />
+        <button onclick="applyFilters()">Apply Filters</button>
+      </div>
+
+      <div id="coilDetails"></div>
+    </section>
+
+    <section id="summaryPage" class="page hidden">
+      <button onclick="showPage('homePage')" class="backBtn">⬅ Back</button>
+      <h2>📊 Inventory Summary</h2>
+      <div class="chart-container">
+        <canvas id="productChart" height="200"></canvas>
+      </div>
+      <div class="chart-container">
+        <canvas id="weightChart" height="200"></canvas>
+      </div>
+      <div class="chart-container">
+        <canvas id="customerChart" height="200"></canvas>
+      </div>
+      <div id="summaryTableContainer" style="margin-top: 20px;"></div>
+      
+
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 Tata Steel - Inventory Management System
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

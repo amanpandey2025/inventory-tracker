@@ -1,0 +1,8102 @@
+ [
+ {
+   "Material Code": [
+      1000000,
+      6461591
+   ],
+   "Material Description": "CRCA COIL TSBH62 LG02 0.9X101",
+   "Product Code": [
+      "P6153",
+      "C01"
+   ],
+   "Product Name": "Copper Sheet Type B",
+   "Coil Number": "K919486547",
+   "Mother Coil Number": "K666729571",
+   "Coil Weight": 1.936,
+   "Coil Age": 851,
+   "Actual Width": 82,
+   "Actual Thickness": 0.85,
+   "Actual Length": 2557.2,
+   "Quality": "TSBH62",
+   "TDC": "HPL3",
+   "Order Date": "1/3/2025",
+   "Customer Code": [
+      739000,
+      100000,
+      "Harris-Bennett"
+   ]
+},
+ {
+   "Material Code": [
+      1000001,
+      8151645
+   ],
+   "Material Description": "CRCA COIL TSB67S HPL3 1.15X477",
+   "Product Code": [
+      "P2995",
+      "B18"
+   ],
+   "Product Name": "Aluminum Sheet Type C",
+   "Coil Number": "K520730614",
+   "Mother Coil Number": "K978213006",
+   "Coil Weight": 3.797,
+   "Coil Age": 261,
+   "Actual Width": 82,
+   "Actual Thickness": 0.83,
+   "Actual Length": 687.7,
+   "Quality": "TSBH62",
+   "TDC": "E67S",
+   "Order Date": "7/23/2024",
+   "Customer Code": [
+      323180,
+      100001,
+      "Hamilton PLC"
+   ]
+},
+ {
+   "Material Code": [
+      1000002,
+      9701676
+   ],
+   "Material Description": "CRCA COIL TSB67S LG02 0.88X1227",
+   "Product Code": [
+      "P8718",
+      "B18"
+   ],
+   "Product Name": "Steel Sheet Type C",
+   "Coil Number": "K423398763",
+   "Mother Coil Number": "K986743085",
+   "Coil Weight": 0.887,
+   "Coil Age": 665,
+   "Actual Width": 290,
+   "Actual Thickness": 1.81,
+   "Actual Length": 2937.6,
+   "Quality": "TSBH62",
+   "TDC": "LG02",
+   "Order Date": "7/1/2024",
+   "Customer Code": [
+      207131,
+      100002,
+      "Jones, Jordan and Baker"
+   ]
+},
+ {
+   "Material Code": [
+      1000003,
+      5150084
+   ],
+   "Material Description": "CRCA COIL TSBM55 E67S 0.57X246",
+   "Product Code": [
+      "P1088",
+      "C01"
+   ],
+   "Product Name": "Aluminum Sheet Type A",
+   "Coil Number": "K334786496",
+   "Mother Coil Number": "K240461129",
+   "Coil Weight": 3.333,
+   "Coil Age": 283,
+   "Actual Width": 1220,
+   "Actual Thickness": 1.06,
+   "Actual Length": 1274.4,
+   "Quality": "TSB67S",
+   "TDC": "HPL3",
+   "Order Date": "7/9/2024",
+   "Customer Code": [
+      479974,
+      100003,
+      "Robertson Inc"
+   ]
+},
+ {
+   "Material Code": [
+      1000004,
+      5503658
+   ],
+   "Material Description": "PPGL COIL TSB67S E67S 0.6X715",
+   "Product Code": [
+      "P8109",
+      "B28"
+   ],
+   "Product Name": "Copper Sheet Type C",
+   "Coil Number": "K686476119",
+   "Mother Coil Number": "K871146692",
+   "Coil Weight": 3.206,
+   "Coil Age": 405,
+   "Actual Width": 82,
+   "Actual Thickness": 0.6,
+   "Actual Length": 368.5,
+   "Quality": "Y550PL",
+   "TDC": "HPL3",
+   "Order Date": "11/16/2023",
+   "Customer Code": [
+      915293,
+      100004,
+      "Garcia-Brown"
+   ]
+},
+ {
+   "Material Code": [
+      1000005,
+      1444205
+   ],
+   "Material Description": "PPGL COIL TSBH62 C162 0.35X477",
+   "Product Code": [
+      "P1935",
+      "C01"
+   ],
+   "Product Name": "Steel Sheet Type B",
+   "Coil Number": "K528346616",
+   "Mother Coil Number": "K888782389",
+   "Coil Weight": 5.807,
+   "Coil Age": 464,
+   "Actual Width": 290,
+   "Actual Thickness": 0.96,
+   "Actual Length": 2327.9,
+   "Quality": "TSBH62",
+   "TDC": "C162",
+   "Order Date": "11/2/2023",
+   "Customer Code": [
+      486760,
+      100005,
+      "Horne, Wright and Bishop"
+   ]
+},
+ {
+   "Material Code": [
+      1000006,
+      8763508
+   ],
+   "Material Description": "PPGL COIL TSB67S LG02 0.84X455",
+   "Product Code": [
+      "P8601",
+      "C01"
+   ],
+   "Product Name": "Copper Sheet Type B",
+   "Coil Number": "K394608336",
+   "Mother Coil Number": "K207524160",
+   "Coil Weight": 0.794,
+   "Coil Age": 386,
+   "Actual Width": 1220,
+   "Actual Thickness": 1.06,
+   "Actual Length": 2151.7,
+   "Quality": "TSB67S",
+   "TDC": "HPL3",
+   "Order Date": "3/7/2024",
+   "Customer Code": [
+      798439,
+      100006,
+      "Garrett, Rodriguez and Hall"
+   ]
+},
+ {
+   "Material Code": [
+      1000007,
+      3623377
+   ],
+   "Material Description": "CRCA COIL TSBH62 E67S 0.33X270",
+   "Product Code": [
+      "P1493",
+      "B18"
+   ],
+   "Product Name": "Steel Sheet Type A",
+   "Coil Number": "K689868378",
+   "Mother Coil Number": "K105272263",
+   "Coil Weight": 3.529,
+   "Coil Age": 901,
+   "Actual Width": 290,
+   "Actual Thickness": 2.06,
+   "Actual Length": 216.4,
+   "Quality": "TSB67S",
+   "TDC": "HPL3",
+   "Order Date": "8/20/2023",
+   "Customer Code": [
+      915569,
+      100007,
+      "White Ltd"
+   ]
+},
+ {
+   "Material Code": [
+      1000008,
+      4783448
+   ],
+   "Material Description": "CRCA COIL TSBH62 C162 0.41X851",
+   "Product Code": [
+      "P3830",
+      "C01"
+   ],
+   "Product Name": "Copper Sheet Type C",
+   "Coil Number": "K678009235",
+   "Mother Coil Number": "K735994709",
+   "Coil Weight": 3.261,
+   "Coil Age": 920,
+   "Actual Width": 1220,
+   "Actual Thickness": 1.35,
+   "Actual Length": 1471.2,
+   "Quality": "TSB67S",
+   "TDC": "HPL3",
+   "Order Date": "3/4/2025",
+   "Customer Code": [
+      340799,
+      100008,
+      "Wells and Sons"
+   ]
+},
+ {
+   "Material Code": [
+      1000009,
+      3598089
+   ],
+   "Material Description": "PPGL COIL TSBH62 HPL3 0.97X635",
+   "Product Code": [
+      "P5942",
+      "C01"
+   ],
+   "Product Name": "Copper Sheet Type A",
+   "Coil Number": "K983477298",
+   "Mother Coil Number": "K569344641",
+   "Coil Weight": 3.977,
+   "Coil Age": 191,
+   "Actual Width": 290,
+   "Actual Thickness": 1.48,
+   "Actual Length": 910.1,
+   "Quality": "TSB67S",
+   "TDC": "E67S",
+   "Order Date": "12/23/2023",
+   "Customer Code": [
+      370015,
+      100009,
+      "Sutton, Levine and George"
+   ]
+},
+ {
+   "Material Code": [
+      1000010,
+      5634390
+   ],
+   "Material Description": "CRCA COIL TSBM55 C162 0.5X933",
+   "Product Code": [
+      "P7245",
+      "C01"
+   ],
+   "Product Name": "Aluminum Sheet Type B",
+   "Coil Number": "K371988943",
+   "Mother Coil Number": "K286956392",
+   "Coil Weight": 1.936,
+   "Coil Age": 749,
+   "Actual Width": 82,
+   "Actual Thickness": 2.11,
+   "Actual Length": 467.7,
+   "Quality": "TSB67S",
+   "TDC": "E67S",
+   "Order Date": "2/20/2024",
+   "Customer Code": [
+      559981,
+      100010,
+      "Love, Shannon and Smith"
+   ]
+},
+ {
+   "Material Code": [
+      1000011,
+      4831175
+   ],
+   "Material Description": "PPGL COIL TSB67S HPL3 0.57X1281",
+   "Product Code": [
+      "P3323",
+      "B28"
+   ],
+   "Product Name": "Copper Sheet Type C",
+   "Coil Number": "K144875741",
+   "Mother Coil Number": "K230495850",
+   "Coil Weight": 3.491,
+   "Coil Age": 245,
+   "Actual Width": 152.4,
+   "Actual Thickness": 1.38,
+   "Actual Length": 365.1,
+   "Quality": "TSBH62",
+   "TDC": "C162",
+   "Order Date": "3/21/2025",
+   "Customer Code": [
+      882064,
+      100011,
+      "Gomez, Johnson and King"
+   ]
+},
+ {
+   "Material Code": [
+      1000012,
+      3716761
+   ],
+   "Material Description": "PPGL COIL TSBH62 HPL3 1.14X402",
+   "Product Code": [
+      "P5547",
+      "C01"
+   ],
+   "Product Name": "Steel Sheet Type B",
+   "Coil Number": "K230034475",
+   "Mother Coil Number": "K295946747",
+   "Coil Weight": 5.205,
+   "Coil Age": 698,
+   "Actual Width": 82,
+   "Actual Thickness": 2.49,
+   "Actual Length": 2328.7,
+   "Quality": "TSB67S",
+   "TDC": "C162",
+   "Order Date": "3/28/2024",
+   "Customer Code": [
+      551887,
+      100012,
+      "White and Sons"
+   ]
+},
+ {
+   "Material Code": [
+      1000013,
+      1748164
+   ],
+   "Material Description": "PPGL COIL TSBH62 E67S 0.7X80",
+   "Product Code": [
+      "P3452",
+      "B28"
+   ],
+   "Product Name": "Aluminum Sheet Type C",
+   "Coil Number": "K996292135",
+   "Mother Coil Number": "K406048780",
+   "Coil Weight": 3.352,
+   "Coil Age": 851,
+   "Actual Width": 90,
+   "Actual Thickness": 0.61,
+   "Actual Length": 1990.2,
+   "Quality": "Y550PL",
+   "TDC": "E67S",
+   "Order Date": "12/2/2023",
+   "Customer Code": [
+      292089,
+      100013,
+      "Soto, Evans and Wilson"
+   ]
+},
+ {
+   "Material Code": [
+      1000014,
+      2281449
+   ],
+   "Material Description": "CRCA COIL TSB67S E67S 0.43X448",
+   "Product Code": [
+      "P6791",
+      "B18"
+   ],
+   "Product Name": "Copper Sheet Type C",
+   "Coil Number": "K711497641",
+   "Mother Coil Number": "K299750925",
+   "Coil Weight": 1.398,
+   "Coil Age": 208,
+   "Actual Width": 290,
+   "Actual Thickness": 1.32,
+   "Actual Length": 1138.3,
+   "Quality": "TSBH62",
+   "TDC": "LG02",
+   "Order Date": "3/17/2025",
+   "Customer Code": [
+      997171,
+      100014,
+      "Ortiz Inc"
+   ]
+},
+ {
+   "Material Code": [
+      1000015,
+      1893490
+   ],
+   "Material Description": "PPGL COIL TSBM55 LG02 0.93X801",
+   "Product Code": [
+      "P3690",
+      "C01"
+   ],
+   "Product Name": "Aluminum Sheet Type C",
+   "Coil Number": "K722132689",
+   "Mother Coil Number": "K740508694",
+   "Coil Weight": 2.22,
+   "Coil Age": 467,
+   "Actual Width": 82,
+   "Actual Thickness": 0.82,
+   "Actual Length": 2183.5,
+   "Quality": "Y550PL",
+   "TDC": "LG02",
+   "Order Date": "3/3/2025",
+   "Customer Code": [
+      139588,
+      100015,
+      "Schneider-Powell"
+   ]
+},
+ {
+   "Material Code": [
+      1000016,
+      9967365
+   ],
+   "Material Description": "PPGL COIL TSBM55 HPL3 0.91X1272",
+   "Product Code": [
+      "P8887",
+      "B28"
+   ],
+   "Product Name": "Aluminum Sheet Type A",
+   "Coil Number": "K706492473",
+   "Mother Coil Number": "K704974828",
+   "Coil Weight": 3.463,
+   "Coil Age": 881,
+   "Actual Width": 82,
+   "Actual Thickness": 1.91,
+   "Actual Length": 818.3,
+   "Quality": "Y550PL",
+   "TDC": "LG02",
+   "Order Date": "4/9/2025",
+   "Customer Code": [
+      618125,
+      100016,
+      "Thompson, Ward and Welch"
+   ]
+},
+ {
+   "Material Code": [
+      1000017,
+      2317166
+   ],
+   "Material Description": "CRCA COIL TSBH62 C162 0.35X317",
+   "Product Code": [
+      "P7426",
+      "B28"
+   ],
+   "Product Name": "Copper Sheet Type B",
+   "Coil Number": "K425738844",
+   "Mother Coil Number": "K336712245",
+   "Coil Weight": 3.758,
+   "Coil Age": 184,
+   "Actual Width": 1220,
+   "Actual Thickness": 0.62,
+   "Actual Length": 2367.5,
+   "Quality": "Y550PL",
+   "TDC": "C162",
+   "Order Date": "3/1/2025",
+   "Customer Code": [
+      993551,
+      100017,
+      "Sanchez-Turner"
+   ]
+},
+ {
+   "Material Code": [
+      1000018,
+      1187771
+   ],
+   "Material Description": "H&T COIL TSBM55 HPL3 1.06X885",
+   "Product Code": [
+      "P2420",
+      "B18"
+   ],
+   "Product Name": "Copper Sheet Type A",
+   "Coil Number": "K286607870",
+   "Mother Coil Number": "K124145561",
+   "Coil Weight": 3.077,
+   "Coil Age": 496,
+   "Actual Width": 1220,
+   "Actual Thickness": 1.92,
+   "Actual Length": 1859.3,
+   "Quality": "TSB67S",
+   "TDC": "LG02",
+   "Order Date": "5/18/2024",
+   "Customer Code": [
+      465712,
+      100018,
+      "Moreno PLC"
+   ]
+},
+ {
+   "Material Code": [
+      1000019,
+      8141405
+   ],
+   "Material Description": "PPGL COIL TSBH62 E67S 0.94X337",
+   "Product Code": [
+      "P9397",
+      "C01"
+   ],
+   "Product Name": "Copper Sheet Type B",
+   "Coil Number": "K507695269",
+   "Mother Coil Number": "K899921715",
+   "Coil Weight": 3.654,
+   "Coil Age": 894,
+   "Actual Width": 82,
+   "Actual Thickness": 0.61,
+   "Actual Length": 2316.2,
+   "Quality": "TSB67S",
+   "TDC": "C162",
+   "Order Date": "12/20/2023",
+   "Customer Code": [
+      940160,
+      100019,
+      "Johnson-Williams"
+   ]
+},
+ {
+   "Material Code": [
+      1000020,
+      9847726
+   ],
+   "Material Description": "CRCA COIL TSB67S LG02 0.82X562",
+   "Product Code": [
+      "P3786",
+      "C01"
+   ],
+   "Product Name": "Steel Sheet Type A",
+   "Coil Number": "K186955203",
+   "Mother Coil Number": "K620344774",
+   "Coil Weight": 4.156,
+   "Coil Age": 804,
+   "Actual Width": 90,
+   "Actual Thickness": 2.15,
+   "Actual Length": 373.3,
+   "Quality": "TSBH62",
+   "TDC": "LG02",
+   "Order Date": "3/18/2024",
+   "Customer Code": [
+      293544,
+      100020,
+      "Henry, Holden and Garza"
+   ]
+},
+ {
+   "Material Code": [
+      1000021,
+      3398385
+   ],
+   "Material Description": "CRCA COIL TSBM55 LG02 0.51X372",
+   "Product Code": [
+      "P7676",
+      "B28"
+   ],
+   "Product Name": "Steel Sheet Type A",
+   "Coil Number": "K108875551",
+   "Mother Coil Number": "K516550528",
+   "Coil Weight": 3.325,
+   "Coil Age": 915,
+   "Actual Width": 1220,
+   "Actual Thickness": 0.6,
+   "Actual Length": 508,
+   "Quality": "TSB67S",
+   "TDC": "HPL3",
+   "Order Date": "3/29/2025",
+   "Customer Code": [
+      121861,
+      100021,
+      "Watson Group"
+   ]
+},
+ {
+   "Material Code": [
+      1000022,
+      3654132
+   ],
+   "Material Description": "PPGL COIL TSBM55 HPL3 0.47X323",
+   "Product Code": [
+      "P3318",
+      "B28"
+   ],
+   "Product Name": "Steel Sheet Type A",
+   "Coil Number": "K515880729",
+   "Mother Coil Number": "K915992716",
+   "Coil Weight": 3.599,
+   "Coil Age": 338,
+   "Actual Width": 82,
+   "Actual Thickness": 0.85,
+   "Actual Length": 1774.6,
+   "Quality": "TSB67S",
+   "TDC": "E67S",
+   "Order Date": "10/25/2024",
+   "Customer Code": [
+      774907,
+      100022,
+      "Brown, Nelson and Clark"
+   ]
+},
+ {
+   "Material Code": [
+      1000023,
+      7210521
+   ],
+   "Material Description": "PPGL COIL TSBH62 E67S 1.08X191",
+   "Product Code": [
+      "P2068",
+      "B18"
+   ],
+   "Product Name": "Steel Sheet Type C",
+   "Coil Number": "K532288506",
+   "Mother Coil Number": "K888095304",
+   "Coil Weight": 1.832,
+   "Coil Age": 839,
+   "Actual Width": 1220,
+   "Actual Thickness": 2.23,
+   "Actual Length": 2803.5,
+   "Quality": "TSBH62",
+   "TDC": "E67S",
+   "Order Date": "6/2/2025",
+   "Customer Code": [
+      351431,
+      100023,
+      "Hahn PLC"
+   ]
+},
+ {
+   "Material Code": [
+      1000024,
+      4764814
+   ],
+   "Material Description": "PPGL COIL TSBM55 LG02 0.92X551",
+   "Product Code": [
+      "P8767",
+      "B28"
+   ],
+   "Product Name": "Steel Sheet Type C",
+   "Coil Number": "K546030061",
+   "Mother Coil Number": "K836060349",
+   "Coil Weight": 4.974,
+   "Coil Age": 637,
+   "Actual Width": 290,
+   "Actual Thickness": 2.36,
+   "Actual Length": 370.9,
+   "Quality": "Y550PL",
+   "TDC": "E67S",
+   "Order Date": "2/17/2024",
+   "Customer Code": [
+      457321,
+      100024,
+      "Russell-Pugh"
+   ]
+},
+ {
+   "Material Code": [
+      1000025,
+      8627360
+   ],
+   "Material Description": "PPGL COIL TSB67S HPL3 0.92X728",
+   "Product Code": [
+      "P3162",
+      "B18"
+   ],
+   "Product Name": "Steel Sheet Type C",
+   "Coil Number": "K624603787",
+   "Mother Coil Number": "K669560097",
+   "Coil Weight": 5.11,
+   "Coil Age": 438,
+   "Actual Width": 152.4,
+   "Actual Thickness": 0.65,
+   "Actual Length": 2857.7,
+   "Quality": "Y550PL",
+   "TDC": "C162",
+   "Order Date": "8/2/2023",
+   "Customer Code": [
+      893359,
+      100025,
+      "Mills Ltd"
+   ]
+},
+ {
+   "Material Code": [
+      1000026,
+      9469372
+   ],
+   "Material Description": "CRCA COIL TSBH62 LG02 0.9X710",
+   "Product Code": [
+      "P5194",
+      "C01"
+   ],
+   "Product Name": "Aluminum Sheet Type A",
+   "Coil Number": "K574715809",
+   "Mother Coil Number": "K980930763",
+   "Coil Weight": 2.781,
+   "Coil Age": 895,
+   "Actual Width": 82,
+   "Actual Thickness": 1.8,
+   "Actual Length": 2913.8,
+   "Quality": "TSB67S",
+   "TDC": "HPL3",
+   "Order Date": "11/30/2023",
+   "Customer Code": [
+      732139,
+      100026,
+      "Knight Ltd"
+   ]
+},
+ {
+   "Material Code": [
+      1000027,
+      2801791
+   ],
+   "Material Description": "CRCA COIL TSBH62 HPL3 0.84X212",
+   "Product Code": [
+      "P2087",
+      "C01"
+   ],
+   "Product Name": "Aluminum Sheet Type A",
+   "Coil Number": "K718292521",
+   "Mother Coil Number": "K307157388",
+   "Coil Weight": 5.994,
+   "Coil Age": 228,
+   "Actual Width": 290,
+   "Actual Thickness": 1.32,
+   "Actual Length": 561.3,
+   "Quality": "TSB67S",
+   "TDC": "LG02",
+   "Order Date": "5/9/2025",
+   "Customer Code": [
+      683099,
+      100027,
+      "Jackson and Sons"
+   ]
+},
+ {
+   "Material Code": [
+      1000028,
+      1797344
+   ],
+   "Material Description": "H&T COIL TSBM55 E67S 0.99X1136",
+   "Product Code": [
+      "P6998",
+      "C01"
+   ],
+   "Product Name": "Copper Sheet Type B",
+   "Coil Number": "K433706654",
+   "Mother Coil Number": "K471919216",
+   "Coil Weight": 4.979,
+   "Coil Age": 766,
+   "Actual Width": 152.4,
+   "Actual Thickness": 0.33,
+   "Actual Length": 645.3,
+   "Quality": "Y550PL",
+   "TDC": "E67S",
+   "Order Date": "1/31/2025",
+   "Customer Code": [
+      264644,
+      100028,
+      "Clark-Johnson"
+   ]
+},
+ {
+   "Material Code": [
+      1000029,
+      1396364
+   ],
+   "Material Description": "CRCA COIL TSBM55 C162 0.94X164",
+   "Product Code": [
+      "P4932",
+      "B28"
+   ],
+   "Product Name": "Steel Sheet Type B",
+   "Coil Number": "K450058659",
+   "Mother Coil Number": "K100647001",
+   "Coil Weight": 1.184,
+   "Coil Age": 544,
+   "Actual Width": 1220,
+   "Actual Thickness": 2.43,
+   "Actual Length": 1634.1,
+   "Quality": "Y550PL",
+   "TDC": "E67S",
+   "Order Date": "2/20/2024",
+   "Customer Code": [
+      727190,
+      100029,
+      "Ward, Marquez and Fernandez"
+   ]
+},
+ {
+   "Material Code": [
+      1000030,
+      9170863
+   ],
+   "Material Description": "CRCA COIL TSB67S LG02 0.87X655",
+   "Product Code": [
+      "P1850",
+      "B28"
+   ],
+   "Product Name": "Steel Sheet Type A",
+   "Coil Number": "K117830283",
+   "Mother Coil Number": "K797779809",
+   "Coil Weight": 2.599,
+   "Coil Age": 973,
+   "Actual Width": 90,
+   "Actual Thickness": 0.76,
+   "Actual Length": 1250.7,
+   "Quality": "TSBM55",
+   "TDC": "E67S",
+   "Order Date": "10/1/2023",
+   "Customer Code": [
+      669156,
+      100030,
+      "Roberts PLC"
+   ]
+},
+ {
+   "Material Code": [
+      1000031,
+      8701318
+   ],
+   "Material Description": "H&T COIL TSBM55 LG02 0.71X1227",
+   "Product Code": [
+      "P7483",
+      "B18"
+   ],
+   "Product Name": "Copper Sheet Type B",
+   "Coil Number": "K877411509",
+   "Mother Coil Number": "K405276393",
+   "Coil Weight": 1.071,
+   "Coil Age": 628,
+   "Actual Width": 152.4,
+   "Actual Thickness": 0.5,
+   "Actual Length": 1322.8,
+   "Quality": "Y550PL",
+   "TDC": "E67S",
+   "Order Date": "4/29/2025",
+   "Customer Code": [
+      597140,
+      100031,
+      "Henry-Johnson"
+   ]
+},
+ {
+   "Material Code": [
+      1000032,
+      4238626
+   ],
+   "Material Description": "PPGL COIL TSB67S HPL3 0.76X272",
+   "Product Code": [
+      "P2303",
+      "B28"
+   ],
+   "Product Name": "Steel Sheet Type A",
+   "Coil Number": "K248373736",
+   "Mother Coil Number": "K989268253",
+   "Coil Weight": 3.889,
+   "Coil Age": 132,
+   "Actual Width": 90,
+   "Actual Thickness": 2.16,
+   "Actual Length": 1494.4,
+   "Quality": "Y550PL",
+   "TDC": "HPL3",
+   "Order Date": "4/10/2025",
+   "Customer Code": [
+      303034,
+      100032,
+      "Weaver-Poole"
+   ]
+},
+ {
+   "Material Code": [
+      1000033,
+      6720201
+   ],
+   "Material Description": "CRCA COIL TSBM55 C162 0.67X556",
+   "Product Code": [
+      "P6933",
+      "B18"
+   ],
+   "Product Name": "Aluminum Sheet Type C",
+   "Coil Number": "K302000303",
+   "Mother Coil Number": "K774427045",
+   "Coil Weight": 4.041,
+   "Coil Age": 238,
+   "Actual Width": 1220,
+   "Actual Thickness": 1.1,
+   "Actual Length": 1798.4,
+   "Quality": "TSBH62",
+   "TDC": "HPL3",
+   "Order Date": "6/17/2025",
+   "Customer Code": [
+      128715,
+      100033,
+      "Oliver, Hall and Howard"
+   ]
+},
+ {
+   "Material Code": [
+      1000034,
+      6499627
+   ],
+   "Material Description": "PPGL COIL TSBM55 HPL3 0.73X134",
+   "Product Code": [
+      "P6301",
+      "C01"
+   ],
+   "Product Name": "Copper Sheet Type A",
+   "Coil Number": "K350037792",
+   "Mother Coil Number": "K857201370",
+   "Coil Weight": 0.845,
+   "Coil Age": 640,
+   "Actual Width": 290,
+   "Actual Thickness": 0.48,
+   "Actual Length": 240.4,
+   "Quality": "TSBM55",
+   "TDC": "E67S",
+   "Order Date": "1/10/2024",
+   "Customer Code": [
+      963279,
+      100034,
+      "Hamilton-Andersen"
+   ]
+},
+ {
+   "Material Code": [
+      1000035,
+      9850321
+   ],
+   "Material Description": "H&T COIL TSBM55 HPL3 0.74X818",
+   "Product Code": [
+      "P3889",
+      "B18"
+   ],
+   "Product Name": "Copper Sheet Type C",
+   "Coil Number": "K256517095",
+   "Mother Coil Number": "K691209033",
+   "Coil Weight": 4.319,
+   "Coil Age": 941,
+   "Actual Width": 90,
+   "Actual Thickness": 0.72,
+   "Actual Length": 499.7,
+   "Quality": "TSBH62",
+   "TDC": "HPL3",
+   "Order Date": "1/23/2024",
+   "Customer Code": [
+      338613,
+      100035,
+      "Horton-Rodriguez"
+   ]
+},
+ {
+   "Material Code": [
+      1000036,
+      4253380
+   ],
+   "Material Description": "CRCA COIL TSBM55 HPL3 1.15X606",
+   "Product Code": [
+      "P2049",
+      "B18"
+   ],
+   "Product Name": "Steel Sheet Type A",
+   "Coil Number": "K361066988",
+   "Mother Coil Number": "K280836366",
+   "Coil Weight": 3.318,
+   "Coil Age": 446,
+   "Actual Width": 82,
+   "Actual Thickness": 0.51,
+   "Actual Length": 1627.9,
+   "Quality": "TSBH62",
+   "TDC": "LG02",
+   "Order Date": "4/28/2024",
+   "Customer Code": [
+      572396,
+      100036,
+      "Cortez Ltd"
+   ]
+},
+ {
+   "Material Code": [
+      1000037,
+      7949597
+   ],
+   "Material Description": "H&T COIL TSBM55 LG02 0.75X1099",
+   "Product Code": [
+      "P7114",
+      "C01"
+   ],
+   "Product Name": "Steel Sheet Type B",
+   "Coil Number": "K347716871",
+   "Mother Coil Number": "K993030633",
+   "Coil Weight": 3.891,
+   "Coil Age": 833,
+   "Actual Width": 82,
+   "Actual Thickness": 2.34,
+   "Actual Length": 1159.1,
+   "Quality": "TSBH62",
+   "TDC": "E67S",
+   "Order Date": "1/13/2025",
+   "Customer Code": [
+      846705,
+      100037,
+      "Harris-Brady"
+   ]
+},
+ {
+   "Material Code": [
+      1000038,
+      3640986
+   ],
+   "Material Description": "CRCA COIL TSB67S E67S 0.77X241",
+   "Product Code": [
+      "P4770",
+      "B28"
+   ],
+   "Product Name": "Aluminum Sheet Type C",
+   "Coil Number": "K629977809",
+   "Mother Coil Number": "K334485895",
+   "Coil Weight": 1.458,
+   "Coil Age": 817,
+   "Actual Width": 82,
+   "Actual Thickness": 1.05,
+   "Actual Length": 2715.4,
+   "Quality": "Y550PL",
+   "TDC": "C162",
+   "Order Date": "12/19/2024",
+   "Customer Code": [
+      969339,
+      100038,
+      "Miller Ltd"
+   ]
+},
+ {
+   "Material Code": [
+      1000039,
+      1298835
+   ],
+   "Material Description": "H&T COIL TSB67S HPL3 0.47X813",
+   "Product Code": [
+      "P7519",
+      "B28"
+   ],
+   "Product Name": "Steel Sheet Type A",
+   "Coil Number": "K805406445",
+   "Mother Coil Number": "K627573779",
+   "Coil Weight": 3.727,
+   "Coil Age": 223,
+   "Actual Width": 82,
+   "Actual Thickness": 2.02,
+   "Actual Length": 1169.7,
+   "Quality": "TSB67S",
+   "TDC": "E67S",
+   "Order Date": "4/11/2024",
+   "Customer Code": [
+      725104,
+      100039,
+      "Cunningham, Rojas and Boyle"
+   ]
+},
+ {
+   "Material Code": [
+      1000040,
+      1689226
+   ],
+   "Material Description": "CRCA COIL TSBM55 LG02 0.3X1221",
+   "Product Code": [
+      "P1715",
+      "C01"
+   ],
+   "Product Name": "Copper Sheet Type C",
+   "Coil Number": "K222857744",
+   "Mother Coil Number": "K625359567",
+   "Coil Weight": 4.075,
+   "Coil Age": 772,
+   "Actual Width": 82,
+   "Actual Thickness": 0.86,
+   "Actual Length": 1301.5,
+   "Quality": "TSBM55",
+   "TDC": "HPL3",
+   "Order Date": "5/12/2025",
+   "Customer Code": [
+      433504,
+      100040,
+      "Snow Ltd"
+   ]
+},
+ {
+   "Material Code": [
+      1000041,
+      8486211
+   ],
+   "Material Description": "H&T COIL TSBH62 C162 0.91X512",
+   "Product Code": [
+      "P4612",
+      "C01"
+   ],
+   "Product Name": "Aluminum Sheet Type A",
+   "Coil Number": "K473763347",
+   "Mother Coil Number": "K950454084",
+   "Coil Weight": 4.814,
+   "Coil Age": 156,
+   "Actual Width": 82,
+   "Actual Thickness": 0.98,
+   "Actual Length": 1066.8,
+   "Quality": "TSBM55",
+   "TDC": "HPL3",
+   "Order Date": "7/22/2024",
+   "Customer Code": [
+      695293,
+      100041,
+      "Frederick and Sons"
+   ]
+},
+ {
+   "Material Code": [
+      1000042,
+      8221853
+   ],
+   "Material Description": "PPGL COIL TSB67S C162 1.0X559",
+   "Product Code": [
+      "P5063",
+      "B28"
+   ],
+   "Product Name": "Aluminum Sheet Type A",
+   "Coil Number": "K365343222",
+   "Mother Coil Number": "K582199114",
+   "Coil Weight": 3.364,
+   "Coil Age": 174,
+   "Actual Width": 1220,
+   "Actual Thickness": 1.41,
+   "Actual Length": 1434.1,
+   "Quality": "TSBM55",
+   "TDC": "LG02",
+   "Order Date": "1/22/2024",
+   "Customer Code": [
+      880868,
+      100042,
+      "Dunn-Brooks"
+   ]
+},
+ {
+   "Material Code": [
+      1000043,
+      7953453
+   ],
+   "Material Description": "H&T COIL TSB67S E67S 1.02X546",
+   "Product Code": [
+      "P2641",
+      "B28"
+   ],
+   "Product Name": "Copper Sheet Type A",
+   "Coil Number": "K263428533",
+   "Mother Coil Number": "K345609127",
+   "Coil Weight": 3.189,
+   "Coil Age": 413,
+   "Actual Width": 1220,
+   "Actual Thickness": 0.6,
+   "Actual Length": 487.5,
+   "Quality": "TSBH62",
+   "TDC": "LG02",
+   "Order Date": "6/1/2025",
+   "Customer Code": [
+      825564,
+      100043,
+      "Peterson, Brown and Wilson"
+   ]
+},
+ {
+   "Material Code": [
+      1000044,
+      5460319
+   ],
+   "Material Description": "CRCA COIL TSBH62 HPL3 0.68X1139",
+   "Product Code": [
+      "P5797",
+      "B28"
+   ],
+   "Product Name": "Steel Sheet Type C",
+   "Coil Number": "K853384436",
+   "Mother Coil Number": "K993137313",
+   "Coil Weight": 1.302,
+   "Coil Age": 996,
+   "Actual Width": 152.4,
+   "Actual Thickness": 2.01,
+   "Actual Length": 730.9,
+   "Quality": "TSBH62",
+   "TDC": "HPL3",
+   "Order Date": "10/1/2024",
+   "Customer Code": [
+      432654,
+      100044,
+      "Miller, Gordon and Richards"
+   ]
+},
+ {
+   "Material Code": [
+      1000045,
+      8726208
+   ],
+   "Material Description": "CRCA COIL TSBH62 LG02 0.31X588",
+   "Product Code": [
+      "P2324",
+      "B18"
+   ],
+   "Product Name": "Steel Sheet Type C",
+   "Coil Number": "K476579433",
+   "Mother Coil Number": "K926089822",
+   "Coil Weight": 0.933,
+   "Coil Age": 347,
+   "Actual Width": 152.4,
+   "Actual Thickness": 2.33,
+   "Actual Length": 2728,
+   "Quality": "TSB67S",
+   "TDC": "E67S",
+   "Order Date": "6/2/2025",
+   "Customer Code": [
+      478164,
+      100045,
+      "Jackson-Rollins"
+   ]
+},
+ {
+   "Material Code": [
+      1000046,
+      2814416
+   ],
+   "Material Description": "H&T COIL TSB67S E67S 0.67X1029",
+   "Product Code": [
+      "P9474",
+      "C01"
+   ],
+   "Product Name": "Copper Sheet Type B",
+   "Coil Number": "K508527421",
+   "Mother Coil Number": "K404124442",
+   "Coil Weight": 4.98,
+   "Coil Age": 235,
+   "Actual Width": 290,
+   "Actual Thickness": 1.91,
+   "Actual Length": 477.1,
+   "Quality": "Y550PL",
+   "TDC": "HPL3",
+   "Order Date": "11/16/2023",
+   "Customer Code": [
+      514013,
+      100046,
+      "Lopez, Campbell and Flores"
+   ]
+},
+ {
+   "Material Code": [
+      1000047,
+      4530779
+   ],
+   "Material Description": "CRCA COIL TSBH62 HPL3 0.63X252",
+   "Product Code": [
+      "P4267",
+      "B18"
+   ],
+   "Product Name": "Aluminum Sheet Type B",
+   "Coil Number": "K324653050",
+   "Mother Coil Number": "K783021428",
+   "Coil Weight": 0.505,
+   "Coil Age": 176,
+   "Actual Width": 1220,
+   "Actual Thickness": 1.5,
+   "Actual Length": 801.2,
+   "Quality": "TSBH62",
+   "TDC": "C162",
+   "Order Date": "4/6/2025",
+   "Customer Code": [
+      726488,
+      100047,
+      "Love-Walker"
+   ]
+},
+ {
+   "Material Code": [
+      1000048,
+      9515011
+   ],
+   "Material Description": "CRCA COIL TSB67S C162 0.62X993",
+   "Product Code": [
+      "P7049",
+      "B18"
+   ],
+   "Product Name": "Aluminum Sheet Type A",
+   "Coil Number": "K422873326",
+   "Mother Coil Number": "K525980598",
+   "Coil Weight": 4.575,
+   "Coil Age": 741,
+   "Actual Width": 290,
+   "Actual Thickness": 2.47,
+   "Actual Length": 1732.1,
+   "Quality": "TSB67S",
+   "TDC": "LG02",
+   "Order Date": "3/14/2024",
+   "Customer Code": [
+      778494,
+      100048,
+      "Smith Group"
+   ]
+},
+ {
+   "Material Code": [
+      1000049,
+      2773131
+   ],
+   "Material Description": "H&T COIL TSBM55 HPL3 1.07X301",
+   "Product Code": [
+      "P7050",
+      "C01"
+   ],
+   "Product Name": "Aluminum Sheet Type A",
+   "Coil Number": "K722002349",
+   "Mother Coil Number": "K901883005",
+   "Coil Weight": 1.645,
+   "Coil Age": 324,
+   "Actual Width": 82,
+   "Actual Thickness": 0.66,
+   "Actual Length": 2984.4,
+   "Quality": "Y550PL",
+   "TDC": "LG02",
+   "Order Date": "2/23/2025",
+   "Customer Code": [
+      271164,
+      100049,
+      "Pena-Smith"
+   ]
+},
+ {
+   "Material Code": [
+      1000050,
+      1169155
+   ],
+   "Material Description": "PPGL COIL TSB67S C162 0.7X590",
+   "Product Code": [
+      "P6508",
+      "B28"
+   ],
+   "Product Name": "Copper Sheet Type B",
+   "Coil Number": "K282925019",
+   "Mother Coil Number": "K320888765",
+   "Coil Weight": 5.928,
+   "Coil Age": 370,
+   "Actual Width": 90,
+   "Actual Thickness": 1.17,
+   "Actual Length": 1919.6,
+   "Quality": "TSBM55",
+   "TDC": "E67S",
+   "Order Date": "1/31/2025",
+   "Customer Code": [
+      861378,
+      100050,
+      "Mills PLC"
+   ]
+},
+ {
+   "Material Code": [
+      1000051,
+      5037718
+   ],
+   "Material Description": "PPGL COIL TSB67S HPL3 0.87X1082",
+   "Product Code": [
+      "P5385",
+      "B28"
+   ],
+   "Product Name": "Aluminum Sheet Type A",
+   "Coil Number": "K945236150",
+   "Mother Coil Number": "K106851189",
+   "Coil Weight": 1.643,
+   "Coil Age": 561,
+   "Actual Width": 1220,
+   "Actual Thickness": 0.53,
+   "Actual Length": 632.7,
+   "Quality": "Y550PL",
+   "TDC": "E67S",
+   "Order Date": "4/13/2024",
+   "Customer Code": [
+      408051,
+      100051,
+      "Farmer and Sons"
+   ]
+},
+ {
+   "Material Code": [
+      1000052,
+      9289900
+   ],
+   "Material Description": "PPGL COIL TSBM55 HPL3 0.57X252",
+   "Product Code": [
+      "P7362",
+      "B28"
+   ],
+   "Product Name": "Steel Sheet Type C",
+   "Coil Number": "K771454242",
+   "Mother Coil Number": "K183308859",
+   "Coil Weight": 3.859,
+   "Coil Age": 923,
+   "Actual Width": 1220,
+   "Actual Thickness": 1.15,
+   "Actual Length": 1705,
+   "Quality": "Y550PL",
+   "TDC": "LG02",
+   "Order Date": "5/29/2024",
+   "Customer Code": [
+      671486,
+      100052,
+      "Huff Group"
+   ]
+},
+ {
+   "Material Code": [
+      1000053,
+      9205912
+   ],
+   "Material Description": "H&T COIL TSBM55 LG02 0.75X1285",
+   "Product Code": [
+      "P2338",
+      "B18"
+   ],
+   "Product Name": "Steel Sheet Type B",
+   "Coil Number": "K726160003",
+   "Mother Coil Number": "K484793678",
+   "Coil Weight": 2.827,
+   "Coil Age": 884,
+   "Actual Width": 152.4,
+   "Actual Thickness": 2.12,
+   "Actual Length": 116.7,
+   "Quality": "TSBH62",
+   "TDC": "C162",
+   "Order Date": "5/14/2025",
+   "Customer Code": [
+      246591,
+      100053,
+      "Ryan, Hughes and Stewart"
+   ]
+},
+ {
+   "Material Code": [
+      1000054,
+      3232891
+   ],
+   "Material Description": "CRCA COIL TSB67S C162 0.77X397",
+   "Product Code": [
+      "P8971",
+      "B18"
+   ],
+   "Product Name": "Copper Sheet Type C",
+   "Coil Number": "K619479403",
+   "Mother Coil Number": "K728165376",
+   "Coil Weight": 2.517,
+   "Coil Age": 273,
+   "Actual Width": 90,
+   "Actual Thickness": 2.37,
+   "Actual Length": 2490.2,
+   "Quality": "TSBH62",
+   "TDC": "C162",
+   "Order Date": "11/6/2024",
+   "Customer Code": [
+      299958,
+      100054,
+      "Owens LLC"
+   ]
+},
+ {
+   "Material Code": [
+      1000055,
+      7793544
+   ],
+   "Material Description": "PPGL COIL TSBH62 LG02 0.86X847",
+   "Product Code": [
+      "P4688",
+      "B18"
+   ],
+   "Product Name": "Copper Sheet Type A",
+   "Coil Number": "K557365098",
+   "Mother Coil Number": "K329924383",
+   "Coil Weight": 1.215,
+   "Coil Age": 468,
+   "Actual Width": 82,
+   "Actual Thickness": 1.49,
+   "Actual Length": 1319.2,
+   "Quality": "Y550PL",
+   "TDC": "LG02",
+   "Order Date": "12/13/2024",
+   "Customer Code": [
+      304628,
+      100055,
+      "Dean-Kelley"
+   ]
+},
+ {
+   "Material Code": [
+      1000056,
+      2726412
+   ],
+   "Material Description": "CRCA COIL TSBH62 LG02 1.05X744",
+   "Product Code": [
+      "P8784",
+      "B18"
+   ],
+   "Product Name": "Aluminum Sheet Type C",
+   "Coil Number": "K591006156",
+   "Mother Coil Number": "K738031379",
+   "Coil Weight": 2.245,
+   "Coil Age": 833,
+   "Actual Width": 290,
+   "Actual Thickness": 1.99,
+   "Actual Length": 2329.4,
+   "Quality": "TSB67S",
+   "TDC": "E67S",
+   "Order Date": "9/16/2024",
+   "Customer Code": [
+      652733,
+      100056,
+      "Webb-Martin"
+   ]
+},
+ {
+   "Material Code": [
+      1000057,
+      2009747
+   ],
+   "Material Description": "CRCA COIL TSB67S E67S 1.08X137",
+   "Product Code": [
+      "P9625",
+      "B18"
+   ],
+   "Product Name": "Aluminum Sheet Type B",
+   "Coil Number": "K270349549",
+   "Mother Coil Number": "K432117462",
+   "Coil Weight": 5.667,
+   "Coil Age": 355,
+   "Actual Width": 152.4,
+   "Actual Thickness": 0.99,
+   "Actual Length": 1699.5,
+   "Quality": "TSB67S",
+   "TDC": "LG02",
+   "Order Date": "10/21/2024",
+   "Customer Code": [
+      381579,
+      100057,
+      "Smith-Myers"
+   ]
+},
+ {
+   "Material Code": [
+      1000058,
+      3680759
+   ],
+   "Material Description": "CRCA COIL TSB67S C162 1.11X1018",
+   "Product Code": [
+      "P8245",
+      "B28"
+   ],
+   "Product Name": "Steel Sheet Type C",
+   "Coil Number": "K522432776",
+   "Mother Coil Number": "K370459561",
+   "Coil Weight": 0.54,
+   "Coil Age": 599,
+   "Actual Width": 90,
+   "Actual Thickness": 0.75,
+   "Actual Length": 2814,
+   "Quality": "TSB67S",
+   "TDC": "E67S",
+   "Order Date": "8/7/2023",
+   "Customer Code": [
+      119002,
+      100058,
+      "Barrett-Winters"
+   ]
+},
+ {
+   "Material Code": [
+      1000059,
+      7532644
+   ],
+   "Material Description": "PPGL COIL TSBH62 HPL3 0.35X312",
+   "Product Code": [
+      "P7305",
+      "B18"
+   ],
+   "Product Name": "Copper Sheet Type A",
+   "Coil Number": "K936204797",
+   "Mother Coil Number": "K435192762",
+   "Coil Weight": 4.526,
+   "Coil Age": 587,
+   "Actual Width": 152.4,
+   "Actual Thickness": 1.71,
+   "Actual Length": 668.6,
+   "Quality": "Y550PL",
+   "TDC": "E67S",
+   "Order Date": "2/9/2025",
+   "Customer Code": [
+      504519,
+      100059,
+      "Wyatt PLC"
+   ]
+},
+ {
+   "Material Code": [
+      1000060,
+      5862613
+   ],
+   "Material Description": "PPGL COIL TSBM55 HPL3 0.73X450",
+   "Product Code": [
+      "P5423",
+      "B28"
+   ],
+   "Product Name": "Steel Sheet Type A",
+   "Coil Number": "K504588751",
+   "Mother Coil Number": "K874300162",
+   "Coil Weight": 4.793,
+   "Coil Age": 250,
+   "Actual Width": 152.4,
+   "Actual Thickness": 0.64,
+   "Actual Length": 1265.8,
+   "Quality": "TSBM55",
+   "TDC": "LG02",
+   "Order Date": "10/17/2024",
+   "Customer Code": [
+      224829,
+      100060,
+      "Wright Inc"
+   ]
+},
+ {
+   "Material Code": [
+      1000061,
+      7125751
+   ],
+   "Material Description": "PPGL COIL TSB67S LG02 0.91X409",
+   "Product Code": [
+      "P2470",
+      "B18"
+   ],
+   "Product Name": "Copper Sheet Type A",
+   "Coil Number": "K347531888",
+   "Mother Coil Number": "K384829919",
+   "Coil Weight": 1.586,
+   "Coil Age": 734,
+   "Actual Width": 290,
+   "Actual Thickness": 0.82,
+   "Actual Length": 2839,
+   "Quality": "TSB67S",
+   "TDC": "E67S",
+   "Order Date": "11/15/2023",
+   "Customer Code": [
+      657358,
+      100061,
+      "Garcia Inc"
+   ]
+},
+ {
+   "Material Code": [
+      1000062,
+      7091000
+   ],
+   "Material Description": "PPGL COIL TSBM55 C162 0.38X375",
+   "Product Code": [
+      "P3372",
+      "C01"
+   ],
+   "Product Name": "Steel Sheet Type B",
+   "Coil Number": "K891037404",
+   "Mother Coil Number": "K373306024",
+   "Coil Weight": 1.942,
+   "Coil Age": 374,
+   "Actual Width": 1220,
+   "Actual Thickness": 1.89,
+   "Actual Length": 2153.9,
+   "Quality": "TSBH62",
+   "TDC": "E67S",
+   "Order Date": "9/15/2023",
+   "Customer Code": [
+      758129,
+      100062,
+      "Anderson, Flores and Williamson"
+   ]
+},
+ {
+   "Material Code": [
+      1000063,
+      3352116
+   ],
+   "Material Description": "H&T COIL TSB67S HPL3 1.13X1151",
+   "Product Code": [
+      "P6403",
+      "B18"
+   ],
+   "Product Name": "Copper Sheet Type A",
+   "Coil Number": "K754477001",
+   "Mother Coil Number": "K894671885",
+   "Coil Weight": 1.285,
+   "Coil Age": 385,
+   "Actual Width": 152.4,
+   "Actual Thickness": 2.03,
+   "Actual Length": 584.8,
+   "Quality": "TSB67S",
+   "TDC": "C162",
+   "Order Date": "6/14/2024",
+   "Customer Code": [
+      497550,
+      100063,
+      "Kirby-Hernandez"
+   ]
+},
+ {
+   "Material Code": [
+      1000064,
+      5516257
+   ],
+   "Material Description": "PPGL COIL TSB67S LG02 1.2X126",
+   "Product Code": [
+      "P8861",
+      "B18"
+   ],
+   "Product Name": "Aluminum Sheet Type C",
+   "Coil Number": "K343312009",
+   "Mother Coil Number": "K595184994",
+   "Coil Weight": 1.338,
+   "Coil Age": 710,
+   "Actual Width": 290,
+   "Actual Thickness": 0.55,
+   "Actual Length": 790.2,
+   "Quality": "TSBM55",
+   "TDC": "C162",
+   "Order Date": "8/29/2023",
+   "Customer Code": [
+      174212,
+      100064,
+      "Mcfarland, Morrison and Brown"
+   ]
+},
+ {
+   "Material Code": [
+      1000065,
+      1948490
+   ],
+   "Material Description": "H&T COIL TSBH62 C162 0.82X984",
+   "Product Code": [
+      "P9345",
+      "B28"
+   ],
+   "Product Name": "Aluminum Sheet Type A",
+   "Coil Number": "K905251243",
+   "Mother Coil Number": "K447440010",
+   "Coil Weight": 4.161,
+   "Coil Age": 197,
+   "Actual Width": 1220,
+   "Actual Thickness": 2.49,
+   "Actual Length": 2733.6,
+   "Quality": "Y550PL",
+   "TDC": "E67S",
+   "Order Date": "5/14/2025",
+   "Customer Code": [
+      909603,
+      100065,
+      "Williams and Sons"
+   ]
+},
+ {
+   "Material Code": [
+      1000066,
+      2566498
+   ],
+   "Material Description": "CRCA COIL TSBH62 HPL3 0.45X1227",
+   "Product Code": [
+      "P4881",
+      "B28"
+   ],
+   "Product Name": "Steel Sheet Type A",
+   "Coil Number": "K351546918",
+   "Mother Coil Number": "K576219243",
+   "Coil Weight": 1.272,
+   "Coil Age": 969,
+   "Actual Width": 90,
+   "Actual Thickness": 1.92,
+   "Actual Length": 1616.8,
+   "Quality": "Y550PL",
+   "TDC": "E67S",
+   "Order Date": "3/17/2025",
+   "Customer Code": [
+      320600,
+      100066,
+      "Cline, Whitaker and Hawkins"
+   ]
+},
+ {
+   "Material Code": [
+      1000067,
+      4501145
+   ],
+   "Material Description": "H&T COIL TSBH62 C162 0.86X822",
+   "Product Code": [
+      "P9891",
+      "C01"
+   ],
+   "Product Name": "Aluminum Sheet Type B",
+   "Coil Number": "K410169954",
+   "Mother Coil Number": "K268296294",
+   "Coil Weight": 1.211,
+   "Coil Age": 890,
+   "Actual Width": 152.4,
+   "Actual Thickness": 0.74,
+   "Actual Length": 1774.1,
+   "Quality": "TSBM55",
+   "TDC": "LG02",
+   "Order Date": "11/12/2023",
+   "Customer Code": [
+      496429,
+      100067,
+      "Williams LLC"
+   ]
+},
+ {
+   "Material Code": [
+      1000068,
+      5434095
+   ],
+   "Material Description": "CRCA COIL TSBH62 C162 1.14X1005",
+   "Product Code": [
+      "P8461",
+      "B28"
+   ],
+   "Product Name": "Aluminum Sheet Type B",
+   "Coil Number": "K566889464",
+   "Mother Coil Number": "K714510183",
+   "Coil Weight": 3.27,
+   "Coil Age": 929,
+   "Actual Width": 82,
+   "Actual Thickness": 1.69,
+   "Actual Length": 1545.9,
+   "Quality": "TSBH62",
+   "TDC": "E67S",
+   "Order Date": "12/16/2024",
+   "Customer Code": [
+      330884,
+      100068,
+      "Baker Group"
+   ]
+},
+ {
+   "Material Code": [
+      1000069,
+      2566204
+   ],
+   "Material Description": "PPGL COIL TSB67S LG02 0.73X1292",
+   "Product Code": [
+      "P4193",
+      "C01"
+   ],
+   "Product Name": "Steel Sheet Type B",
+   "Coil Number": "K294915135",
+   "Mother Coil Number": "K969106062",
+   "Coil Weight": 1.263,
+   "Coil Age": 681,
+   "Actual Width": 290,
+   "Actual Thickness": 2,
+   "Actual Length": 2488.2,
+   "Quality": "TSB67S",
+   "TDC": "E67S",
+   "Order Date": "11/8/2024",
+   "Customer Code": [
+      869358,
+      100069,
+      "Chang, Jones and Jackson"
+   ]
+},
+ {
+   "Material Code": [
+      1000070,
+      1462453
+   ],
+   "Material Description": "CRCA COIL TSBM55 LG02 1.05X630",
+   "Product Code": [
+      "P3201",
+      "B18"
+   ],
+   "Product Name": "Aluminum Sheet Type B",
+   "Coil Number": "K222012041",
+   "Mother Coil Number": "K867169597",
+   "Coil Weight": 0.717,
+   "Coil Age": 986,
+   "Actual Width": 290,
+   "Actual Thickness": 2.28,
+   "Actual Length": 1949.6,
+   "Quality": "Y550PL",
+   "TDC": "E67S",
+   "Order Date": "4/21/2025",
+   "Customer Code": [
+      209853,
+      100070,
+      "Carr-Norris"
+   ]
+},
+ {
+   "Material Code": [
+      1000071,
+      1091690
+   ],
+   "Material Description": "H&T COIL TSBH62 HPL3 0.92X1054",
+   "Product Code": [
+      "P4505",
+      "B18"
+   ],
+   "Product Name": "Copper Sheet Type B",
+   "Coil Number": "K354704742",
+   "Mother Coil Number": "K205077666",
+   "Coil Weight": 2.879,
+   "Coil Age": 954,
+   "Actual Width": 82,
+   "Actual Thickness": 0.34,
+   "Actual Length": 228.5,
+   "Quality": "Y550PL",
+   "TDC": "LG02",
+   "Order Date": "1/8/2024",
+   "Customer Code": [
+      750531,
+      100071,
+      "Robinson, Tucker and Hodges"
+   ]
+},
+ {
+   "Material Code": [
+      1000072,
+      9978096
+   ],
+   "Material Description": "CRCA COIL TSBM55 LG02 1.08X373",
+   "Product Code": [
+      "P6282",
+      "C01"
+   ],
+   "Product Name": "Copper Sheet Type B",
+   "Coil Number": "K840473378",
+   "Mother Coil Number": "K385761586",
+   "Coil Weight": 2.379,
+   "Coil Age": 222,
+   "Actual Width": 1220,
+   "Actual Thickness": 1.48,
+   "Actual Length": 578.5,
+   "Quality": "TSBM55",
+   "TDC": "HPL3",
+   "Order Date": "12/29/2023",
+   "Customer Code": [
+      970153,
+      100072,
+      "Mayo-Brown"
+   ]
+},
+ {
+   "Material Code": [
+      1000073,
+      5881848
+   ],
+   "Material Description": "CRCA COIL TSBH62 E67S 0.93X1013",
+   "Product Code": [
+      "P9344",
+      "B18"
+   ],
+   "Product Name": "Aluminum Sheet Type A",
+   "Coil Number": "K848119414",
+   "Mother Coil Number": "K523489105",
+   "Coil Weight": 4.93,
+   "Coil Age": 784,
+   "Actual Width": 82,
+   "Actual Thickness": 2.39,
+   "Actual Length": 137.5,
+   "Quality": "TSBH62",
+   "TDC": "LG02",
+   "Order Date": "9/7/2024",
+   "Customer Code": [
+      637480,
+      100073,
+      "Randall, James and Keith"
+   ]
+},
+ {
+   "Material Code": [
+      1000074,
+      9142327
+   ],
+   "Material Description": "H&T COIL TSBH62 C162 0.48X739",
+   "Product Code": [
+      "P7746",
+      "B28"
+   ],
+   "Product Name": "Aluminum Sheet Type C",
+   "Coil Number": "K994278354",
+   "Mother Coil Number": "K327467153",
+   "Coil Weight": 1.613,
+   "Coil Age": 111,
+   "Actual Width": 152.4,
+   "Actual Thickness": 2.15,
+   "Actual Length": 2527.8,
+   "Quality": "TSBH62",
+   "TDC": "LG02",
+   "Order Date": "7/25/2023",
+   "Customer Code": [
+      118028,
+      100074,
+      "Buchanan-Hebert"
+   ]
+},
+ {
+   "Material Code": [
+      1000075,
+      7621450
+   ],
+   "Material Description": "H&T COIL TSBH62 C162 0.86X398",
+   "Product Code": [
+      "P1633",
+      "B18"
+   ],
+   "Product Name": "Aluminum Sheet Type C",
+   "Coil Number": "K861136621",
+   "Mother Coil Number": "K952480095",
+   "Coil Weight": 3.502,
+   "Coil Age": 268,
+   "Actual Width": 82,
+   "Actual Thickness": 2.22,
+   "Actual Length": 1533.5,
+   "Quality": "TSB67S",
+   "TDC": "E67S",
+   "Order Date": "4/25/2025",
+   "Customer Code": [
+      860444,
+      100075,
+      "Taylor-Miles"
+   ]
+},
+ {
+   "Material Code": [
+      1000076,
+      8442841
+   ],
+   "Material Description": "CRCA COIL TSBH62 HPL3 1.08X831",
+   "Product Code": [
+      "P3978",
+      "B28"
+   ],
+   "Product Name": "Steel Sheet Type A",
+   "Coil Number": "K580865498",
+   "Mother Coil Number": "K524315368",
+   "Coil Weight": 2.727,
+   "Coil Age": 300,
+   "Actual Width": 90,
+   "Actual Thickness": 1.39,
+   "Actual Length": 2775.1,
+   "Quality": "TSBM55",
+   "TDC": "LG02",
+   "Order Date": "3/3/2025",
+   "Customer Code": [
+      689788,
+      100076,
+      "Johnson-Roberts"
+   ]
+},
+ {
+   "Material Code": [
+      1000077,
+      3638810
+   ],
+   "Material Description": "PPGL COIL TSB67S E67S 1.07X328",
+   "Product Code": [
+      "P5286",
+      "C01"
+   ],
+   "Product Name": "Steel Sheet Type A",
+   "Coil Number": "K397614200",
+   "Mother Coil Number": "K532853121",
+   "Coil Weight": 4.957,
+   "Coil Age": 497,
+   "Actual Width": 82,
+   "Actual Thickness": 1.94,
+   "Actual Length": 1563.7,
+   "Quality": "TSB67S",
+   "TDC": "LG02",
+   "Order Date": "7/20/2025",
+   "Customer Code": [
+      571710,
+      100077,
+      "Rollins-Jones"
+   ]
+},
+ {
+   "Material Code": [
+      1000078,
+      5491010
+   ],
+   "Material Description": "PPGL COIL TSBH62 C162 0.85X829",
+   "Product Code": [
+      "P8463",
+      "B28"
+   ],
+   "Product Name": "Copper Sheet Type B",
+   "Coil Number": "K848807052",
+   "Mother Coil Number": "K723848457",
+   "Coil Weight": 1.372,
+   "Coil Age": 547,
+   "Actual Width": 90,
+   "Actual Thickness": 0.95,
+   "Actual Length": 1310.8,
+   "Quality": "TSBM55",
+   "TDC": "E67S",
+   "Order Date": "12/9/2023",
+   "Customer Code": [
+      351383,
+      100078,
+      "Davis-Wyatt"
+   ]
+},
+ {
+   "Material Code": [
+      1000079,
+      2648022
+   ],
+   "Material Description": "PPGL COIL TSB67S HPL3 0.75X864",
+   "Product Code": [
+      "P9743",
+      "C01"
+   ],
+   "Product Name": "Aluminum Sheet Type B",
+   "Coil Number": "K386669442",
+   "Mother Coil Number": "K600753547",
+   "Coil Weight": 5.536,
+   "Coil Age": 144,
+   "Actual Width": 82,
+   "Actual Thickness": 1.08,
+   "Actual Length": 1065.7,
+   "Quality": "TSB67S",
+   "TDC": "LG02",
+   "Order Date": "9/17/2023",
+   "Customer Code": [
+      580272,
+      100079,
+      "Silva Group"
+   ]
+},
+ {
+   "Material Code": [
+      1000080,
+      2458469
+   ],
+   "Material Description": "H&T COIL TSBM55 E67S 0.46X1178",
+   "Product Code": [
+      "P6817",
+      "B28"
+   ],
+   "Product Name": "Copper Sheet Type A",
+   "Coil Number": "K113017723",
+   "Mother Coil Number": "K886244714",
+   "Coil Weight": 2.82,
+   "Coil Age": 805,
+   "Actual Width": 90,
+   "Actual Thickness": 2.09,
+   "Actual Length": 2906.3,
+   "Quality": "TSB67S",
+   "TDC": "E67S",
+   "Order Date": "7/3/2025",
+   "Customer Code": [
+      267938,
+      100080,
+      "Molina-Keller"
+   ]
+},
+ {
+   "Material Code": [
+      1000081,
+      8351685
+   ],
+   "Material Description": "CRCA COIL TSB67S C162 1.07X196",
+   "Product Code": [
+      "P6849",
+      "B28"
+   ],
+   "Product Name": "Aluminum Sheet Type B",
+   "Coil Number": "K687967281",
+   "Mother Coil Number": "K950784979",
+   "Coil Weight": 5.966,
+   "Coil Age": 251,
+   "Actual Width": 82,
+   "Actual Thickness": 2.29,
+   "Actual Length": 1795.2,
+   "Quality": "TSB67S",
+   "TDC": "HPL3",
+   "Order Date": "10/21/2024",
+   "Customer Code": [
+      355528,
+      100081,
+      "Marshall-Dean"
+   ]
+},
+ {
+   "Material Code": [
+      1000082,
+      9067876
+   ],
+   "Material Description": "CRCA COIL TSBH62 HPL3 0.74X326",
+   "Product Code": [
+      "P4923",
+      "B18"
+   ],
+   "Product Name": "Copper Sheet Type A",
+   "Coil Number": "K176383680",
+   "Mother Coil Number": "K583544897",
+   "Coil Weight": 1.588,
+   "Coil Age": 768,
+   "Actual Width": 290,
+   "Actual Thickness": 0.44,
+   "Actual Length": 2785.7,
+   "Quality": "TSB67S",
+   "TDC": "LG02",
+   "Order Date": "3/27/2025",
+   "Customer Code": [
+      824551,
+      100082,
+      "Russell, Campbell and Arroyo"
+   ]
+},
+ {
+   "Material Code": [
+      1000083,
+      7862293
+   ],
+   "Material Description": "PPGL COIL TSB67S LG02 0.89X93",
+   "Product Code": [
+      "P6701",
+      "B18"
+   ],
+   "Product Name": "Copper Sheet Type A",
+   "Coil Number": "K314319239",
+   "Mother Coil Number": "K423984206",
+   "Coil Weight": 2.709,
+   "Coil Age": 370,
+   "Actual Width": 152.4,
+   "Actual Thickness": 1.64,
+   "Actual Length": 2880.6,
+   "Quality": "TSB67S",
+   "TDC": "E67S",
+   "Order Date": "5/9/2024",
+   "Customer Code": [
+      648828,
+      100083,
+      "Price-Hanson"
+   ]
+},
+ {
+   "Material Code": [
+      1000084,
+      8589278
+   ],
+   "Material Description": "PPGL COIL TSBM55 C162 0.87X829",
+   "Product Code": [
+      "P5789",
+      "C01"
+   ],
+   "Product Name": "Steel Sheet Type A",
+   "Coil Number": "K968874976",
+   "Mother Coil Number": "K100458264",
+   "Coil Weight": 3.254,
+   "Coil Age": 993,
+   "Actual Width": 90,
+   "Actual Thickness": 2.23,
+   "Actual Length": 2653.7,
+   "Quality": "TSBM55",
+   "TDC": "E67S",
+   "Order Date": "3/16/2024",
+   "Customer Code": [
+      869122,
+      100084,
+      "Norris, Price and Jones"
+   ]
+},
+ {
+   "Material Code": [
+      1000085,
+      8708721
+   ],
+   "Material Description": "PPGL COIL TSBH62 C162 0.43X390",
+   "Product Code": [
+      "P2547",
+      "C01"
+   ],
+   "Product Name": "Aluminum Sheet Type B",
+   "Coil Number": "K698345607",
+   "Mother Coil Number": "K275507378",
+   "Coil Weight": 3.261,
+   "Coil Age": 424,
+   "Actual Width": 290,
+   "Actual Thickness": 1.75,
+   "Actual Length": 1668.5,
+   "Quality": "TSBM55",
+   "TDC": "HPL3",
+   "Order Date": "7/21/2024",
+   "Customer Code": [
+      898940,
+      100085,
+      "Fitzpatrick Ltd"
+   ]
+},
+ {
+   "Material Code": [
+      1000086,
+      2564941
+   ],
+   "Material Description": "PPGL COIL TSBM55 C162 1.05X955",
+   "Product Code": [
+      "P1993",
+      "B18"
+   ],
+   "Product Name": "Copper Sheet Type C",
+   "Coil Number": "K553380415",
+   "Mother Coil Number": "K800117792",
+   "Coil Weight": 3.283,
+   "Coil Age": 875,
+   "Actual Width": 1220,
+   "Actual Thickness": 1.89,
+   "Actual Length": 534.5,
+   "Quality": "Y550PL",
+   "TDC": "C162",
+   "Order Date": "12/18/2024",
+   "Customer Code": [
+      363461,
+      100086,
+      "Davis-Bradley"
+   ]
+},
+ {
+   "Material Code": [
+      1000087,
+      8425173
+   ],
+   "Material Description": "CRCA COIL TSBH62 HPL3 0.41X786",
+   "Product Code": [
+      "P8548",
+      "B28"
+   ],
+   "Product Name": "Copper Sheet Type B",
+   "Coil Number": "K909793843",
+   "Mother Coil Number": "K508642375",
+   "Coil Weight": 2.581,
+   "Coil Age": 241,
+   "Actual Width": 1220,
+   "Actual Thickness": 1.07,
+   "Actual Length": 265.8,
+   "Quality": "TSBH62",
+   "TDC": "E67S",
+   "Order Date": "4/15/2024",
+   "Customer Code": [
+      147042,
+      100087,
+      "King Ltd"
+   ]
+},
+ {
+   "Material Code": [
+      1000088,
+      4489131
+   ],
+   "Material Description": "PPGL COIL TSBM55 LG02 0.59X516",
+   "Product Code": [
+      "P4508",
+      "C01"
+   ],
+   "Product Name": "Copper Sheet Type B",
+   "Coil Number": "K903864244",
+   "Mother Coil Number": "K477104865",
+   "Coil Weight": 0.51,
+   "Coil Age": 726,
+   "Actual Width": 152.4,
+   "Actual Thickness": 1.13,
+   "Actual Length": 2513.8,
+   "Quality": "TSBH62",
+   "TDC": "C162",
+   "Order Date": "10/9/2024",
+   "Customer Code": [
+      203738,
+      100088,
+      "Arnold Inc"
+   ]
+},
+ {
+   "Material Code": [
+      1000089,
+      7480406
+   ],
+   "Material Description": "PPGL COIL TSB67S E67S 0.87X258",
+   "Product Code": [
+      "P3928",
+      "B28"
+   ],
+   "Product Name": "Steel Sheet Type C",
+   "Coil Number": "K358450955",
+   "Mother Coil Number": "K191893481",
+   "Coil Weight": 3.597,
+   "Coil Age": 830,
+   "Actual Width": 90,
+   "Actual Thickness": 0.68,
+   "Actual Length": 1026.3,
+   "Quality": "TSBM55",
+   "TDC": "LG02",
+   "Order Date": "5/24/2024",
+   "Customer Code": [
+      485423,
+      100089,
+      "Nguyen, Garza and Jones"
+   ]
+},
+ {
+   "Material Code": [
+      1000090,
+      2250228
+   ],
+   "Material Description": "PPGL COIL TSBM55 C162 0.53X282",
+   "Product Code": [
+      "P5917",
+      "C01"
+   ],
+   "Product Name": "Copper Sheet Type C",
+   "Coil Number": "K670298749",
+   "Mother Coil Number": "K770304862",
+   "Coil Weight": 5,
+   "Coil Age": 227,
+   "Actual Width": 152.4,
+   "Actual Thickness": 1.87,
+   "Actual Length": 880.7,
+   "Quality": "TSBH62",
+   "TDC": "LG02",
+   "Order Date": "4/4/2024",
+   "Customer Code": [
+      613428,
+      100090,
+      "Morgan, Baker and Aguirre"
+   ]
+},
+ {
+   "Material Code": [
+      1000091,
+      5146892
+   ],
+   "Material Description": "PPGL COIL TSB67S LG02 1.2X1253",
+   "Product Code": [
+      "P5714",
+      "C01"
+   ],
+   "Product Name": "Aluminum Sheet Type C",
+   "Coil Number": "K261191165",
+   "Mother Coil Number": "K371947019",
+   "Coil Weight": 5.203,
+   "Coil Age": 611,
+   "Actual Width": 152.4,
+   "Actual Thickness": 1.36,
+   "Actual Length": 1700,
+   "Quality": "TSB67S",
+   "TDC": "HPL3",
+   "Order Date": "4/1/2025",
+   "Customer Code": [
+      214013,
+      100091,
+      "Petty-Summers"
+   ]
+},
+ {
+   "Material Code": [
+      1000092,
+      4953792
+   ],
+   "Material Description": "CRCA COIL TSB67S C162 0.34X824",
+   "Product Code": [
+      "P9383",
+      "C01"
+   ],
+   "Product Name": "Aluminum Sheet Type B",
+   "Coil Number": "K752071632",
+   "Mother Coil Number": "K323812294",
+   "Coil Weight": 4.013,
+   "Coil Age": 366,
+   "Actual Width": 290,
+   "Actual Thickness": 1.12,
+   "Actual Length": 1765.5,
+   "Quality": "TSBM55",
+   "TDC": "C162",
+   "Order Date": "12/17/2024",
+   "Customer Code": [
+      195375,
+      100092,
+      "Adams-Atkinson"
+   ]
+},
+ {
+   "Material Code": [
+      1000093,
+      7981480
+   ],
+   "Material Description": "PPGL COIL TSBH62 HPL3 1.18X1233",
+   "Product Code": [
+      "P8533",
+      "B28"
+   ],
+   "Product Name": "Copper Sheet Type A",
+   "Coil Number": "K588815724",
+   "Mother Coil Number": "K728632646",
+   "Coil Weight": 5.385,
+   "Coil Age": 405,
+   "Actual Width": 152.4,
+   "Actual Thickness": 0.73,
+   "Actual Length": 1151.8,
+   "Quality": "Y550PL",
+   "TDC": "HPL3",
+   "Order Date": "6/9/2025",
+   "Customer Code": [
+      345006,
+      100093,
+      "Morgan-Morgan"
+   ]
+},
+ {
+   "Material Code": [
+      1000094,
+      7411941
+   ],
+   "Material Description": "H&T COIL TSB67S LG02 0.83X1102",
+   "Product Code": [
+      "P5673",
+      "B28"
+   ],
+   "Product Name": "Copper Sheet Type C",
+   "Coil Number": "K987321842",
+   "Mother Coil Number": "K315711549",
+   "Coil Weight": 5.332,
+   "Coil Age": 816,
+   "Actual Width": 1220,
+   "Actual Thickness": 1.22,
+   "Actual Length": 2238.6,
+   "Quality": "TSB67S",
+   "TDC": "C162",
+   "Order Date": "11/14/2023",
+   "Customer Code": [
+      600399,
+      100094,
+      "Walters-Williams"
+   ]
+},
+ {
+   "Material Code": [
+      1000095,
+      4058927
+   ],
+   "Material Description": "PPGL COIL TSBH62 E67S 0.71X722",
+   "Product Code": [
+      "P9781",
+      "B28"
+   ],
+   "Product Name": "Copper Sheet Type C",
+   "Coil Number": "K893061858",
+   "Mother Coil Number": "K690151769",
+   "Coil Weight": 5.623,
+   "Coil Age": 898,
+   "Actual Width": 1220,
+   "Actual Thickness": 0.85,
+   "Actual Length": 1641.4,
+   "Quality": "TSBM55",
+   "TDC": "HPL3",
+   "Order Date": "7/20/2025",
+   "Customer Code": [
+      590022,
+      100095,
+      "Parker and Sons"
+   ]
+},
+ {
+   "Material Code": [
+      1000096,
+      6355770
+   ],
+   "Material Description": "PPGL COIL TSBM55 LG02 0.88X103",
+   "Product Code": [
+      "P9788",
+      "C01"
+   ],
+   "Product Name": "Aluminum Sheet Type C",
+   "Coil Number": "K523544017",
+   "Mother Coil Number": "K572217256",
+   "Coil Weight": 2.513,
+   "Coil Age": 503,
+   "Actual Width": 90,
+   "Actual Thickness": 1.25,
+   "Actual Length": 362.4,
+   "Quality": "Y550PL",
+   "TDC": "HPL3",
+   "Order Date": "5/19/2025",
+   "Customer Code": [
+      731031,
+      100096,
+      "Horn Ltd"
+   ]
+},
+ {
+   "Material Code": [
+      1000097,
+      9692555
+   ],
+   "Material Description": "CRCA COIL TSBH62 C162 0.36X984",
+   "Product Code": [
+      "P3310",
+      "B28"
+   ],
+   "Product Name": "Aluminum Sheet Type A",
+   "Coil Number": "K221244229",
+   "Mother Coil Number": "K662586510",
+   "Coil Weight": 3.538,
+   "Coil Age": 792,
+   "Actual Width": 90,
+   "Actual Thickness": 2.43,
+   "Actual Length": 2497.6,
+   "Quality": "Y550PL",
+   "TDC": "HPL3",
+   "Order Date": "1/3/2025",
+   "Customer Code": [
+      357519,
+      100097,
+      "Vasquez, Johnson and Mendoza"
+   ]
+},
+ {
+   "Material Code": [
+      1000098,
+      4006331
+   ],
+   "Material Description": "H&T COIL TSBM55 C162 0.78X1028",
+   "Product Code": [
+      "P4223",
+      "B18"
+   ],
+   "Product Name": "Steel Sheet Type B",
+   "Coil Number": "K938708605",
+   "Mother Coil Number": "K996182984",
+   "Coil Weight": 3.802,
+   "Coil Age": 746,
+   "Actual Width": 290,
+   "Actual Thickness": 1.47,
+   "Actual Length": 153.9,
+   "Quality": "Y550PL",
+   "TDC": "E67S",
+   "Order Date": "7/4/2024",
+   "Customer Code": [
+      275668,
+      100098,
+      "Armstrong Inc"
+   ]
+},
+ {
+   "Material Code": [
+      1000099,
+      7027636
+   ],
+   "Material Description": "CRCA COIL TSBH62 C162 0.64X475",
+   "Product Code": [
+      "P6266",
+      "B28"
+   ],
+   "Product Name": "Copper Sheet Type B",
+   "Coil Number": "K277228208",
+   "Mother Coil Number": "K953793698",
+   "Coil Weight": 0.519,
+   "Coil Age": 800,
+   "Actual Width": 152.4,
+   "Actual Thickness": 1.91,
+   "Actual Length": 2955.5,
+   "Quality": "Y550PL",
+   "TDC": "C162",
+   "Order Date": "11/10/2023",
+   "Customer Code": [
+      787400,
+      100099,
+      "Black-Scott"
+   ]
+},
+ {
+   "Material Code": [
+      1000100,
+      9987450
+   ],
+   "Material Description": "PPGL COIL TSBH62 LG02 0.65X678",
+   "Product Code": [
+      "P4292",
+      "B18"
+   ],
+   "Product Name": "Copper Sheet Type A",
+   "Coil Number": "K393977314",
+   "Mother Coil Number": "K186986812",
+   "Coil Weight": 3.074,
+   "Coil Age": 673,
+   "Actual Width": 82,
+   "Actual Thickness": 1.36,
+   "Actual Length": 384.9,
+   "Quality": "TSBH62",
+   "TDC": "E67S",
+   "Order Date": "11/25/2024",
+   "Customer Code": [
+      629050,
+      100100,
+      "Turner LLC"
+   ]
+},
+ {
+   "Material Code": [
+      1000101,
+      6057479
+   ],
+   "Material Description": "CRCA COIL TSB67S C162 0.33X477",
+   "Product Code": [
+      "P4768",
+      "B18"
+   ],
+   "Product Name": "Aluminum Sheet Type C",
+   "Coil Number": "K649577794",
+   "Mother Coil Number": "K198124070",
+   "Coil Weight": 4.086,
+   "Coil Age": 996,
+   "Actual Width": 90,
+   "Actual Thickness": 0.87,
+   "Actual Length": 2799.4,
+   "Quality": "TSBM55",
+   "TDC": "LG02",
+   "Order Date": "10/29/2024",
+   "Customer Code": [
+      534306,
+      100101,
+      "Tran LLC"
+   ]
+},
+ {
+   "Material Code": [
+      1000102,
+      8167002
+   ],
+   "Material Description": "H&T COIL TSBM55 HPL3 0.32X929",
+   "Product Code": [
+      "P1112",
+      "B18"
+   ],
+   "Product Name": "Copper Sheet Type A",
+   "Coil Number": "K221709049",
+   "Mother Coil Number": "K540357470",
+   "Coil Weight": 1.487,
+   "Coil Age": 237,
+   "Actual Width": 90,
+   "Actual Thickness": 1.4,
+   "Actual Length": 556.5,
+   "Quality": "TSBH62",
+   "TDC": "LG02",
+   "Order Date": "9/19/2024",
+   "Customer Code": [
+      947336,
+      100102,
+      "Love Group"
+   ]
+},
+ {
+   "Material Code": [
+      1000103,
+      5950455
+   ],
+   "Material Description": "H&T COIL TSBH62 LG02 0.48X453",
+   "Product Code": [
+      "P1293",
+      "B28"
+   ],
+   "Product Name": "Copper Sheet Type A",
+   "Coil Number": "K709631477",
+   "Mother Coil Number": "K784211589",
+   "Coil Weight": 5.632,
+   "Coil Age": 880,
+   "Actual Width": 1220,
+   "Actual Thickness": 1.26,
+   "Actual Length": 186.3,
+   "Quality": "TSB67S",
+   "TDC": "LG02",
+   "Order Date": "10/12/2023",
+   "Customer Code": [
+      945933,
+      100103,
+      "Smith Inc"
+   ]
+},
+ {
+   "Material Code": [
+      1000104,
+      6674748
+   ],
+   "Material Description": "CRCA COIL TSB67S HPL3 0.96X365",
+   "Product Code": [
+      "P7322",
+      "B18"
+   ],
+   "Product Name": "Steel Sheet Type A",
+   "Coil Number": "K494783711",
+   "Mother Coil Number": "K531635829",
+   "Coil Weight": 5.296,
+   "Coil Age": 244,
+   "Actual Width": 82,
+   "Actual Thickness": 2.22,
+   "Actual Length": 1487.3,
+   "Quality": "Y550PL",
+   "TDC": "LG02",
+   "Order Date": "11/19/2023",
+   "Customer Code": [
+      913336,
+      100104,
+      "Bray-Franklin"
+   ]
+},
+ {
+   "Material Code": [
+      1000105,
+      3682461
+   ],
+   "Material Description": "CRCA COIL TSBH62 HPL3 0.84X1278",
+   "Product Code": [
+      "P5078",
+      "C01"
+   ],
+   "Product Name": "Steel Sheet Type A",
+   "Coil Number": "K674612348",
+   "Mother Coil Number": "K935597869",
+   "Coil Weight": 6,
+   "Coil Age": 999,
+   "Actual Width": 90,
+   "Actual Thickness": 1.73,
+   "Actual Length": 2968.8,
+   "Quality": "TSBM55",
+   "TDC": "LG02",
+   "Order Date": "5/19/2024",
+   "Customer Code": [
+      641335,
+      100105,
+      "Salazar-Simmons"
+   ]
+},
+ {
+   "Material Code": [
+      1000106,
+      5502977
+   ],
+   "Material Description": "PPGL COIL TSBM55 C162 1.1X657",
+   "Product Code": [
+      "P7481",
+      "C01"
+   ],
+   "Product Name": "Copper Sheet Type C",
+   "Coil Number": "K779018766",
+   "Mother Coil Number": "K105063040",
+   "Coil Weight": 1.843,
+   "Coil Age": 865,
+   "Actual Width": 152.4,
+   "Actual Thickness": 1,
+   "Actual Length": 2818.5,
+   "Quality": "TSB67S",
+   "TDC": "LG02",
+   "Order Date": "3/18/2025",
+   "Customer Code": [
+      761927,
+      100106,
+      "Ellis-Alvarez"
+   ]
+},
+ {
+   "Material Code": [
+      1000107,
+      6443036
+   ],
+   "Material Description": "H&T COIL TSB67S LG02 0.94X489",
+   "Product Code": [
+      "P3536",
+      "B18"
+   ],
+   "Product Name": "Copper Sheet Type A",
+   "Coil Number": "K979860891",
+   "Mother Coil Number": "K865875245",
+   "Coil Weight": 1.613,
+   "Coil Age": 298,
+   "Actual Width": 152.4,
+   "Actual Thickness": 0.32,
+   "Actual Length": 641.6,
+   "Quality": "Y550PL",
+   "TDC": "C162",
+   "Order Date": "6/20/2025",
+   "Customer Code": [
+      726860,
+      100107,
+      "Martinez Group"
+   ]
+},
+ {
+   "Material Code": [
+      1000108,
+      9898796
+   ],
+   "Material Description": "PPGL COIL TSBM55 C162 0.32X1274",
+   "Product Code": [
+      "P9346",
+      "B18"
+   ],
+   "Product Name": "Copper Sheet Type A",
+   "Coil Number": "K399310123",
+   "Mother Coil Number": "K550483939",
+   "Coil Weight": 3.78,
+   "Coil Age": 605,
+   "Actual Width": 152.4,
+   "Actual Thickness": 2.27,
+   "Actual Length": 2755.4,
+   "Quality": "TSBM55",
+   "TDC": "HPL3",
+   "Order Date": "3/5/2025",
+   "Customer Code": [
+      337016,
+      100108,
+      "Kennedy-Jones"
+   ]
+},
+ {
+   "Material Code": [
+      1000109,
+      9036658
+   ],
+   "Material Description": "PPGL COIL TSBM55 LG02 0.61X939",
+   "Product Code": [
+      "P5331",
+      "B28"
+   ],
+   "Product Name": "Steel Sheet Type B",
+   "Coil Number": "K505369401",
+   "Mother Coil Number": "K325502640",
+   "Coil Weight": 4.859,
+   "Coil Age": 531,
+   "Actual Width": 290,
+   "Actual Thickness": 0.84,
+   "Actual Length": 1644.6,
+   "Quality": "TSB67S",
+   "TDC": "C162",
+   "Order Date": "4/8/2024",
+   "Customer Code": [
+      589720,
+      100109,
+      "Haney-Richards"
+   ]
+},
+ {
+   "Material Code": [
+      1000110,
+      1598317
+   ],
+   "Material Description": "PPGL COIL TSB67S C162 0.6X323",
+   "Product Code": [
+      "P7219",
+      "B28"
+   ],
+   "Product Name": "Aluminum Sheet Type A",
+   "Coil Number": "K813154528",
+   "Mother Coil Number": "K170239831",
+   "Coil Weight": 2.288,
+   "Coil Age": 443,
+   "Actual Width": 152.4,
+   "Actual Thickness": 1.46,
+   "Actual Length": 736,
+   "Quality": "TSBM55",
+   "TDC": "HPL3",
+   "Order Date": "10/30/2024",
+   "Customer Code": [
+      956268,
+      100110,
+      "Hernandez-Rogers"
+   ]
+},
+ {
+   "Material Code": [
+      1000111,
+      2421062
+   ],
+   "Material Description": "H&T COIL TSBH62 LG02 0.8X141",
+   "Product Code": [
+      "P4921",
+      "C01"
+   ],
+   "Product Name": "Steel Sheet Type A",
+   "Coil Number": "K164257453",
+   "Mother Coil Number": "K148369639",
+   "Coil Weight": 5.643,
+   "Coil Age": 755,
+   "Actual Width": 1220,
+   "Actual Thickness": 1.13,
+   "Actual Length": 670.7,
+   "Quality": "TSB67S",
+   "TDC": "LG02",
+   "Order Date": "4/29/2024",
+   "Customer Code": [
+      425833,
+      100111,
+      "Bowers, Mcfarland and Atkinson"
+   ]
+},
+ {
+   "Material Code": [
+      1000112,
+      1738406
+   ],
+   "Material Description": "CRCA COIL TSBM55 C162 0.41X451",
+   "Product Code": [
+      "P8958",
+      "B28"
+   ],
+   "Product Name": "Aluminum Sheet Type B",
+   "Coil Number": "K708320775",
+   "Mother Coil Number": "K312611129",
+   "Coil Weight": 5.455,
+   "Coil Age": 299,
+   "Actual Width": 1220,
+   "Actual Thickness": 2.17,
+   "Actual Length": 951.6,
+   "Quality": "TSB67S",
+   "TDC": "HPL3",
+   "Order Date": "7/16/2024",
+   "Customer Code": [
+      444867,
+      100112,
+      "Stuart-Logan"
+   ]
+},
+ {
+   "Material Code": [
+      1000113,
+      9654431
+   ],
+   "Material Description": "PPGL COIL TSBH62 C162 1.14X1258",
+   "Product Code": [
+      "P3276",
+      "B28"
+   ],
+   "Product Name": "Copper Sheet Type B",
+   "Coil Number": "K150954579",
+   "Mother Coil Number": "K446127084",
+   "Coil Weight": 3.245,
+   "Coil Age": 852,
+   "Actual Width": 90,
+   "Actual Thickness": 1.34,
+   "Actual Length": 914.3,
+   "Quality": "Y550PL",
+   "TDC": "HPL3",
+   "Order Date": "8/26/2024",
+   "Customer Code": [
+      966765,
+      100113,
+      "Carroll, Murphy and Cabrera"
+   ]
+},
+ {
+   "Material Code": [
+      1000114,
+      1872708
+   ],
+   "Material Description": "PPGL COIL TSB67S C162 0.87X318",
+   "Product Code": [
+      "P6600",
+      "B28"
+   ],
+   "Product Name": "Aluminum Sheet Type A",
+   "Coil Number": "K147495703",
+   "Mother Coil Number": "K841345194",
+   "Coil Weight": 2.174,
+   "Coil Age": 367,
+   "Actual Width": 152.4,
+   "Actual Thickness": 2.32,
+   "Actual Length": 683.6,
+   "Quality": "TSBH62",
+   "TDC": "HPL3",
+   "Order Date": "9/3/2023",
+   "Customer Code": [
+      164317,
+      100114,
+      "Johnson, Taylor and Johnston"
+   ]
+},
+ {
+   "Material Code": [
+      1000115,
+      1861600
+   ],
+   "Material Description": "CRCA COIL TSBH62 LG02 0.85X980",
+   "Product Code": [
+      "P5787",
+      "B28"
+   ],
+   "Product Name": "Copper Sheet Type C",
+   "Coil Number": "K496170566",
+   "Mother Coil Number": "K221241186",
+   "Coil Weight": 4.574,
+   "Coil Age": 758,
+   "Actual Width": 290,
+   "Actual Thickness": 0.62,
+   "Actual Length": 1458.5,
+   "Quality": "Y550PL",
+   "TDC": "E67S",
+   "Order Date": "6/10/2025",
+   "Customer Code": [
+      313542,
+      100115,
+      "Patterson Inc"
+   ]
+},
+ {
+   "Material Code": [
+      1000116,
+      8253806
+   ],
+   "Material Description": "PPGL COIL TSBH62 C162 0.37X108",
+   "Product Code": [
+      "P2177",
+      "B28"
+   ],
+   "Product Name": "Copper Sheet Type B",
+   "Coil Number": "K567568046",
+   "Mother Coil Number": "K524860211",
+   "Coil Weight": 2.205,
+   "Coil Age": 767,
+   "Actual Width": 290,
+   "Actual Thickness": 1.05,
+   "Actual Length": 2941.2,
+   "Quality": "TSBH62",
+   "TDC": "HPL3",
+   "Order Date": "5/18/2024",
+   "Customer Code": [
+      655521,
+      100116,
+      "Nelson Ltd"
+   ]
+},
+ {
+   "Material Code": [
+      1000117,
+      9808718
+   ],
+   "Material Description": "PPGL COIL TSBM55 LG02 0.97X513",
+   "Product Code": [
+      "P6782",
+      "B28"
+   ],
+   "Product Name": "Copper Sheet Type B",
+   "Coil Number": "K717800347",
+   "Mother Coil Number": "K283656857",
+   "Coil Weight": 1.445,
+   "Coil Age": 116,
+   "Actual Width": 90,
+   "Actual Thickness": 2.25,
+   "Actual Length": 1383.2,
+   "Quality": "Y550PL",
+   "TDC": "LG02",
+   "Order Date": "4/25/2025",
+   "Customer Code": [
+      605199,
+      100117,
+      "Ellis-Barry"
+   ]
+},
+ {
+   "Material Code": [
+      1000118,
+      5208629
+   ],
+   "Material Description": "CRCA COIL TSBH62 HPL3 1.0X769",
+   "Product Code": [
+      "P4327",
+      "B28"
+   ],
+   "Product Name": "Copper Sheet Type A",
+   "Coil Number": "K844422362",
+   "Mother Coil Number": "K690119212",
+   "Coil Weight": 3.997,
+   "Coil Age": 116,
+   "Actual Width": 290,
+   "Actual Thickness": 1.77,
+   "Actual Length": 2605,
+   "Quality": "Y550PL",
+   "TDC": "HPL3",
+   "Order Date": "8/6/2024",
+   "Customer Code": [
+      267635,
+      100118,
+      "Miller-Ferguson"
+   ]
+},
+ {
+   "Material Code": [
+      1000119,
+      3873968
+   ],
+   "Material Description": "PPGL COIL TSBH62 C162 1.04X946",
+   "Product Code": [
+      "P9761",
+      "B18"
+   ],
+   "Product Name": "Steel Sheet Type A",
+   "Coil Number": "K871609301",
+   "Mother Coil Number": "K214021427",
+   "Coil Weight": 3.648,
+   "Coil Age": 317,
+   "Actual Width": 1220,
+   "Actual Thickness": 0.66,
+   "Actual Length": 453.7,
+   "Quality": "TSBH62",
+   "TDC": "E67S",
+   "Order Date": "6/1/2024",
+   "Customer Code": [
+      235553,
+      100119,
+      "Carter, Stout and Jones"
+   ]
+},
+ {
+   "Material Code": [
+      1000120,
+      9560344
+   ],
+   "Material Description": "CRCA COIL TSBH62 LG02 0.85X142",
+   "Product Code": [
+      "P1531",
+      "C01"
+   ],
+   "Product Name": "Aluminum Sheet Type B",
+   "Coil Number": "K174134902",
+   "Mother Coil Number": "K343772802",
+   "Coil Weight": 5.287,
+   "Coil Age": 336,
+   "Actual Width": 82,
+   "Actual Thickness": 2.35,
+   "Actual Length": 1021.4,
+   "Quality": "Y550PL",
+   "TDC": "E67S",
+   "Order Date": "3/17/2024",
+   "Customer Code": [
+      548294,
+      100120,
+      "Fletcher Inc"
+   ]
+},
+ {
+   "Material Code": [
+      1000121,
+      7455847
+   ],
+   "Material Description": "PPGL COIL TSBH62 C162 0.68X788",
+   "Product Code": [
+      "P3697",
+      "B28"
+   ],
+   "Product Name": "Copper Sheet Type B",
+   "Coil Number": "K327880715",
+   "Mother Coil Number": "K402588107",
+   "Coil Weight": 3.753,
+   "Coil Age": 709,
+   "Actual Width": 290,
+   "Actual Thickness": 1.83,
+   "Actual Length": 1987.3,
+   "Quality": "TSB67S",
+   "TDC": "HPL3",
+   "Order Date": "5/1/2025",
+   "Customer Code": [
+      158220,
+      100121,
+      "Ingram LLC"
+   ]
+},
+ {
+   "Material Code": [
+      1000122,
+      3510760
+   ],
+   "Material Description": "PPGL COIL TSBH62 C162 0.39X1018",
+   "Product Code": [
+      "P9656",
+      "C01"
+   ],
+   "Product Name": "Steel Sheet Type A",
+   "Coil Number": "K152724848",
+   "Mother Coil Number": "K612860100",
+   "Coil Weight": 1.581,
+   "Coil Age": 439,
+   "Actual Width": 82,
+   "Actual Thickness": 1.51,
+   "Actual Length": 2787.8,
+   "Quality": "TSBM55",
+   "TDC": "HPL3",
+   "Order Date": "6/22/2024",
+   "Customer Code": [
+      668280,
+      100122,
+      "Stone, Murray and Anderson"
+   ]
+},
+ {
+   "Material Code": [
+      1000123,
+      2707552
+   ],
+   "Material Description": "PPGL COIL TSBM55 E67S 0.39X918",
+   "Product Code": [
+      "P7443",
+      "B28"
+   ],
+   "Product Name": "Steel Sheet Type A",
+   "Coil Number": "K673521613",
+   "Mother Coil Number": "K963647140",
+   "Coil Weight": 1.758,
+   "Coil Age": 703,
+   "Actual Width": 90,
+   "Actual Thickness": 1.76,
+   "Actual Length": 136.8,
+   "Quality": "Y550PL",
+   "TDC": "C162",
+   "Order Date": "12/2/2023",
+   "Customer Code": [
+      667228,
+      100123,
+      "Fritz, Jordan and Butler"
+   ]
+},
+ {
+   "Material Code": [
+      1000124,
+      1431313
+   ],
+   "Material Description": "CRCA COIL TSB67S LG02 1.07X516",
+   "Product Code": [
+      "P3163",
+      "B18"
+   ],
+   "Product Name": "Aluminum Sheet Type C",
+   "Coil Number": "K465680719",
+   "Mother Coil Number": "K123205279",
+   "Coil Weight": 1.637,
+   "Coil Age": 922,
+   "Actual Width": 90,
+   "Actual Thickness": 0.44,
+   "Actual Length": 2068.5,
+   "Quality": "TSBM55",
+   "TDC": "E67S",
+   "Order Date": "8/24/2023",
+   "Customer Code": [
+      610103,
+      100124,
+      "Hart, Armstrong and Peterson"
+   ]
+},
+ {
+   "Material Code": [
+      1000125,
+      5799463
+   ],
+   "Material Description": "CRCA COIL TSBH62 HPL3 0.53X156",
+   "Product Code": [
+      "P5298",
+      "B18"
+   ],
+   "Product Name": "Copper Sheet Type C",
+   "Coil Number": "K117338137",
+   "Mother Coil Number": "K498857402",
+   "Coil Weight": 0.792,
+   "Coil Age": 349,
+   "Actual Width": 82,
+   "Actual Thickness": 0.82,
+   "Actual Length": 1421.7,
+   "Quality": "Y550PL",
+   "TDC": "E67S",
+   "Order Date": "11/27/2024",
+   "Customer Code": [
+      397005,
+      100125,
+      "Reed, Everett and House"
+   ]
+},
+ {
+   "Material Code": [
+      1000126,
+      9886744
+   ],
+   "Material Description": "PPGL COIL TSBH62 LG02 0.81X320",
+   "Product Code": [
+      "P3871",
+      "B18"
+   ],
+   "Product Name": "Aluminum Sheet Type C",
+   "Coil Number": "K509537885",
+   "Mother Coil Number": "K111566818",
+   "Coil Weight": 4.561,
+   "Coil Age": 944,
+   "Actual Width": 290,
+   "Actual Thickness": 1.13,
+   "Actual Length": 2536.2,
+   "Quality": "TSBM55",
+   "TDC": "C162",
+   "Order Date": "8/8/2024",
+   "Customer Code": [
+      898543,
+      100126,
+      "Smith-Miller"
+   ]
+},
+ {
+   "Material Code": [
+      1000127,
+      9819753
+   ],
+   "Material Description": "H&T COIL TSBM55 HPL3 0.6X743",
+   "Product Code": [
+      "P4660",
+      "B28"
+   ],
+   "Product Name": "Aluminum Sheet Type C",
+   "Coil Number": "K291936760",
+   "Mother Coil Number": "K411379120",
+   "Coil Weight": 3.649,
+   "Coil Age": 881,
+   "Actual Width": 82,
+   "Actual Thickness": 2.25,
+   "Actual Length": 1528.6,
+   "Quality": "TSBH62",
+   "TDC": "C162",
+   "Order Date": "5/21/2025",
+   "Customer Code": [
+      290059,
+      100127,
+      "Bates-Lee"
+   ]
+},
+ {
+   "Material Code": [
+      1000128,
+      1757458
+   ],
+   "Material Description": "H&T COIL TSBH62 E67S 0.5X1137",
+   "Product Code": [
+      "P4050",
+      "B28"
+   ],
+   "Product Name": "Copper Sheet Type C",
+   "Coil Number": "K685737526",
+   "Mother Coil Number": "K956184332",
+   "Coil Weight": 3.836,
+   "Coil Age": 887,
+   "Actual Width": 152.4,
+   "Actual Thickness": 0.44,
+   "Actual Length": 1469.1,
+   "Quality": "TSB67S",
+   "TDC": "HPL3",
+   "Order Date": "2/18/2025",
+   "Customer Code": [
+      527639,
+      100128,
+      "Curry-Hall"
+   ]
+},
+ {
+   "Material Code": [
+      1000129,
+      4438511
+   ],
+   "Material Description": "CRCA COIL TSBH62 C162 0.72X398",
+   "Product Code": [
+      "P3971",
+      "B28"
+   ],
+   "Product Name": "Copper Sheet Type C",
+   "Coil Number": "K581575371",
+   "Mother Coil Number": "K818078148",
+   "Coil Weight": 3.945,
+   "Coil Age": 617,
+   "Actual Width": 90,
+   "Actual Thickness": 2.47,
+   "Actual Length": 2214.4,
+   "Quality": "TSBH62",
+   "TDC": "E67S",
+   "Order Date": "10/10/2023",
+   "Customer Code": [
+      302918,
+      100129,
+      "Lopez, Hunt and Smith"
+   ]
+},
+ {
+   "Material Code": [
+      1000130,
+      7696863
+   ],
+   "Material Description": "CRCA COIL TSBM55 HPL3 0.38X803",
+   "Product Code": [
+      "P6247",
+      "B18"
+   ],
+   "Product Name": "Steel Sheet Type B",
+   "Coil Number": "K851774443",
+   "Mother Coil Number": "K545975721",
+   "Coil Weight": 2.638,
+   "Coil Age": 960,
+   "Actual Width": 152.4,
+   "Actual Thickness": 0.68,
+   "Actual Length": 2288.1,
+   "Quality": "TSBH62",
+   "TDC": "HPL3",
+   "Order Date": "1/3/2025",
+   "Customer Code": [
+      627073,
+      100130,
+      "Hoffman and Sons"
+   ]
+},
+ {
+   "Material Code": [
+      1000131,
+      1320270
+   ],
+   "Material Description": "H&T COIL TSB67S LG02 0.32X173",
+   "Product Code": [
+      "P8300",
+      "C01"
+   ],
+   "Product Name": "Aluminum Sheet Type C",
+   "Coil Number": "K403326432",
+   "Mother Coil Number": "K821130355",
+   "Coil Weight": 3.279,
+   "Coil Age": 426,
+   "Actual Width": 290,
+   "Actual Thickness": 1.79,
+   "Actual Length": 1290.3,
+   "Quality": "Y550PL",
+   "TDC": "LG02",
+   "Order Date": "9/30/2024",
+   "Customer Code": [
+      978713,
+      100131,
+      "Stewart, Stone and Tanner"
+   ]
+},
+ {
+   "Material Code": [
+      1000132,
+      1909726
+   ],
+   "Material Description": "H&T COIL TSBM55 E67S 0.82X801",
+   "Product Code": [
+      "P4282",
+      "C01"
+   ],
+   "Product Name": "Aluminum Sheet Type C",
+   "Coil Number": "K392826452",
+   "Mother Coil Number": "K925390011",
+   "Coil Weight": 2.738,
+   "Coil Age": 461,
+   "Actual Width": 290,
+   "Actual Thickness": 2.25,
+   "Actual Length": 2137.5,
+   "Quality": "TSBH62",
+   "TDC": "LG02",
+   "Order Date": "5/26/2025",
+   "Customer Code": [
+      100565,
+      100132,
+      "Clark PLC"
+   ]
+},
+ {
+   "Material Code": [
+      1000133,
+      1624420
+   ],
+   "Material Description": "PPGL COIL TSBM55 E67S 0.48X181",
+   "Product Code": [
+      "P9152",
+      "C01"
+   ],
+   "Product Name": "Steel Sheet Type C",
+   "Coil Number": "K743868343",
+   "Mother Coil Number": "K641561795",
+   "Coil Weight": 3.436,
+   "Coil Age": 924,
+   "Actual Width": 82,
+   "Actual Thickness": 0.78,
+   "Actual Length": 2297.5,
+   "Quality": "TSBH62",
+   "TDC": "HPL3",
+   "Order Date": "6/8/2025",
+   "Customer Code": [
+      444486,
+      100133,
+      "Douglas Ltd"
+   ]
+},
+ {
+   "Material Code": [
+      1000134,
+      7522499
+   ],
+   "Material Description": "CRCA COIL TSB67S E67S 0.85X145",
+   "Product Code": [
+      "P2479",
+      "B18"
+   ],
+   "Product Name": "Aluminum Sheet Type B",
+   "Coil Number": "K923742558",
+   "Mother Coil Number": "K777396741",
+   "Coil Weight": 5.836,
+   "Coil Age": 359,
+   "Actual Width": 1220,
+   "Actual Thickness": 0.82,
+   "Actual Length": 2862.3,
+   "Quality": "Y550PL",
+   "TDC": "C162",
+   "Order Date": "10/9/2023",
+   "Customer Code": [
+      974304,
+      100134,
+      "Mullins, Swanson and Newman"
+   ]
+},
+ {
+   "Material Code": [
+      1000135,
+      1826499
+   ],
+   "Material Description": "H&T COIL TSBH62 HPL3 0.94X527",
+   "Product Code": [
+      "P2384",
+      "C01"
+   ],
+   "Product Name": "Aluminum Sheet Type A",
+   "Coil Number": "K173966955",
+   "Mother Coil Number": "K343072907",
+   "Coil Weight": 3.39,
+   "Coil Age": 342,
+   "Actual Width": 290,
+   "Actual Thickness": 2.24,
+   "Actual Length": 2752.1,
+   "Quality": "TSB67S",
+   "TDC": "C162",
+   "Order Date": "2/6/2024",
+   "Customer Code": [
+      858749,
+      100135,
+      "Sexton Inc"
+   ]
+},
+ {
+   "Material Code": [
+      1000136,
+      8058226
+   ],
+   "Material Description": "CRCA COIL TSBM55 HPL3 0.79X1259",
+   "Product Code": [
+      "P9407",
+      "C01"
+   ],
+   "Product Name": "Aluminum Sheet Type C",
+   "Coil Number": "K739941509",
+   "Mother Coil Number": "K104103576",
+   "Coil Weight": 5.146,
+   "Coil Age": 642,
+   "Actual Width": 1220,
+   "Actual Thickness": 0.6,
+   "Actual Length": 1197.4,
+   "Quality": "TSB67S",
+   "TDC": "HPL3",
+   "Order Date": "4/18/2025",
+   "Customer Code": [
+      939220,
+      100136,
+      "Green Group"
+   ]
+},
+ {
+   "Material Code": [
+      1000137,
+      5159954
+   ],
+   "Material Description": "CRCA COIL TSBM55 C162 1.05X857",
+   "Product Code": [
+      "P5563",
+      "B28"
+   ],
+   "Product Name": "Aluminum Sheet Type B",
+   "Coil Number": "K406676973",
+   "Mother Coil Number": "K264901427",
+   "Coil Weight": 2.199,
+   "Coil Age": 672,
+   "Actual Width": 290,
+   "Actual Thickness": 0.89,
+   "Actual Length": 1150.5,
+   "Quality": "Y550PL",
+   "TDC": "C162",
+   "Order Date": "4/24/2024",
+   "Customer Code": [
+      596100,
+      100137,
+      "Baker-Estes"
+   ]
+},
+ {
+   "Material Code": [
+      1000138,
+      2460714
+   ],
+   "Material Description": "H&T COIL TSB67S LG02 1.03X765",
+   "Product Code": [
+      "P5091",
+      "B28"
+   ],
+   "Product Name": "Copper Sheet Type A",
+   "Coil Number": "K852868651",
+   "Mother Coil Number": "K245454155",
+   "Coil Weight": 5.721,
+   "Coil Age": 579,
+   "Actual Width": 90,
+   "Actual Thickness": 2.49,
+   "Actual Length": 1967.2,
+   "Quality": "TSB67S",
+   "TDC": "E67S",
+   "Order Date": "3/1/2024",
+   "Customer Code": [
+      529199,
+      100138,
+      "Freeman-Hill"
+   ]
+},
+ {
+   "Material Code": [
+      1000139,
+      2860222
+   ],
+   "Material Description": "H&T COIL TSBM55 LG02 0.45X544",
+   "Product Code": [
+      "P2134",
+      "C01"
+   ],
+   "Product Name": "Copper Sheet Type B",
+   "Coil Number": "K941767641",
+   "Mother Coil Number": "K183079835",
+   "Coil Weight": 0.614,
+   "Coil Age": 999,
+   "Actual Width": 290,
+   "Actual Thickness": 0.66,
+   "Actual Length": 1604.5,
+   "Quality": "TSBH62",
+   "TDC": "E67S",
+   "Order Date": "6/10/2024",
+   "Customer Code": [
+      698308,
+      100139,
+      "Turner-Fisher"
+   ]
+},
+ {
+   "Material Code": [
+      1000140,
+      1702742
+   ],
+   "Material Description": "CRCA COIL TSBH62 LG02 0.33X1067",
+   "Product Code": [
+      "P7428",
+      "B28"
+   ],
+   "Product Name": "Steel Sheet Type A",
+   "Coil Number": "K819619657",
+   "Mother Coil Number": "K319075770",
+   "Coil Weight": 5.058,
+   "Coil Age": 232,
+   "Actual Width": 82,
+   "Actual Thickness": 1.37,
+   "Actual Length": 1871.8,
+   "Quality": "TSBM55",
+   "TDC": "HPL3",
+   "Order Date": "6/22/2025",
+   "Customer Code": [
+      481713,
+      100140,
+      "Gibson and Sons"
+   ]
+},
+ {
+   "Material Code": [
+      1000141,
+      4195198
+   ],
+   "Material Description": "H&T COIL TSBM55 LG02 0.93X558",
+   "Product Code": [
+      "P2561",
+      "C01"
+   ],
+   "Product Name": "Aluminum Sheet Type C",
+   "Coil Number": "K809893075",
+   "Mother Coil Number": "K258023962",
+   "Coil Weight": 5.682,
+   "Coil Age": 940,
+   "Actual Width": 290,
+   "Actual Thickness": 1.62,
+   "Actual Length": 2998.3,
+   "Quality": "TSB67S",
+   "TDC": "C162",
+   "Order Date": "8/1/2024",
+   "Customer Code": [
+      571849,
+      100141,
+      "Kim Group"
+   ]
+},
+ {
+   "Material Code": [
+      1000142,
+      6289970
+   ],
+   "Material Description": "CRCA COIL TSBH62 LG02 1.07X664",
+   "Product Code": [
+      "P7567",
+      "C01"
+   ],
+   "Product Name": "Copper Sheet Type C",
+   "Coil Number": "K981399065",
+   "Mother Coil Number": "K223812014",
+   "Coil Weight": 2.091,
+   "Coil Age": 424,
+   "Actual Width": 290,
+   "Actual Thickness": 1.88,
+   "Actual Length": 1772.1,
+   "Quality": "TSBH62",
+   "TDC": "E67S",
+   "Order Date": "3/7/2024",
+   "Customer Code": [
+      419160,
+      100142,
+      "Miles PLC"
+   ]
+},
+ {
+   "Material Code": [
+      1000143,
+      7787004
+   ],
+   "Material Description": "H&T COIL TSBH62 C162 1.18X664",
+   "Product Code": [
+      "P1578",
+      "C01"
+   ],
+   "Product Name": "Steel Sheet Type A",
+   "Coil Number": "K147013798",
+   "Mother Coil Number": "K838376060",
+   "Coil Weight": 4.919,
+   "Coil Age": 912,
+   "Actual Width": 290,
+   "Actual Thickness": 1.13,
+   "Actual Length": 1647.1,
+   "Quality": "TSB67S",
+   "TDC": "C162",
+   "Order Date": "7/13/2025",
+   "Customer Code": [
+      332126,
+      100143,
+      "Mercer, Johnson and Williams"
+   ]
+},
+ {
+   "Material Code": [
+      1000144,
+      1594863
+   ],
+   "Material Description": "H&T COIL TSBH62 E67S 0.65X1023",
+   "Product Code": [
+      "P7817",
+      "B28"
+   ],
+   "Product Name": "Steel Sheet Type B",
+   "Coil Number": "K954089407",
+   "Mother Coil Number": "K904245458",
+   "Coil Weight": 2.451,
+   "Coil Age": 192,
+   "Actual Width": 152.4,
+   "Actual Thickness": 0.67,
+   "Actual Length": 2830.8,
+   "Quality": "TSB67S",
+   "TDC": "E67S",
+   "Order Date": "8/4/2023",
+   "Customer Code": [
+      284928,
+      100144,
+      "Campos-Schneider"
+   ]
+},
+ {
+   "Material Code": [
+      1000145,
+      6103949
+   ],
+   "Material Description": "PPGL COIL TSBH62 E67S 0.57X1247",
+   "Product Code": [
+      "P6126",
+      "B18"
+   ],
+   "Product Name": "Steel Sheet Type A",
+   "Coil Number": "K521900214",
+   "Mother Coil Number": "K130663133",
+   "Coil Weight": 5.242,
+   "Coil Age": 766,
+   "Actual Width": 82,
+   "Actual Thickness": 2.22,
+   "Actual Length": 880.1,
+   "Quality": "TSBM55",
+   "TDC": "LG02",
+   "Order Date": "2/18/2025",
+   "Customer Code": [
+      468832,
+      100145,
+      "Mccormick Group"
+   ]
+},
+ {
+   "Material Code": [
+      1000146,
+      9874709
+   ],
+   "Material Description": "CRCA COIL TSB67S HPL3 1.03X915",
+   "Product Code": [
+      "P7780",
+      "B18"
+   ],
+   "Product Name": "Steel Sheet Type A",
+   "Coil Number": "K316861042",
+   "Mother Coil Number": "K659508049",
+   "Coil Weight": 2.293,
+   "Coil Age": 894,
+   "Actual Width": 152.4,
+   "Actual Thickness": 1.22,
+   "Actual Length": 2771.2,
+   "Quality": "TSBH62",
+   "TDC": "C162",
+   "Order Date": "10/2/2023",
+   "Customer Code": [
+      737578,
+      100146,
+      "Roberts PLC"
+   ]
+},
+ {
+   "Material Code": [
+      1000147,
+      3724098
+   ],
+   "Material Description": "H&T COIL TSBH62 HPL3 1.01X233",
+   "Product Code": [
+      "P5058",
+      "C01"
+   ],
+   "Product Name": "Steel Sheet Type C",
+   "Coil Number": "K331266675",
+   "Mother Coil Number": "K154989984",
+   "Coil Weight": 3.113,
+   "Coil Age": 841,
+   "Actual Width": 290,
+   "Actual Thickness": 1.85,
+   "Actual Length": 602.7,
+   "Quality": "TSBH62",
+   "TDC": "HPL3",
+   "Order Date": "1/6/2024",
+   "Customer Code": [
+      285565,
+      100147,
+      "Novak-Larson"
+   ]
+},
+ {
+   "Material Code": [
+      1000148,
+      2510775
+   ],
+   "Material Description": "PPGL COIL TSBM55 E67S 0.54X1266",
+   "Product Code": [
+      "P8253",
+      "C01"
+   ],
+   "Product Name": "Copper Sheet Type A",
+   "Coil Number": "K890639417",
+   "Mother Coil Number": "K512627549",
+   "Coil Weight": 3.044,
+   "Coil Age": 991,
+   "Actual Width": 82,
+   "Actual Thickness": 2.23,
+   "Actual Length": 2686.1,
+   "Quality": "TSBH62",
+   "TDC": "HPL3",
+   "Order Date": "4/13/2024",
+   "Customer Code": [
+      446858,
+      100148,
+      "Dominguez-Bailey"
+   ]
+},
+ {
+   "Material Code": [
+      1000149,
+      6518404
+   ],
+   "Material Description": "PPGL COIL TSB67S C162 0.41X651",
+   "Product Code": [
+      "P8127",
+      "C01"
+   ],
+   "Product Name": "Steel Sheet Type A",
+   "Coil Number": "K395764332",
+   "Mother Coil Number": "K135216267",
+   "Coil Weight": 1.578,
+   "Coil Age": 368,
+   "Actual Width": 90,
+   "Actual Thickness": 1.15,
+   "Actual Length": 946.9,
+   "Quality": "Y550PL",
+   "TDC": "C162",
+   "Order Date": "3/13/2025",
+   "Customer Code": [
+      366772,
+      100149,
+      "Harris Group"
+   ]
+},
+ {
+   "Material Code": [
+      1000150,
+      5058598
+   ],
+   "Material Description": "PPGL COIL TSBM55 C162 0.66X117",
+   "Product Code": [
+      "P9851",
+      "C01"
+   ],
+   "Product Name": "Aluminum Sheet Type C",
+   "Coil Number": "K366841853",
+   "Mother Coil Number": "K100566814",
+   "Coil Weight": 4.909,
+   "Coil Age": 854,
+   "Actual Width": 1220,
+   "Actual Thickness": 0.68,
+   "Actual Length": 435.7,
+   "Quality": "TSB67S",
+   "TDC": "HPL3",
+   "Order Date": "3/15/2024",
+   "Customer Code": [
+      696417,
+      100150,
+      "Long-Jackson"
+   ]
+},
+ {
+   "Material Code": [
+      1000151,
+      7737463
+   ],
+   "Material Description": "H&T COIL TSBM55 C162 0.51X1043",
+   "Product Code": [
+      "P8837",
+      "C01"
+   ],
+   "Product Name": "Aluminum Sheet Type B",
+   "Coil Number": "K315715975",
+   "Mother Coil Number": "K818317827",
+   "Coil Weight": 1.043,
+   "Coil Age": 605,
+   "Actual Width": 90,
+   "Actual Thickness": 0.57,
+   "Actual Length": 1866.1,
+   "Quality": "TSBH62",
+   "TDC": "C162",
+   "Order Date": "4/25/2025",
+   "Customer Code": [
+      491001,
+      100151,
+      "Middleton Ltd"
+   ]
+},
+ {
+   "Material Code": [
+      1000152,
+      9382463
+   ],
+   "Material Description": "PPGL COIL TSB67S E67S 0.89X950",
+   "Product Code": [
+      "P3675",
+      "B18"
+   ],
+   "Product Name": "Steel Sheet Type B",
+   "Coil Number": "K471169783",
+   "Mother Coil Number": "K773548589",
+   "Coil Weight": 5.366,
+   "Coil Age": 732,
+   "Actual Width": 290,
+   "Actual Thickness": 2.29,
+   "Actual Length": 575.3,
+   "Quality": "Y550PL",
+   "TDC": "LG02",
+   "Order Date": "9/12/2023",
+   "Customer Code": [
+      848492,
+      100152,
+      "Anderson and Sons"
+   ]
+},
+ {
+   "Material Code": [
+      1000153,
+      4113211
+   ],
+   "Material Description": "PPGL COIL TSB67S LG02 1.01X1030",
+   "Product Code": [
+      "P7674",
+      "C01"
+   ],
+   "Product Name": "Steel Sheet Type A",
+   "Coil Number": "K118153218",
+   "Mother Coil Number": "K976198095",
+   "Coil Weight": 3.743,
+   "Coil Age": 531,
+   "Actual Width": 1220,
+   "Actual Thickness": 0.53,
+   "Actual Length": 2762.6,
+   "Quality": "TSBH62",
+   "TDC": "HPL3",
+   "Order Date": "6/15/2025",
+   "Customer Code": [
+      336371,
+      100153,
+      "Parrish, Jones and Cummings"
+   ]
+},
+ {
+   "Material Code": [
+      1000154,
+      7148466
+   ],
+   "Material Description": "H&T COIL TSBM55 C162 0.92X692",
+   "Product Code": [
+      "P6308",
+      "C01"
+   ],
+   "Product Name": "Steel Sheet Type B",
+   "Coil Number": "K282654960",
+   "Mother Coil Number": "K887031802",
+   "Coil Weight": 5.666,
+   "Coil Age": 344,
+   "Actual Width": 82,
+   "Actual Thickness": 1.72,
+   "Actual Length": 1493.5,
+   "Quality": "TSB67S",
+   "TDC": "LG02",
+   "Order Date": "2/21/2024",
+   "Customer Code": [
+      302950,
+      100154,
+      "Estrada Group"
+   ]
+},
+ {
+   "Material Code": [
+      1000155,
+      4756495
+   ],
+   "Material Description": "PPGL COIL TSB67S E67S 0.57X769",
+   "Product Code": [
+      "P2573",
+      "B18"
+   ],
+   "Product Name": "Aluminum Sheet Type B",
+   "Coil Number": "K768112248",
+   "Mother Coil Number": "K263289047",
+   "Coil Weight": 4.546,
+   "Coil Age": 691,
+   "Actual Width": 90,
+   "Actual Thickness": 1.62,
+   "Actual Length": 225,
+   "Quality": "Y550PL",
+   "TDC": "C162",
+   "Order Date": "1/30/2025",
+   "Customer Code": [
+      364446,
+      100155,
+      "Huang-Anderson"
+   ]
+},
+ {
+   "Material Code": [
+      1000156,
+      4749720
+   ],
+   "Material Description": "PPGL COIL TSBH62 LG02 0.61X83",
+   "Product Code": [
+      "P9512",
+      "B18"
+   ],
+   "Product Name": "Copper Sheet Type C",
+   "Coil Number": "K736344518",
+   "Mother Coil Number": "K370977447",
+   "Coil Weight": 4.535,
+   "Coil Age": 831,
+   "Actual Width": 290,
+   "Actual Thickness": 0.58,
+   "Actual Length": 2193.5,
+   "Quality": "TSB67S",
+   "TDC": "HPL3",
+   "Order Date": "1/21/2025",
+   "Customer Code": [
+      125707,
+      100156,
+      "Johnson, Mcfarland and Garrett"
+   ]
+},
+ {
+   "Material Code": [
+      1000157,
+      8013864
+   ],
+   "Material Description": "CRCA COIL TSB67S HPL3 0.82X247",
+   "Product Code": [
+      "P8263",
+      "C01"
+   ],
+   "Product Name": "Steel Sheet Type C",
+   "Coil Number": "K806659464",
+   "Mother Coil Number": "K300931076",
+   "Coil Weight": 0.919,
+   "Coil Age": 149,
+   "Actual Width": 1220,
+   "Actual Thickness": 0.44,
+   "Actual Length": 2493.3,
+   "Quality": "TSBM55",
+   "TDC": "C162",
+   "Order Date": "3/1/2024",
+   "Customer Code": [
+      621219,
+      100157,
+      "Fox-Harris"
+   ]
+},
+ {
+   "Material Code": [
+      1000158,
+      7285813
+   ],
+   "Material Description": "CRCA COIL TSBH62 HPL3 0.83X470",
+   "Product Code": [
+      "P4719",
+      "C01"
+   ],
+   "Product Name": "Steel Sheet Type B",
+   "Coil Number": "K620623224",
+   "Mother Coil Number": "K789979878",
+   "Coil Weight": 3.483,
+   "Coil Age": 984,
+   "Actual Width": 82,
+   "Actual Thickness": 2.26,
+   "Actual Length": 1085.1,
+   "Quality": "Y550PL",
+   "TDC": "C162",
+   "Order Date": "4/26/2024",
+   "Customer Code": [
+      477089,
+      100158,
+      "Johnson and Sons"
+   ]
+},
+ {
+   "Material Code": [
+      1000159,
+      2459471
+   ],
+   "Material Description": "H&T COIL TSBM55 HPL3 0.71X1036",
+   "Product Code": [
+      "P7349",
+      "B28"
+   ],
+   "Product Name": "Aluminum Sheet Type C",
+   "Coil Number": "K656221630",
+   "Mother Coil Number": "K781836686",
+   "Coil Weight": 2.961,
+   "Coil Age": 610,
+   "Actual Width": 90,
+   "Actual Thickness": 1.35,
+   "Actual Length": 2974.8,
+   "Quality": "TSBH62",
+   "TDC": "E67S",
+   "Order Date": "10/22/2023",
+   "Customer Code": [
+      723987,
+      100159,
+      "Jones and Sons"
+   ]
+},
+ {
+   "Material Code": [
+      1000160,
+      1920725
+   ],
+   "Material Description": "CRCA COIL TSBH62 E67S 1.1X462",
+   "Product Code": [
+      "P5822",
+      "B28"
+   ],
+   "Product Name": "Aluminum Sheet Type C",
+   "Coil Number": "K119219307",
+   "Mother Coil Number": "K205033772",
+   "Coil Weight": 3.784,
+   "Coil Age": 943,
+   "Actual Width": 1220,
+   "Actual Thickness": 0.47,
+   "Actual Length": 2718.6,
+   "Quality": "TSBM55",
+   "TDC": "E67S",
+   "Order Date": "8/25/2023",
+   "Customer Code": [
+      113643,
+      100160,
+      "Williams-Knight"
+   ]
+},
+ {
+   "Material Code": [
+      1000161,
+      3632327
+   ],
+   "Material Description": "H&T COIL TSBM55 C162 0.53X1036",
+   "Product Code": [
+      "P6659",
+      "C01"
+   ],
+   "Product Name": "Steel Sheet Type C",
+   "Coil Number": "K271825398",
+   "Mother Coil Number": "K796749205",
+   "Coil Weight": 5.791,
+   "Coil Age": 556,
+   "Actual Width": 152.4,
+   "Actual Thickness": 2.19,
+   "Actual Length": 2179.5,
+   "Quality": "TSBH62",
+   "TDC": "E67S",
+   "Order Date": "10/24/2023",
+   "Customer Code": [
+      595212,
+      100161,
+      "Mcdonald Inc"
+   ]
+},
+ {
+   "Material Code": [
+      1000162,
+      2288594
+   ],
+   "Material Description": "PPGL COIL TSBM55 HPL3 0.43X1052",
+   "Product Code": [
+      "P3321",
+      "C01"
+   ],
+   "Product Name": "Aluminum Sheet Type B",
+   "Coil Number": "K125415281",
+   "Mother Coil Number": "K634415381",
+   "Coil Weight": 5.925,
+   "Coil Age": 809,
+   "Actual Width": 290,
+   "Actual Thickness": 2.37,
+   "Actual Length": 1136.5,
+   "Quality": "TSB67S",
+   "TDC": "E67S",
+   "Order Date": "3/31/2024",
+   "Customer Code": [
+      674297,
+      100162,
+      "Huber-Gonzalez"
+   ]
+},
+ {
+   "Material Code": [
+      1000163,
+      2830062
+   ],
+   "Material Description": "PPGL COIL TSBM55 C162 0.58X1206",
+   "Product Code": [
+      "P8766",
+      "C01"
+   ],
+   "Product Name": "Steel Sheet Type C",
+   "Coil Number": "K817228741",
+   "Mother Coil Number": "K182701393",
+   "Coil Weight": 5.613,
+   "Coil Age": 443,
+   "Actual Width": 152.4,
+   "Actual Thickness": 1.99,
+   "Actual Length": 391.3,
+   "Quality": "TSBM55",
+   "TDC": "LG02",
+   "Order Date": "12/12/2023",
+   "Customer Code": [
+      866104,
+      100163,
+      "Miller PLC"
+   ]
+},
+ {
+   "Material Code": [
+      1000164,
+      2277538
+   ],
+   "Material Description": "H&T COIL TSBH62 HPL3 1.18X522",
+   "Product Code": [
+      "P7160",
+      "B18"
+   ],
+   "Product Name": "Aluminum Sheet Type A",
+   "Coil Number": "K243421347",
+   "Mother Coil Number": "K580008790",
+   "Coil Weight": 5.634,
+   "Coil Age": 859,
+   "Actual Width": 1220,
+   "Actual Thickness": 1.28,
+   "Actual Length": 1218.1,
+   "Quality": "Y550PL",
+   "TDC": "C162",
+   "Order Date": "12/27/2023",
+   "Customer Code": [
+      246866,
+      100164,
+      "Taylor-Hicks"
+   ]
+},
+ {
+   "Material Code": [
+      1000165,
+      1565662
+   ],
+   "Material Description": "PPGL COIL TSB67S C162 0.6X1135",
+   "Product Code": [
+      "P8245",
+      "B18"
+   ],
+   "Product Name": "Copper Sheet Type C",
+   "Coil Number": "K260212238",
+   "Mother Coil Number": "K821240728",
+   "Coil Weight": 3.06,
+   "Coil Age": 634,
+   "Actual Width": 152.4,
+   "Actual Thickness": 2.2,
+   "Actual Length": 1486.3,
+   "Quality": "Y550PL",
+   "TDC": "LG02",
+   "Order Date": "4/10/2024",
+   "Customer Code": [
+      405117,
+      100165,
+      "Fry LLC"
+   ]
+},
+ {
+   "Material Code": [
+      1000166,
+      7697855
+   ],
+   "Material Description": "PPGL COIL TSBM55 HPL3 0.85X80",
+   "Product Code": [
+      "P9062",
+      "C01"
+   ],
+   "Product Name": "Steel Sheet Type C",
+   "Coil Number": "K701340929",
+   "Mother Coil Number": "K118794247",
+   "Coil Weight": 1.556,
+   "Coil Age": 537,
+   "Actual Width": 82,
+   "Actual Thickness": 2.06,
+   "Actual Length": 1841.9,
+   "Quality": "TSBH62",
+   "TDC": "LG02",
+   "Order Date": "12/24/2023",
+   "Customer Code": [
+      817527,
+      100166,
+      "Stewart, Lloyd and Gonzalez"
+   ]
+},
+ {
+   "Material Code": [
+      1000167,
+      7614700
+   ],
+   "Material Description": "H&T COIL TSBH62 LG02 0.35X830",
+   "Product Code": [
+      "P6368",
+      "B18"
+   ],
+   "Product Name": "Copper Sheet Type C",
+   "Coil Number": "K773581868",
+   "Mother Coil Number": "K622990058",
+   "Coil Weight": 0.744,
+   "Coil Age": 112,
+   "Actual Width": 152.4,
+   "Actual Thickness": 0.49,
+   "Actual Length": 2485.5,
+   "Quality": "TSBH62",
+   "TDC": "C162",
+   "Order Date": "7/12/2024",
+   "Customer Code": [
+      843041,
+      100167,
+      "Nguyen-Williams"
+   ]
+},
+ {
+   "Material Code": [
+      1000168,
+      6365204
+   ],
+   "Material Description": "PPGL COIL TSBM55 LG02 0.94X1147",
+   "Product Code": [
+      "P9373",
+      "B28"
+   ],
+   "Product Name": "Copper Sheet Type A",
+   "Coil Number": "K660186561",
+   "Mother Coil Number": "K861547112",
+   "Coil Weight": 2.36,
+   "Coil Age": 516,
+   "Actual Width": 90,
+   "Actual Thickness": 2.23,
+   "Actual Length": 765.7,
+   "Quality": "TSBH62",
+   "TDC": "LG02",
+   "Order Date": "11/2/2023",
+   "Customer Code": [
+      217747,
+      100168,
+      "Delgado-Dickerson"
+   ]
+},
+ {
+   "Material Code": [
+      1000169,
+      5051993
+   ],
+   "Material Description": "CRCA COIL TSBH62 HPL3 0.87X305",
+   "Product Code": [
+      "P4313",
+      "B28"
+   ],
+   "Product Name": "Steel Sheet Type C",
+   "Coil Number": "K701104056",
+   "Mother Coil Number": "K221603321",
+   "Coil Weight": 4.152,
+   "Coil Age": 454,
+   "Actual Width": 82,
+   "Actual Thickness": 1.03,
+   "Actual Length": 361.2,
+   "Quality": "TSBH62",
+   "TDC": "C162",
+   "Order Date": "5/9/2024",
+   "Customer Code": [
+      876300,
+      100169,
+      "Brooks, Morales and Hobbs"
+   ]
+},
+ {
+   "Material Code": [
+      1000170,
+      6551185
+   ],
+   "Material Description": "PPGL COIL TSBM55 C162 0.66X778",
+   "Product Code": [
+      "P6326",
+      "C01"
+   ],
+   "Product Name": "Aluminum Sheet Type A",
+   "Coil Number": "K680736732",
+   "Mother Coil Number": "K348576052",
+   "Coil Weight": 2.155,
+   "Coil Age": 509,
+   "Actual Width": 290,
+   "Actual Thickness": 1.91,
+   "Actual Length": 2851.5,
+   "Quality": "Y550PL",
+   "TDC": "E67S",
+   "Order Date": "3/9/2024",
+   "Customer Code": [
+      989336,
+      100170,
+      "Vargas-Rodriguez"
+   ]
+},
+ {
+   "Material Code": [
+      1000171,
+      9422513
+   ],
+   "Material Description": "PPGL COIL TSBM55 C162 0.72X1018",
+   "Product Code": [
+      "P8686",
+      "B18"
+   ],
+   "Product Name": "Copper Sheet Type A",
+   "Coil Number": "K695533423",
+   "Mother Coil Number": "K158222138",
+   "Coil Weight": 2.183,
+   "Coil Age": 818,
+   "Actual Width": 1220,
+   "Actual Thickness": 0.9,
+   "Actual Length": 887.8,
+   "Quality": "TSBM55",
+   "TDC": "E67S",
+   "Order Date": "7/16/2024",
+   "Customer Code": [
+      893650,
+      100171,
+      "Walker Ltd"
+   ]
+},
+ {
+   "Material Code": [
+      1000172,
+      2445754
+   ],
+   "Material Description": "PPGL COIL TSBH62 E67S 0.83X1006",
+   "Product Code": [
+      "P8492",
+      "B18"
+   ],
+   "Product Name": "Aluminum Sheet Type C",
+   "Coil Number": "K823477463",
+   "Mother Coil Number": "K608791985",
+   "Coil Weight": 2.547,
+   "Coil Age": 873,
+   "Actual Width": 290,
+   "Actual Thickness": 0.6,
+   "Actual Length": 1752.1,
+   "Quality": "Y550PL",
+   "TDC": "C162",
+   "Order Date": "8/24/2024",
+   "Customer Code": [
+      884278,
+      100172,
+      "Hanson LLC"
+   ]
+},
+ {
+   "Material Code": [
+      1000173,
+      2939773
+   ],
+   "Material Description": "CRCA COIL TSBM55 C162 1.13X1241",
+   "Product Code": [
+      "P7165",
+      "B18"
+   ],
+   "Product Name": "Copper Sheet Type C",
+   "Coil Number": "K546744748",
+   "Mother Coil Number": "K549937442",
+   "Coil Weight": 1.954,
+   "Coil Age": 223,
+   "Actual Width": 290,
+   "Actual Thickness": 0.56,
+   "Actual Length": 518.2,
+   "Quality": "TSBH62",
+   "TDC": "LG02",
+   "Order Date": "9/22/2023",
+   "Customer Code": [
+      779991,
+      100173,
+      "Lee Ltd"
+   ]
+},
+ {
+   "Material Code": [
+      1000174,
+      7011498
+   ],
+   "Material Description": "PPGL COIL TSBM55 HPL3 1.05X815",
+   "Product Code": [
+      "P9801",
+      "B28"
+   ],
+   "Product Name": "Aluminum Sheet Type C",
+   "Coil Number": "K604261653",
+   "Mother Coil Number": "K792665250",
+   "Coil Weight": 4.665,
+   "Coil Age": 571,
+   "Actual Width": 82,
+   "Actual Thickness": 1.46,
+   "Actual Length": 2651.9,
+   "Quality": "TSBM55",
+   "TDC": "C162",
+   "Order Date": "10/24/2023",
+   "Customer Code": [
+      568094,
+      100174,
+      "Hale-Hendrix"
+   ]
+},
+ {
+   "Material Code": [
+      1000175,
+      1243830
+   ],
+   "Material Description": "CRCA COIL TSBM55 C162 1.17X332",
+   "Product Code": [
+      "P6291",
+      "B18"
+   ],
+   "Product Name": "Copper Sheet Type A",
+   "Coil Number": "K527057826",
+   "Mother Coil Number": "K256255612",
+   "Coil Weight": 4.566,
+   "Coil Age": 405,
+   "Actual Width": 152.4,
+   "Actual Thickness": 1.56,
+   "Actual Length": 491.4,
+   "Quality": "TSB67S",
+   "TDC": "LG02",
+   "Order Date": "8/8/2023",
+   "Customer Code": [
+      898918,
+      100175,
+      "Rubio-James"
+   ]
+},
+ {
+   "Material Code": [
+      1000176,
+      8999323
+   ],
+   "Material Description": "H&T COIL TSBM55 E67S 0.78X1282",
+   "Product Code": [
+      "P2762",
+      "B18"
+   ],
+   "Product Name": "Aluminum Sheet Type B",
+   "Coil Number": "K622572535",
+   "Mother Coil Number": "K752691533",
+   "Coil Weight": 2.053,
+   "Coil Age": 925,
+   "Actual Width": 90,
+   "Actual Thickness": 0.9,
+   "Actual Length": 526.8,
+   "Quality": "TSBM55",
+   "TDC": "C162",
+   "Order Date": "10/1/2023",
+   "Customer Code": [
+      838600,
+      100176,
+      "Padilla, Frank and Reese"
+   ]
+},
+ {
+   "Material Code": [
+      1000177,
+      5479210
+   ],
+   "Material Description": "PPGL COIL TSBH62 E67S 0.77X855",
+   "Product Code": [
+      "P3902",
+      "B28"
+   ],
+   "Product Name": "Copper Sheet Type A",
+   "Coil Number": "K731177712",
+   "Mother Coil Number": "K762102892",
+   "Coil Weight": 2.731,
+   "Coil Age": 973,
+   "Actual Width": 152.4,
+   "Actual Thickness": 0.99,
+   "Actual Length": 2520.6,
+   "Quality": "TSBH62",
+   "TDC": "E67S",
+   "Order Date": "7/26/2023",
+   "Customer Code": [
+      408787,
+      100177,
+      "Graves, Morse and Fitzgerald"
+   ]
+},
+ {
+   "Material Code": [
+      1000178,
+      2286570
+   ],
+   "Material Description": "CRCA COIL TSBH62 LG02 0.83X1211",
+   "Product Code": [
+      "P9237",
+      "C01"
+   ],
+   "Product Name": "Aluminum Sheet Type B",
+   "Coil Number": "K283014163",
+   "Mother Coil Number": "K634569939",
+   "Coil Weight": 5.663,
+   "Coil Age": 573,
+   "Actual Width": 152.4,
+   "Actual Thickness": 0.94,
+   "Actual Length": 2012.1,
+   "Quality": "TSBH62",
+   "TDC": "C162",
+   "Order Date": "3/19/2024",
+   "Customer Code": [
+      405896,
+      100178,
+      "Orr LLC"
+   ]
+},
+ {
+   "Material Code": [
+      1000179,
+      9304290
+   ],
+   "Material Description": "H&T COIL TSBM55 E67S 1.12X975",
+   "Product Code": [
+      "P1058",
+      "B18"
+   ],
+   "Product Name": "Copper Sheet Type C",
+   "Coil Number": "K937562838",
+   "Mother Coil Number": "K692562494",
+   "Coil Weight": 5.386,
+   "Coil Age": 669,
+   "Actual Width": 1220,
+   "Actual Thickness": 1.07,
+   "Actual Length": 742.5,
+   "Quality": "TSBH62",
+   "TDC": "HPL3",
+   "Order Date": "11/14/2024",
+   "Customer Code": [
+      612695,
+      100179,
+      "Woodard Group"
+   ]
+},
+ {
+   "Material Code": [
+      1000180,
+      6786667
+   ],
+   "Material Description": "CRCA COIL TSBH62 HPL3 1.11X86",
+   "Product Code": [
+      "P7846",
+      "B28"
+   ],
+   "Product Name": "Copper Sheet Type B",
+   "Coil Number": "K439000415",
+   "Mother Coil Number": "K228646686",
+   "Coil Weight": 4.023,
+   "Coil Age": 582,
+   "Actual Width": 290,
+   "Actual Thickness": 2.02,
+   "Actual Length": 1390.8,
+   "Quality": "Y550PL",
+   "TDC": "E67S",
+   "Order Date": "1/5/2024",
+   "Customer Code": [
+      600480,
+      100180,
+      "Webb PLC"
+   ]
+},
+ {
+   "Material Code": [
+      1000181,
+      3184583
+   ],
+   "Material Description": "CRCA COIL TSBM55 HPL3 0.51X823",
+   "Product Code": [
+      "P3930",
+      "B18"
+   ],
+   "Product Name": "Steel Sheet Type A",
+   "Coil Number": "K124864360",
+   "Mother Coil Number": "K666692413",
+   "Coil Weight": 1.64,
+   "Coil Age": 585,
+   "Actual Width": 152.4,
+   "Actual Thickness": 2.2,
+   "Actual Length": 2097.1,
+   "Quality": "TSBM55",
+   "TDC": "HPL3",
+   "Order Date": "5/20/2024",
+   "Customer Code": [
+      156210,
+      100181,
+      "Doyle, Trevino and Smith"
+   ]
+},
+ {
+   "Material Code": [
+      1000182,
+      6931374
+   ],
+   "Material Description": "H&T COIL TSBM55 E67S 0.4X665",
+   "Product Code": [
+      "P1397",
+      "C01"
+   ],
+   "Product Name": "Aluminum Sheet Type B",
+   "Coil Number": "K885631529",
+   "Mother Coil Number": "K935174013",
+   "Coil Weight": 2.306,
+   "Coil Age": 297,
+   "Actual Width": 1220,
+   "Actual Thickness": 0.91,
+   "Actual Length": 513.2,
+   "Quality": "TSB67S",
+   "TDC": "HPL3",
+   "Order Date": "11/20/2024",
+   "Customer Code": [
+      541250,
+      100182,
+      "Miller LLC"
+   ]
+},
+ {
+   "Material Code": [
+      1000183,
+      8317511
+   ],
+   "Material Description": "CRCA COIL TSBH62 LG02 0.88X376",
+   "Product Code": [
+      "P3998",
+      "B28"
+   ],
+   "Product Name": "Aluminum Sheet Type C",
+   "Coil Number": "K795062073",
+   "Mother Coil Number": "K322482656",
+   "Coil Weight": 2.726,
+   "Coil Age": 455,
+   "Actual Width": 82,
+   "Actual Thickness": 0.39,
+   "Actual Length": 2730.9,
+   "Quality": "Y550PL",
+   "TDC": "C162",
+   "Order Date": "10/4/2023",
+   "Customer Code": [
+      910398,
+      100183,
+      "Henderson, Carter and Jackson"
+   ]
+},
+ {
+   "Material Code": [
+      1000184,
+      1688944
+   ],
+   "Material Description": "CRCA COIL TSBM55 E67S 0.88X89",
+   "Product Code": [
+      "P2722",
+      "B28"
+   ],
+   "Product Name": "Aluminum Sheet Type A",
+   "Coil Number": "K616797948",
+   "Mother Coil Number": "K133395581",
+   "Coil Weight": 3.229,
+   "Coil Age": 667,
+   "Actual Width": 1220,
+   "Actual Thickness": 2,
+   "Actual Length": 2910.1,
+   "Quality": "Y550PL",
+   "TDC": "C162",
+   "Order Date": "7/5/2024",
+   "Customer Code": [
+      331846,
+      100184,
+      "Sanchez-Morris"
+   ]
+},
+ {
+   "Material Code": [
+      1000185,
+      9869784
+   ],
+   "Material Description": "PPGL COIL TSBM55 E67S 1.06X1095",
+   "Product Code": [
+      "P7016",
+      "C01"
+   ],
+   "Product Name": "Copper Sheet Type A",
+   "Coil Number": "K495862035",
+   "Mother Coil Number": "K652625761",
+   "Coil Weight": 4.094,
+   "Coil Age": 278,
+   "Actual Width": 290,
+   "Actual Thickness": 1.13,
+   "Actual Length": 2046.7,
+   "Quality": "TSB67S",
+   "TDC": "LG02",
+   "Order Date": "10/1/2023",
+   "Customer Code": [
+      761378,
+      100185,
+      "Bush PLC"
+   ]
+},
+ {
+   "Material Code": [
+      1000186,
+      7741598
+   ],
+   "Material Description": "CRCA COIL TSBH62 LG02 0.66X1105",
+   "Product Code": [
+      "P1028",
+      "B28"
+   ],
+   "Product Name": "Aluminum Sheet Type B",
+   "Coil Number": "K251759257",
+   "Mother Coil Number": "K828456115",
+   "Coil Weight": 5.489,
+   "Coil Age": 621,
+   "Actual Width": 290,
+   "Actual Thickness": 2.46,
+   "Actual Length": 2479.9,
+   "Quality": "TSBM55",
+   "TDC": "C162",
+   "Order Date": "10/15/2024",
+   "Customer Code": [
+      307661,
+      100186,
+      "Thomas-Smith"
+   ]
+},
+ {
+   "Material Code": [
+      1000187,
+      3925313
+   ],
+   "Material Description": "H&T COIL TSBM55 E67S 0.33X233",
+   "Product Code": [
+      "P9403",
+      "C01"
+   ],
+   "Product Name": "Aluminum Sheet Type B",
+   "Coil Number": "K662472486",
+   "Mother Coil Number": "K226054464",
+   "Coil Weight": 1.147,
+   "Coil Age": 792,
+   "Actual Width": 290,
+   "Actual Thickness": 0.83,
+   "Actual Length": 475.9,
+   "Quality": "TSB67S",
+   "TDC": "LG02",
+   "Order Date": "10/4/2023",
+   "Customer Code": [
+      593839,
+      100187,
+      "Beasley, Peterson and Smith"
+   ]
+},
+ {
+   "Material Code": [
+      1000188,
+      7345563
+   ],
+   "Material Description": "H&T COIL TSB67S E67S 1.01X718",
+   "Product Code": [
+      "P3776",
+      "C01"
+   ],
+   "Product Name": "Steel Sheet Type C",
+   "Coil Number": "K165894674",
+   "Mother Coil Number": "K226375114",
+   "Coil Weight": 4.219,
+   "Coil Age": 893,
+   "Actual Width": 290,
+   "Actual Thickness": 1.65,
+   "Actual Length": 492.1,
+   "Quality": "Y550PL",
+   "TDC": "E67S",
+   "Order Date": "5/12/2024",
+   "Customer Code": [
+      916780,
+      100188,
+      "Gamble-Jennings"
+   ]
+},
+ {
+   "Material Code": [
+      1000189,
+      6061294
+   ],
+   "Material Description": "H&T COIL TSBH62 HPL3 1.05X853",
+   "Product Code": [
+      "P9931",
+      "C01"
+   ],
+   "Product Name": "Steel Sheet Type C",
+   "Coil Number": "K429682795",
+   "Mother Coil Number": "K668059168",
+   "Coil Weight": 5.267,
+   "Coil Age": 681,
+   "Actual Width": 1220,
+   "Actual Thickness": 0.98,
+   "Actual Length": 1403.2,
+   "Quality": "TSBH62",
+   "TDC": "C162",
+   "Order Date": "8/3/2023",
+   "Customer Code": [
+      406733,
+      100189,
+      "Osborne Group"
+   ]
+},
+ {
+   "Material Code": [
+      1000190,
+      3505977
+   ],
+   "Material Description": "CRCA COIL TSB67S E67S 0.56X1130",
+   "Product Code": [
+      "P9624",
+      "B28"
+   ],
+   "Product Name": "Copper Sheet Type A",
+   "Coil Number": "K586028731",
+   "Mother Coil Number": "K678171209",
+   "Coil Weight": 1.351,
+   "Coil Age": 662,
+   "Actual Width": 152.4,
+   "Actual Thickness": 2.22,
+   "Actual Length": 2095.6,
+   "Quality": "TSB67S",
+   "TDC": "C162",
+   "Order Date": "5/1/2025",
+   "Customer Code": [
+      522642,
+      100190,
+      "Aguilar-Molina"
+   ]
+},
+ {
+   "Material Code": [
+      1000191,
+      7403529
+   ],
+   "Material Description": "PPGL COIL TSBM55 E67S 0.56X594",
+   "Product Code": [
+      "P7929",
+      "C01"
+   ],
+   "Product Name": "Copper Sheet Type A",
+   "Coil Number": "K914249037",
+   "Mother Coil Number": "K797994104",
+   "Coil Weight": 3.266,
+   "Coil Age": 741,
+   "Actual Width": 82,
+   "Actual Thickness": 0.45,
+   "Actual Length": 2181.8,
+   "Quality": "Y550PL",
+   "TDC": "HPL3",
+   "Order Date": "12/9/2023",
+   "Customer Code": [
+      632022,
+      100191,
+      "Hall, Clark and Watts"
+   ]
+},
+ {
+   "Material Code": [
+      1000192,
+      9077604
+   ],
+   "Material Description": "H&T COIL TSB67S E67S 0.64X472",
+   "Product Code": [
+      "P2192",
+      "B28"
+   ],
+   "Product Name": "Aluminum Sheet Type A",
+   "Coil Number": "K584711225",
+   "Mother Coil Number": "K402870391",
+   "Coil Weight": 4.424,
+   "Coil Age": 448,
+   "Actual Width": 82,
+   "Actual Thickness": 1.92,
+   "Actual Length": 2780.6,
+   "Quality": "Y550PL",
+   "TDC": "C162",
+   "Order Date": "10/5/2023",
+   "Customer Code": [
+      882046,
+      100192,
+      "Wilson, Scott and Clark"
+   ]
+},
+ {
+   "Material Code": [
+      1000193,
+      7019083
+   ],
+   "Material Description": "H&T COIL TSB67S LG02 1.12X493",
+   "Product Code": [
+      "P3894",
+      "C01"
+   ],
+   "Product Name": "Copper Sheet Type A",
+   "Coil Number": "K755500013",
+   "Mother Coil Number": "K719049240",
+   "Coil Weight": 0.574,
+   "Coil Age": 716,
+   "Actual Width": 152.4,
+   "Actual Thickness": 1.1,
+   "Actual Length": 567.7,
+   "Quality": "TSBH62",
+   "TDC": "HPL3",
+   "Order Date": "10/4/2023",
+   "Customer Code": [
+      321365,
+      100193,
+      "Taylor Ltd"
+   ]
+},
+ {
+   "Material Code": [
+      1000194,
+      3349281
+   ],
+   "Material Description": "CRCA COIL TSBH62 LG02 1.18X127",
+   "Product Code": [
+      "P5790",
+      "B28"
+   ],
+   "Product Name": "Steel Sheet Type B",
+   "Coil Number": "K672797889",
+   "Mother Coil Number": "K523282943",
+   "Coil Weight": 2.232,
+   "Coil Age": 930,
+   "Actual Width": 152.4,
+   "Actual Thickness": 0.7,
+   "Actual Length": 400.2,
+   "Quality": "TSBM55",
+   "TDC": "E67S",
+   "Order Date": "9/20/2023",
+   "Customer Code": [
+      155248,
+      100194,
+      "Webb, Moran and Garza"
+   ]
+},
+ {
+   "Material Code": [
+      1000195,
+      7906135
+   ],
+   "Material Description": "CRCA COIL TSB67S HPL3 0.71X742",
+   "Product Code": [
+      "P8028",
+      "C01"
+   ],
+   "Product Name": "Copper Sheet Type A",
+   "Coil Number": "K121444133",
+   "Mother Coil Number": "K785579976",
+   "Coil Weight": 5.548,
+   "Coil Age": 906,
+   "Actual Width": 90,
+   "Actual Thickness": 0.89,
+   "Actual Length": 2383.3,
+   "Quality": "TSBM55",
+   "TDC": "HPL3",
+   "Order Date": "1/19/2024",
+   "Customer Code": [
+      175417,
+      100195,
+      "Hicks-Davidson"
+   ]
+},
+ {
+   "Material Code": [
+      1000196,
+      6178414
+   ],
+   "Material Description": "H&T COIL TSBH62 C162 0.94X779",
+   "Product Code": [
+      "P2647",
+      "B28"
+   ],
+   "Product Name": "Aluminum Sheet Type C",
+   "Coil Number": "K491960122",
+   "Mother Coil Number": "K307630655",
+   "Coil Weight": 4.223,
+   "Coil Age": 767,
+   "Actual Width": 1220,
+   "Actual Thickness": 0.74,
+   "Actual Length": 339.4,
+   "Quality": "Y550PL",
+   "TDC": "E67S",
+   "Order Date": "9/5/2024",
+   "Customer Code": [
+      501333,
+      100196,
+      "Roberts-Holder"
+   ]
+},
+ {
+   "Material Code": [
+      1000197,
+      3588443
+   ],
+   "Material Description": "PPGL COIL TSBM55 HPL3 0.58X405",
+   "Product Code": [
+      "P7078",
+      "B28"
+   ],
+   "Product Name": "Aluminum Sheet Type A",
+   "Coil Number": "K891273983",
+   "Mother Coil Number": "K632962550",
+   "Coil Weight": 2.992,
+   "Coil Age": 582,
+   "Actual Width": 82,
+   "Actual Thickness": 1.23,
+   "Actual Length": 2233.8,
+   "Quality": "Y550PL",
+   "TDC": "LG02",
+   "Order Date": "3/31/2025",
+   "Customer Code": [
+      760365,
+      100197,
+      "King Group"
+   ]
+},
+ {
+   "Material Code": [
+      1000198,
+      6206066
+   ],
+   "Material Description": "PPGL COIL TSB67S LG02 0.64X874",
+   "Product Code": [
+      "P7282",
+      "C01"
+   ],
+   "Product Name": "Copper Sheet Type C",
+   "Coil Number": "K790607492",
+   "Mother Coil Number": "K280820597",
+   "Coil Weight": 1.52,
+   "Coil Age": 825,
+   "Actual Width": 1220,
+   "Actual Thickness": 2.36,
+   "Actual Length": 843.6,
+   "Quality": "TSBH62",
+   "TDC": "E67S",
+   "Order Date": "4/14/2024",
+   "Customer Code": [
+      458820,
+      100198,
+      "Williams-Graham"
+   ]
+},
+ {
+   "Material Code": [
+      1000199,
+      8661425
+   ],
+   "Material Description": "PPGL COIL TSBH62 HPL3 0.61X1268",
+   "Product Code": [
+      "P3397",
+      "C01"
+   ],
+   "Product Name": "Aluminum Sheet Type B",
+   "Coil Number": "K484839613",
+   "Mother Coil Number": "K557321993",
+   "Coil Weight": 3.88,
+   "Coil Age": 416,
+   "Actual Width": 1220,
+   "Actual Thickness": 1.75,
+   "Actual Length": 1114.3,
+   "Quality": "TSBH62",
+   "TDC": "E67S",
+   "Order Date": "4/11/2025",
+   "Customer Code": [
+      401120,
+      100199,
+      "Miller PLC"
+   ]
+},
+ {
+   "Material Code": [
+      1000200,
+      4212042
+   ],
+   "Material Description": "H&T COIL TSB67S C162 0.53X160",
+   "Product Code": [
+      "P8923",
+      "B18"
+   ],
+   "Product Name": "Copper Sheet Type B",
+   "Coil Number": "K404755030",
+   "Mother Coil Number": "K716969257",
+   "Coil Weight": 1.737,
+   "Coil Age": 602,
+   "Actual Width": 1220,
+   "Actual Thickness": 2.13,
+   "Actual Length": 2245.5,
+   "Quality": "Y550PL",
+   "TDC": "C162",
+   "Order Date": "4/30/2024",
+   "Customer Code": [
+      772212,
+      100200,
+      "Jensen Ltd"
+   ]
+},
+ {
+   "Material Code": [
+      1000201,
+      7230245
+   ],
+   "Material Description": "CRCA COIL TSBH62 LG02 0.39X120",
+   "Product Code": [
+      "P6172",
+      "B28"
+   ],
+   "Product Name": "Copper Sheet Type C",
+   "Coil Number": "K659531772",
+   "Mother Coil Number": "K648970561",
+   "Coil Weight": 1.073,
+   "Coil Age": 951,
+   "Actual Width": 152.4,
+   "Actual Thickness": 0.42,
+   "Actual Length": 558.2,
+   "Quality": "Y550PL",
+   "TDC": "E67S",
+   "Order Date": "1/26/2024",
+   "Customer Code": [
+      788146,
+      100201,
+      "Cobb PLC"
+   ]
+},
+ {
+   "Material Code": [
+      1000202,
+      1514740
+   ],
+   "Material Description": "PPGL COIL TSBM55 LG02 0.62X805",
+   "Product Code": [
+      "P6033",
+      "C01"
+   ],
+   "Product Name": "Aluminum Sheet Type C",
+   "Coil Number": "K637437330",
+   "Mother Coil Number": "K312979948",
+   "Coil Weight": 2.182,
+   "Coil Age": 542,
+   "Actual Width": 82,
+   "Actual Thickness": 1.95,
+   "Actual Length": 2991.6,
+   "Quality": "TSBM55",
+   "TDC": "E67S",
+   "Order Date": "1/11/2025",
+   "Customer Code": [
+      760139,
+      100202,
+      "Anderson-Lucas"
+   ]
+},
+ {
+   "Material Code": [
+      1000203,
+      2748612
+   ],
+   "Material Description": "H&T COIL TSBM55 HPL3 1.16X726",
+   "Product Code": [
+      "P2175",
+      "B18"
+   ],
+   "Product Name": "Copper Sheet Type A",
+   "Coil Number": "K917329485",
+   "Mother Coil Number": "K623124050",
+   "Coil Weight": 3.752,
+   "Coil Age": 124,
+   "Actual Width": 1220,
+   "Actual Thickness": 2.37,
+   "Actual Length": 2864.7,
+   "Quality": "TSBH62",
+   "TDC": "C162",
+   "Order Date": "5/8/2024",
+   "Customer Code": [
+      565150,
+      100203,
+      "Mann, Strickland and White"
+   ]
+},
+ {
+   "Material Code": [
+      1000204,
+      3757187
+   ],
+   "Material Description": "CRCA COIL TSBH62 HPL3 1.16X1245",
+   "Product Code": [
+      "P7078",
+      "C01"
+   ],
+   "Product Name": "Aluminum Sheet Type B",
+   "Coil Number": "K435192536",
+   "Mother Coil Number": "K206726841",
+   "Coil Weight": 4.388,
+   "Coil Age": 887,
+   "Actual Width": 152.4,
+   "Actual Thickness": 0.56,
+   "Actual Length": 241.9,
+   "Quality": "Y550PL",
+   "TDC": "C162",
+   "Order Date": "5/1/2025",
+   "Customer Code": [
+      557111,
+      100204,
+      "Perez Ltd"
+   ]
+},
+ {
+   "Material Code": [
+      1000205,
+      5354195
+   ],
+   "Material Description": "CRCA COIL TSBM55 E67S 0.49X706",
+   "Product Code": [
+      "P3519",
+      "B18"
+   ],
+   "Product Name": "Steel Sheet Type A",
+   "Coil Number": "K153683597",
+   "Mother Coil Number": "K491883078",
+   "Coil Weight": 4.976,
+   "Coil Age": 810,
+   "Actual Width": 1220,
+   "Actual Thickness": 1.07,
+   "Actual Length": 902.4,
+   "Quality": "Y550PL",
+   "TDC": "HPL3",
+   "Order Date": "8/25/2023",
+   "Customer Code": [
+      919854,
+      100205,
+      "Weber LLC"
+   ]
+},
+ {
+   "Material Code": [
+      1000206,
+      8768336
+   ],
+   "Material Description": "PPGL COIL TSB67S E67S 0.49X1153",
+   "Product Code": [
+      "P7121",
+      "C01"
+   ],
+   "Product Name": "Steel Sheet Type C",
+   "Coil Number": "K504861009",
+   "Mother Coil Number": "K141246196",
+   "Coil Weight": 2.276,
+   "Coil Age": 717,
+   "Actual Width": 90,
+   "Actual Thickness": 0.66,
+   "Actual Length": 2203.6,
+   "Quality": "TSBH62",
+   "TDC": "E67S",
+   "Order Date": "7/3/2024",
+   "Customer Code": [
+      705719,
+      100206,
+      "Hale-Jennings"
+   ]
+},
+ {
+   "Material Code": [
+      1000207,
+      6677747
+   ],
+   "Material Description": "PPGL COIL TSB67S LG02 0.98X1151",
+   "Product Code": [
+      "P1319",
+      "B28"
+   ],
+   "Product Name": "Steel Sheet Type A",
+   "Coil Number": "K492956845",
+   "Mother Coil Number": "K661537268",
+   "Coil Weight": 2.83,
+   "Coil Age": 306,
+   "Actual Width": 90,
+   "Actual Thickness": 0.59,
+   "Actual Length": 485,
+   "Quality": "TSBM55",
+   "TDC": "E67S",
+   "Order Date": "9/13/2024",
+   "Customer Code": [
+      123301,
+      100207,
+      "Todd-Conway"
+   ]
+},
+ {
+   "Material Code": [
+      1000208,
+      8884913
+   ],
+   "Material Description": "PPGL COIL TSBM55 C162 0.67X1016",
+   "Product Code": [
+      "P6712",
+      "B18"
+   ],
+   "Product Name": "Copper Sheet Type B",
+   "Coil Number": "K696785326",
+   "Mother Coil Number": "K901888742",
+   "Coil Weight": 0.814,
+   "Coil Age": 320,
+   "Actual Width": 1220,
+   "Actual Thickness": 1.43,
+   "Actual Length": 1837,
+   "Quality": "TSBH62",
+   "TDC": "C162",
+   "Order Date": "1/4/2025",
+   "Customer Code": [
+      632206,
+      100208,
+      "Williams Group"
+   ]
+},
+ {
+   "Material Code": [
+      1000209,
+      6411938
+   ],
+   "Material Description": "H&T COIL TSB67S LG02 0.84X449",
+   "Product Code": [
+      "P6822",
+      "B28"
+   ],
+   "Product Name": "Steel Sheet Type B",
+   "Coil Number": "K837402026",
+   "Mother Coil Number": "K332208263",
+   "Coil Weight": 1.944,
+   "Coil Age": 504,
+   "Actual Width": 82,
+   "Actual Thickness": 2.13,
+   "Actual Length": 388.3,
+   "Quality": "TSBM55",
+   "TDC": "E67S",
+   "Order Date": "2/13/2024",
+   "Customer Code": [
+      334076,
+      100209,
+      "Carr-Johnson"
+   ]
+},
+ {
+   "Material Code": [
+      1000210,
+      1677469
+   ],
+   "Material Description": "CRCA COIL TSB67S C162 0.53X1142",
+   "Product Code": [
+      "P3198",
+      "B18"
+   ],
+   "Product Name": "Steel Sheet Type B",
+   "Coil Number": "K191510896",
+   "Mother Coil Number": "K385755343",
+   "Coil Weight": 2.616,
+   "Coil Age": 328,
+   "Actual Width": 90,
+   "Actual Thickness": 2.48,
+   "Actual Length": 1311.7,
+   "Quality": "TSB67S",
+   "TDC": "HPL3",
+   "Order Date": "4/15/2025",
+   "Customer Code": [
+      944126,
+      100210,
+      "Jacobs, Hodges and Wilkinson"
+   ]
+},
+ {
+   "Material Code": [
+      1000211,
+      8858642
+   ],
+   "Material Description": "H&T COIL TSB67S HPL3 0.39X95",
+   "Product Code": [
+      "P6147",
+      "B18"
+   ],
+   "Product Name": "Steel Sheet Type C",
+   "Coil Number": "K561996034",
+   "Mother Coil Number": "K740240791",
+   "Coil Weight": 3.163,
+   "Coil Age": 110,
+   "Actual Width": 90,
+   "Actual Thickness": 1.01,
+   "Actual Length": 2632.8,
+   "Quality": "Y550PL",
+   "TDC": "HPL3",
+   "Order Date": "2/5/2024",
+   "Customer Code": [
+      400355,
+      100211,
+      "Duncan, Parker and Johnson"
+   ]
+},
+ {
+   "Material Code": [
+      1000212,
+      4250715
+   ],
+   "Material Description": "H&T COIL TSBM55 C162 0.91X117",
+   "Product Code": [
+      "P2885",
+      "B18"
+   ],
+   "Product Name": "Aluminum Sheet Type A",
+   "Coil Number": "K925674046",
+   "Mother Coil Number": "K159203313",
+   "Coil Weight": 4.658,
+   "Coil Age": 598,
+   "Actual Width": 90,
+   "Actual Thickness": 1.3,
+   "Actual Length": 185,
+   "Quality": "TSBH62",
+   "TDC": "E67S",
+   "Order Date": "8/19/2023",
+   "Customer Code": [
+      313776,
+      100212,
+      "Steele, Strickland and Mcpherson"
+   ]
+},
+ {
+   "Material Code": [
+      1000213,
+      5878864
+   ],
+   "Material Description": "H&T COIL TSBM55 E67S 0.44X874",
+   "Product Code": [
+      "P3076",
+      "C01"
+   ],
+   "Product Name": "Copper Sheet Type C",
+   "Coil Number": "K470764487",
+   "Mother Coil Number": "K179917766",
+   "Coil Weight": 4.959,
+   "Coil Age": 495,
+   "Actual Width": 152.4,
+   "Actual Thickness": 2.33,
+   "Actual Length": 2312.1,
+   "Quality": "TSBH62",
+   "TDC": "LG02",
+   "Order Date": "3/26/2025",
+   "Customer Code": [
+      508271,
+      100213,
+      "Edwards Inc"
+   ]
+},
+ {
+   "Material Code": [
+      1000214,
+      7486139
+   ],
+   "Material Description": "H&T COIL TSB67S E67S 0.57X597",
+   "Product Code": [
+      "P2919",
+      "B28"
+   ],
+   "Product Name": "Copper Sheet Type B",
+   "Coil Number": "K428518342",
+   "Mother Coil Number": "K339852058",
+   "Coil Weight": 5.469,
+   "Coil Age": 800,
+   "Actual Width": 90,
+   "Actual Thickness": 1.41,
+   "Actual Length": 2381.9,
+   "Quality": "TSBM55",
+   "TDC": "C162",
+   "Order Date": "12/17/2023",
+   "Customer Code": [
+      123621,
+      100214,
+      "Mitchell, English and Phillips"
+   ]
+},
+ {
+   "Material Code": [
+      1000215,
+      1330987
+   ],
+   "Material Description": "CRCA COIL TSBH62 E67S 0.66X431",
+   "Product Code": [
+      "P6455",
+      "B18"
+   ],
+   "Product Name": "Steel Sheet Type A",
+   "Coil Number": "K543249401",
+   "Mother Coil Number": "K488366313",
+   "Coil Weight": 4.028,
+   "Coil Age": 237,
+   "Actual Width": 1220,
+   "Actual Thickness": 1.06,
+   "Actual Length": 1176.9,
+   "Quality": "TSB67S",
+   "TDC": "HPL3",
+   "Order Date": "11/5/2023",
+   "Customer Code": [
+      544053,
+      100215,
+      "Garcia-Rice"
+   ]
+},
+ {
+   "Material Code": [
+      1000216,
+      4727757
+   ],
+   "Material Description": "CRCA COIL TSBH62 HPL3 0.48X599",
+   "Product Code": [
+      "P1635",
+      "C01"
+   ],
+   "Product Name": "Steel Sheet Type C",
+   "Coil Number": "K391579708",
+   "Mother Coil Number": "K353814929",
+   "Coil Weight": 3.061,
+   "Coil Age": 333,
+   "Actual Width": 82,
+   "Actual Thickness": 0.97,
+   "Actual Length": 2750.3,
+   "Quality": "TSBH62",
+   "TDC": "HPL3",
+   "Order Date": "8/3/2023",
+   "Customer Code": [
+      326896,
+      100216,
+      "Schmidt, Smith and Turner"
+   ]
+},
+ {
+   "Material Code": [
+      1000217,
+      8396643
+   ],
+   "Material Description": "PPGL COIL TSBM55 C162 1.2X405",
+   "Product Code": [
+      "P9312",
+      "B18"
+   ],
+   "Product Name": "Steel Sheet Type C",
+   "Coil Number": "K866567010",
+   "Mother Coil Number": "K804727911",
+   "Coil Weight": 5.466,
+   "Coil Age": 300,
+   "Actual Width": 82,
+   "Actual Thickness": 1.62,
+   "Actual Length": 1211.6,
+   "Quality": "TSBM55",
+   "TDC": "LG02",
+   "Order Date": "8/11/2024",
+   "Customer Code": [
+      139207,
+      100217,
+      "Morales, Brown and Johnson"
+   ]
+},
+ {
+   "Material Code": [
+      1000218,
+      7867587
+   ],
+   "Material Description": "CRCA COIL TSBM55 LG02 0.42X239",
+   "Product Code": [
+      "P1066",
+      "B28"
+   ],
+   "Product Name": "Copper Sheet Type A",
+   "Coil Number": "K908930506",
+   "Mother Coil Number": "K341821148",
+   "Coil Weight": 4.488,
+   "Coil Age": 455,
+   "Actual Width": 1220,
+   "Actual Thickness": 2.07,
+   "Actual Length": 2062.5,
+   "Quality": "Y550PL",
+   "TDC": "LG02",
+   "Order Date": "12/21/2024",
+   "Customer Code": [
+      166886,
+      100218,
+      "Jordan, Johnson and Levine"
+   ]
+},
+ {
+   "Material Code": [
+      1000219,
+      6800690
+   ],
+   "Material Description": "H&T COIL TSBM55 HPL3 0.72X230",
+   "Product Code": [
+      "P8326",
+      "C01"
+   ],
+   "Product Name": "Copper Sheet Type B",
+   "Coil Number": "K380448533",
+   "Mother Coil Number": "K887080375",
+   "Coil Weight": 2.252,
+   "Coil Age": 295,
+   "Actual Width": 90,
+   "Actual Thickness": 1.46,
+   "Actual Length": 396.9,
+   "Quality": "TSBM55",
+   "TDC": "E67S",
+   "Order Date": "7/12/2024",
+   "Customer Code": [
+      858203,
+      100219,
+      "Tate and Sons"
+   ]
+},
+ {
+   "Material Code": [
+      1000220,
+      4254692
+   ],
+   "Material Description": "PPGL COIL TSB67S HPL3 0.74X850",
+   "Product Code": [
+      "P4198",
+      "C01"
+   ],
+   "Product Name": "Aluminum Sheet Type B",
+   "Coil Number": "K328493827",
+   "Mother Coil Number": "K565740752",
+   "Coil Weight": 5.286,
+   "Coil Age": 329,
+   "Actual Width": 82,
+   "Actual Thickness": 1.21,
+   "Actual Length": 2486.1,
+   "Quality": "TSB67S",
+   "TDC": "E67S",
+   "Order Date": "10/21/2023",
+   "Customer Code": [
+      466840,
+      100220,
+      "Holder, Martin and Patterson"
+   ]
+},
+ {
+   "Material Code": [
+      1000221,
+      8073026
+   ],
+   "Material Description": "PPGL COIL TSBH62 C162 0.77X1025",
+   "Product Code": [
+      "P4662",
+      "C01"
+   ],
+   "Product Name": "Aluminum Sheet Type A",
+   "Coil Number": "K311312386",
+   "Mother Coil Number": "K538070429",
+   "Coil Weight": 2.892,
+   "Coil Age": 878,
+   "Actual Width": 1220,
+   "Actual Thickness": 2.13,
+   "Actual Length": 775.5,
+   "Quality": "TSB67S",
+   "TDC": "HPL3",
+   "Order Date": "10/28/2023",
+   "Customer Code": [
+      733935,
+      100221,
+      "Clark-Bates"
+   ]
+},
+ {
+   "Material Code": [
+      1000222,
+      1028752
+   ],
+   "Material Description": "CRCA COIL TSB67S HPL3 0.58X152",
+   "Product Code": [
+      "P5673",
+      "C01"
+   ],
+   "Product Name": "Copper Sheet Type A",
+   "Coil Number": "K860103658",
+   "Mother Coil Number": "K338345410",
+   "Coil Weight": 3.82,
+   "Coil Age": 613,
+   "Actual Width": 290,
+   "Actual Thickness": 1.36,
+   "Actual Length": 1007.1,
+   "Quality": "TSBM55",
+   "TDC": "LG02",
+   "Order Date": "9/14/2023",
+   "Customer Code": [
+      324914,
+      100222,
+      "Davies Group"
+   ]
+},
+ {
+   "Material Code": [
+      1000223,
+      2523347
+   ],
+   "Material Description": "PPGL COIL TSBM55 E67S 1.07X1048",
+   "Product Code": [
+      "P9723",
+      "C01"
+   ],
+   "Product Name": "Steel Sheet Type A",
+   "Coil Number": "K599550600",
+   "Mother Coil Number": "K969687187",
+   "Coil Weight": 3.002,
+   "Coil Age": 726,
+   "Actual Width": 1220,
+   "Actual Thickness": 1.93,
+   "Actual Length": 460.2,
+   "Quality": "Y550PL",
+   "TDC": "HPL3",
+   "Order Date": "10/31/2023",
+   "Customer Code": [
+      472911,
+      100223,
+      "Miles, Hunt and Schultz"
+   ]
+},
+ {
+   "Material Code": [
+      1000224,
+      4727035
+   ],
+   "Material Description": "CRCA COIL TSBH62 HPL3 0.57X522",
+   "Product Code": [
+      "P2585",
+      "C01"
+   ],
+   "Product Name": "Aluminum Sheet Type A",
+   "Coil Number": "K440850225",
+   "Mother Coil Number": "K115441177",
+   "Coil Weight": 5.024,
+   "Coil Age": 952,
+   "Actual Width": 90,
+   "Actual Thickness": 0.79,
+   "Actual Length": 449.3,
+   "Quality": "TSBM55",
+   "TDC": "HPL3",
+   "Order Date": "8/31/2024",
+   "Customer Code": [
+      151513,
+      100224,
+      "Green, Leonard and Thompson"
+   ]
+},
+ {
+   "Material Code": [
+      1000225,
+      5813115
+   ],
+   "Material Description": "H&T COIL TSBM55 E67S 1.12X554",
+   "Product Code": [
+      "P7278",
+      "C01"
+   ],
+   "Product Name": "Steel Sheet Type A",
+   "Coil Number": "K220342735",
+   "Mother Coil Number": "K417212167",
+   "Coil Weight": 3.358,
+   "Coil Age": 900,
+   "Actual Width": 1220,
+   "Actual Thickness": 1.12,
+   "Actual Length": 1318.4,
+   "Quality": "TSB67S",
+   "TDC": "HPL3",
+   "Order Date": "3/20/2024",
+   "Customer Code": [
+      105944,
+      100225,
+      "Campos PLC"
+   ]
+},
+ {
+   "Material Code": [
+      1000226,
+      2605985
+   ],
+   "Material Description": "CRCA COIL TSB67S C162 1.13X791",
+   "Product Code": [
+      "P2943",
+      "C01"
+   ],
+   "Product Name": "Copper Sheet Type B",
+   "Coil Number": "K961905072",
+   "Mother Coil Number": "K373106051",
+   "Coil Weight": 1.566,
+   "Coil Age": 818,
+   "Actual Width": 1220,
+   "Actual Thickness": 1.41,
+   "Actual Length": 1782.5,
+   "Quality": "TSB67S",
+   "TDC": "C162",
+   "Order Date": "9/8/2024",
+   "Customer Code": [
+      837008,
+      100226,
+      "Collier-Fuller"
+   ]
+},
+ {
+   "Material Code": [
+      1000227,
+      9172818
+   ],
+   "Material Description": "CRCA COIL TSB67S E67S 0.43X269",
+   "Product Code": [
+      "P6444",
+      "B18"
+   ],
+   "Product Name": "Aluminum Sheet Type B",
+   "Coil Number": "K635548735",
+   "Mother Coil Number": "K521107003",
+   "Coil Weight": 3.522,
+   "Coil Age": 462,
+   "Actual Width": 90,
+   "Actual Thickness": 2.19,
+   "Actual Length": 1603.1,
+   "Quality": "TSB67S",
+   "TDC": "C162",
+   "Order Date": "9/18/2024",
+   "Customer Code": [
+      646743,
+      100227,
+      "Mckinney Group"
+   ]
+},
+ {
+   "Material Code": [
+      1000228,
+      2518437
+   ],
+   "Material Description": "PPGL COIL TSBH62 HPL3 1.07X264",
+   "Product Code": [
+      "P6442",
+      "C01"
+   ],
+   "Product Name": "Steel Sheet Type C",
+   "Coil Number": "K891031838",
+   "Mother Coil Number": "K705863528",
+   "Coil Weight": 0.935,
+   "Coil Age": 792,
+   "Actual Width": 82,
+   "Actual Thickness": 0.96,
+   "Actual Length": 2163.9,
+   "Quality": "Y550PL",
+   "TDC": "E67S",
+   "Order Date": "7/15/2024",
+   "Customer Code": [
+      760974,
+      100228,
+      "Vance Inc"
+   ]
+},
+ {
+   "Material Code": [
+      1000229,
+      9017352
+   ],
+   "Material Description": "PPGL COIL TSBM55 E67S 0.49X317",
+   "Product Code": [
+      "P2437",
+      "B28"
+   ],
+   "Product Name": "Copper Sheet Type B",
+   "Coil Number": "K496483740",
+   "Mother Coil Number": "K413360604",
+   "Coil Weight": 5.718,
+   "Coil Age": 476,
+   "Actual Width": 152.4,
+   "Actual Thickness": 1.45,
+   "Actual Length": 2093.4,
+   "Quality": "TSB67S",
+   "TDC": "HPL3",
+   "Order Date": "9/29/2023",
+   "Customer Code": [
+      961106,
+      100229,
+      "Pruitt-Gonzalez"
+   ]
+},
+ {
+   "Material Code": [
+      1000230,
+      5624931
+   ],
+   "Material Description": "CRCA COIL TSBM55 C162 0.98X1090",
+   "Product Code": [
+      "P1086",
+      "B18"
+   ],
+   "Product Name": "Copper Sheet Type B",
+   "Coil Number": "K722258799",
+   "Mother Coil Number": "K880097226",
+   "Coil Weight": 3.562,
+   "Coil Age": 656,
+   "Actual Width": 90,
+   "Actual Thickness": 0.61,
+   "Actual Length": 2323.5,
+   "Quality": "TSB67S",
+   "TDC": "C162",
+   "Order Date": "1/30/2025",
+   "Customer Code": [
+      383034,
+      100230,
+      "Mills, Franklin and Valenzuela"
+   ]
+},
+ {
+   "Material Code": [
+      1000231,
+      2046484
+   ],
+   "Material Description": "CRCA COIL TSB67S E67S 0.59X201",
+   "Product Code": [
+      "P9115",
+      "B18"
+   ],
+   "Product Name": "Steel Sheet Type A",
+   "Coil Number": "K999223277",
+   "Mother Coil Number": "K408184255",
+   "Coil Weight": 1.723,
+   "Coil Age": 998,
+   "Actual Width": 152.4,
+   "Actual Thickness": 2.36,
+   "Actual Length": 1732.2,
+   "Quality": "TSBM55",
+   "TDC": "LG02",
+   "Order Date": "1/20/2025",
+   "Customer Code": [
+      339527,
+      100231,
+      "Gonzalez-Waller"
+   ]
+},
+ {
+   "Material Code": [
+      1000232,
+      3392287
+   ],
+   "Material Description": "H&T COIL TSBH62 C162 0.34X186",
+   "Product Code": [
+      "P4604",
+      "B18"
+   ],
+   "Product Name": "Steel Sheet Type A",
+   "Coil Number": "K992559366",
+   "Mother Coil Number": "K642267757",
+   "Coil Weight": 3.905,
+   "Coil Age": 399,
+   "Actual Width": 82,
+   "Actual Thickness": 1.11,
+   "Actual Length": 1686.8,
+   "Quality": "TSBH62",
+   "TDC": "LG02",
+   "Order Date": "9/25/2024",
+   "Customer Code": [
+      186529,
+      100232,
+      "Ramsey LLC"
+   ]
+},
+ {
+   "Material Code": [
+      1000233,
+      5019003
+   ],
+   "Material Description": "CRCA COIL TSBH62 E67S 0.43X530",
+   "Product Code": [
+      "P7497",
+      "B28"
+   ],
+   "Product Name": "Aluminum Sheet Type C",
+   "Coil Number": "K343046983",
+   "Mother Coil Number": "K997196656",
+   "Coil Weight": 4.374,
+   "Coil Age": 249,
+   "Actual Width": 82,
+   "Actual Thickness": 0.43,
+   "Actual Length": 825.9,
+   "Quality": "Y550PL",
+   "TDC": "HPL3",
+   "Order Date": "12/8/2023",
+   "Customer Code": [
+      652286,
+      100233,
+      "Walker, Wilson and Marquez"
+   ]
+},
+ {
+   "Material Code": [
+      1000234,
+      3126341
+   ],
+   "Material Description": "PPGL COIL TSBH62 HPL3 0.82X649",
+   "Product Code": [
+      "P6259",
+      "B18"
+   ],
+   "Product Name": "Copper Sheet Type C",
+   "Coil Number": "K125745135",
+   "Mother Coil Number": "K613212490",
+   "Coil Weight": 1.01,
+   "Coil Age": 725,
+   "Actual Width": 82,
+   "Actual Thickness": 2.5,
+   "Actual Length": 1136.9,
+   "Quality": "Y550PL",
+   "TDC": "C162",
+   "Order Date": "6/2/2024",
+   "Customer Code": [
+      113411,
+      100234,
+      "Nelson PLC"
+   ]
+},
+ {
+   "Material Code": [
+      1000235,
+      6284581
+   ],
+   "Material Description": "H&T COIL TSBH62 E67S 0.44X1126",
+   "Product Code": [
+      "P6422",
+      "B28"
+   ],
+   "Product Name": "Aluminum Sheet Type B",
+   "Coil Number": "K363031686",
+   "Mother Coil Number": "K150717833",
+   "Coil Weight": 1.524,
+   "Coil Age": 737,
+   "Actual Width": 1220,
+   "Actual Thickness": 1.81,
+   "Actual Length": 710.1,
+   "Quality": "TSBM55",
+   "TDC": "HPL3",
+   "Order Date": "8/9/2023",
+   "Customer Code": [
+      694346,
+      100235,
+      "Garcia, Benjamin and Walton"
+   ]
+},
+ {
+   "Material Code": [
+      1000236,
+      3731889
+   ],
+   "Material Description": "PPGL COIL TSBH62 LG02 0.84X649",
+   "Product Code": [
+      "P4497",
+      "B28"
+   ],
+   "Product Name": "Copper Sheet Type A",
+   "Coil Number": "K536336082",
+   "Mother Coil Number": "K733937734",
+   "Coil Weight": 4.454,
+   "Coil Age": 693,
+   "Actual Width": 1220,
+   "Actual Thickness": 1.14,
+   "Actual Length": 872.9,
+   "Quality": "TSBM55",
+   "TDC": "LG02",
+   "Order Date": "11/14/2023",
+   "Customer Code": [
+      608827,
+      100236,
+      "Sullivan, Cameron and Hall"
+   ]
+},
+ {
+   "Material Code": [
+      1000237,
+      5121277
+   ],
+   "Material Description": "H&T COIL TSBM55 C162 0.85X443",
+   "Product Code": [
+      "P4673",
+      "C01"
+   ],
+   "Product Name": "Copper Sheet Type B",
+   "Coil Number": "K382163856",
+   "Mother Coil Number": "K627782205",
+   "Coil Weight": 3.68,
+   "Coil Age": 971,
+   "Actual Width": 290,
+   "Actual Thickness": 0.54,
+   "Actual Length": 521.7,
+   "Quality": "TSBH62",
+   "TDC": "E67S",
+   "Order Date": "5/22/2024",
+   "Customer Code": [
+      589637,
+      100237,
+      "Stephens Inc"
+   ]
+},
+ {
+   "Material Code": [
+      1000238,
+      8183850
+   ],
+   "Material Description": "CRCA COIL TSB67S HPL3 1.11X284",
+   "Product Code": [
+      "P2036",
+      "C01"
+   ],
+   "Product Name": "Copper Sheet Type B",
+   "Coil Number": "K646780651",
+   "Mother Coil Number": "K849434830",
+   "Coil Weight": 2.033,
+   "Coil Age": 194,
+   "Actual Width": 290,
+   "Actual Thickness": 1.94,
+   "Actual Length": 845.2,
+   "Quality": "TSBM55",
+   "TDC": "LG02",
+   "Order Date": "12/12/2024",
+   "Customer Code": [
+      303403,
+      100238,
+      "Santiago, Wallace and Shah"
+   ]
+},
+ {
+   "Material Code": [
+      1000239,
+      3917764
+   ],
+   "Material Description": "H&T COIL TSBH62 HPL3 0.37X1082",
+   "Product Code": [
+      "P6463",
+      "B18"
+   ],
+   "Product Name": "Copper Sheet Type B",
+   "Coil Number": "K561633751",
+   "Mother Coil Number": "K666306884",
+   "Coil Weight": 1.525,
+   "Coil Age": 810,
+   "Actual Width": 290,
+   "Actual Thickness": 2.03,
+   "Actual Length": 511.2,
+   "Quality": "TSBH62",
+   "TDC": "C162",
+   "Order Date": "4/4/2024",
+   "Customer Code": [
+      126222,
+      100239,
+      "Perez, Miller and Boyd"
+   ]
+},
+ {
+   "Material Code": [
+      1000240,
+      3692557
+   ],
+   "Material Description": "H&T COIL TSBM55 E67S 1.02X247",
+   "Product Code": [
+      "P3379",
+      "B28"
+   ],
+   "Product Name": "Aluminum Sheet Type A",
+   "Coil Number": "K822381756",
+   "Mother Coil Number": "K910905601",
+   "Coil Weight": 2.611,
+   "Coil Age": 362,
+   "Actual Width": 290,
+   "Actual Thickness": 0.95,
+   "Actual Length": 2170.6,
+   "Quality": "TSB67S",
+   "TDC": "C162",
+   "Order Date": "7/4/2025",
+   "Customer Code": [
+      295629,
+      100240,
+      "Newman, Church and Smith"
+   ]
+},
+ {
+   "Material Code": [
+      1000241,
+      1414059
+   ],
+   "Material Description": "PPGL COIL TSBH62 E67S 0.8X812",
+   "Product Code": [
+      "P8463",
+      "C01"
+   ],
+   "Product Name": "Aluminum Sheet Type C",
+   "Coil Number": "K419686217",
+   "Mother Coil Number": "K106417823",
+   "Coil Weight": 0.748,
+   "Coil Age": 665,
+   "Actual Width": 152.4,
+   "Actual Thickness": 0.46,
+   "Actual Length": 2810.1,
+   "Quality": "TSB67S",
+   "TDC": "LG02",
+   "Order Date": "1/17/2024",
+   "Customer Code": [
+      478660,
+      100241,
+      "Thomas PLC"
+   ]
+},
+ {
+   "Material Code": [
+      1000242,
+      6571157
+   ],
+   "Material Description": "CRCA COIL TSBH62 HPL3 0.9X852",
+   "Product Code": [
+      "P3860",
+      "C01"
+   ],
+   "Product Name": "Aluminum Sheet Type C",
+   "Coil Number": "K900601614",
+   "Mother Coil Number": "K235985511",
+   "Coil Weight": 1.968,
+   "Coil Age": 345,
+   "Actual Width": 90,
+   "Actual Thickness": 1.75,
+   "Actual Length": 1525.2,
+   "Quality": "Y550PL",
+   "TDC": "LG02",
+   "Order Date": "12/29/2023",
+   "Customer Code": [
+      153776,
+      100242,
+      "Jackson-Miller"
+   ]
+},
+ {
+   "Material Code": [
+      1000243,
+      6296267
+   ],
+   "Material Description": "H&T COIL TSBH62 C162 0.62X649",
+   "Product Code": [
+      "P7817",
+      "B28"
+   ],
+   "Product Name": "Aluminum Sheet Type C",
+   "Coil Number": "K284635177",
+   "Mother Coil Number": "K895330125",
+   "Coil Weight": 0.681,
+   "Coil Age": 889,
+   "Actual Width": 1220,
+   "Actual Thickness": 1.82,
+   "Actual Length": 2281.9,
+   "Quality": "TSBM55",
+   "TDC": "LG02",
+   "Order Date": "1/12/2024",
+   "Customer Code": [
+      851594,
+      100243,
+      "Doyle, Gordon and Nielsen"
+   ]
+},
+ {
+   "Material Code": [
+      1000244,
+      3791750
+   ],
+   "Material Description": "H&T COIL TSB67S C162 0.42X508",
+   "Product Code": [
+      "P3246",
+      "B28"
+   ],
+   "Product Name": "Copper Sheet Type B",
+   "Coil Number": "K665179151",
+   "Mother Coil Number": "K227516009",
+   "Coil Weight": 2.57,
+   "Coil Age": 508,
+   "Actual Width": 90,
+   "Actual Thickness": 1.82,
+   "Actual Length": 2945.5,
+   "Quality": "Y550PL",
+   "TDC": "HPL3",
+   "Order Date": "8/21/2023",
+   "Customer Code": [
+      952045,
+      100244,
+      "Zamora, Peterson and Neal"
+   ]
+},
+ {
+   "Material Code": [
+      1000245,
+      5804824
+   ],
+   "Material Description": "H&T COIL TSBM55 E67S 0.51X1256",
+   "Product Code": [
+      "P9926",
+      "B18"
+   ],
+   "Product Name": "Steel Sheet Type B",
+   "Coil Number": "K817635298",
+   "Mother Coil Number": "K793956231",
+   "Coil Weight": 2.29,
+   "Coil Age": 821,
+   "Actual Width": 90,
+   "Actual Thickness": 1.08,
+   "Actual Length": 2701.3,
+   "Quality": "TSBH62",
+   "TDC": "HPL3",
+   "Order Date": "11/10/2023",
+   "Customer Code": [
+      173451,
+      100245,
+      "Herrera, Howard and Briggs"
+   ]
+},
+ {
+   "Material Code": [
+      1000246,
+      8433572
+   ],
+   "Material Description": "CRCA COIL TSBM55 HPL3 1.17X447",
+   "Product Code": [
+      "P4856",
+      "B28"
+   ],
+   "Product Name": "Steel Sheet Type B",
+   "Coil Number": "K455466310",
+   "Mother Coil Number": "K990854174",
+   "Coil Weight": 3.118,
+   "Coil Age": 995,
+   "Actual Width": 82,
+   "Actual Thickness": 2.3,
+   "Actual Length": 773.5,
+   "Quality": "TSBM55",
+   "TDC": "C162",
+   "Order Date": "6/15/2024",
+   "Customer Code": [
+      861975,
+      100246,
+      "Mosley-Matthews"
+   ]
+},
+ {
+   "Material Code": [
+      1000247,
+      5343007
+   ],
+   "Material Description": "H&T COIL TSB67S LG02 0.73X805",
+   "Product Code": [
+      "P1631",
+      "B18"
+   ],
+   "Product Name": "Aluminum Sheet Type A",
+   "Coil Number": "K892958278",
+   "Mother Coil Number": "K288068536",
+   "Coil Weight": 3.41,
+   "Coil Age": 508,
+   "Actual Width": 152.4,
+   "Actual Thickness": 2.09,
+   "Actual Length": 1869,
+   "Quality": "Y550PL",
+   "TDC": "E67S",
+   "Order Date": "5/24/2025",
+   "Customer Code": [
+      149496,
+      100247,
+      "Campbell-Scott"
+   ]
+},
+ {
+   "Material Code": [
+      1000248,
+      3493716
+   ],
+   "Material Description": "H&T COIL TSBM55 C162 1.04X470",
+   "Product Code": [
+      "P5130",
+      "C01"
+   ],
+   "Product Name": "Copper Sheet Type A",
+   "Coil Number": "K111957300",
+   "Mother Coil Number": "K152140224",
+   "Coil Weight": 5.559,
+   "Coil Age": 339,
+   "Actual Width": 1220,
+   "Actual Thickness": 2.32,
+   "Actual Length": 674.8,
+   "Quality": "TSBM55",
+   "TDC": "HPL3",
+   "Order Date": "11/5/2024",
+   "Customer Code": [
+      538867,
+      100248,
+      "Vasquez-Briggs"
+   ]
+},
+ {
+   "Material Code": [
+      1000249,
+      2268218
+   ],
+   "Material Description": "PPGL COIL TSBM55 E67S 0.48X693",
+   "Product Code": [
+      "P2922",
+      "B28"
+   ],
+   "Product Name": "Steel Sheet Type B",
+   "Coil Number": "K578884842",
+   "Mother Coil Number": "K296268203",
+   "Coil Weight": 0.844,
+   "Coil Age": 916,
+   "Actual Width": 82,
+   "Actual Thickness": 2.48,
+   "Actual Length": 2271.8,
+   "Quality": "Y550PL",
+   "TDC": "C162",
+   "Order Date": "9/17/2023",
+   "Customer Code": [
+      426940,
+      100249,
+      "Marshall-Baker"
+   ]
+},
+ {
+   "Material Code": [
+      1000250,
+      7918807
+   ],
+   "Material Description": "CRCA COIL TSB67S C162 0.86X250",
+   "Product Code": [
+      "P8030",
+      "C01"
+   ],
+   "Product Name": "Aluminum Sheet Type B",
+   "Coil Number": "K770430928",
+   "Mother Coil Number": "K939321411",
+   "Coil Weight": 3.164,
+   "Coil Age": 705,
+   "Actual Width": 290,
+   "Actual Thickness": 1.08,
+   "Actual Length": 1593.2,
+   "Quality": "Y550PL",
+   "TDC": "LG02",
+   "Order Date": "10/13/2023",
+   "Customer Code": [
+      555560,
+      100250,
+      "Burns-Howard"
+   ]
+},
+ {
+   "Material Code": [
+      1000251,
+      1850005
+   ],
+   "Material Description": "PPGL COIL TSBH62 LG02 0.59X154",
+   "Product Code": [
+      "P6109",
+      "B18"
+   ],
+   "Product Name": "Steel Sheet Type A",
+   "Coil Number": "K815335506",
+   "Mother Coil Number": "K285490558",
+   "Coil Weight": 4.476,
+   "Coil Age": 624,
+   "Actual Width": 1220,
+   "Actual Thickness": 2.11,
+   "Actual Length": 1019,
+   "Quality": "TSBM55",
+   "TDC": "LG02",
+   "Order Date": "1/10/2025",
+   "Customer Code": [
+      789796,
+      100251,
+      "Ingram-Coleman"
+   ]
+},
+ {
+   "Material Code": [
+      1000252,
+      5176343
+   ],
+   "Material Description": "H&T COIL TSBH62 LG02 0.34X1235",
+   "Product Code": [
+      "P2081",
+      "B18"
+   ],
+   "Product Name": "Steel Sheet Type A",
+   "Coil Number": "K516949225",
+   "Mother Coil Number": "K584307327",
+   "Coil Weight": 3.842,
+   "Coil Age": 654,
+   "Actual Width": 90,
+   "Actual Thickness": 0.44,
+   "Actual Length": 827.3,
+   "Quality": "TSBH62",
+   "TDC": "HPL3",
+   "Order Date": "10/14/2023",
+   "Customer Code": [
+      392206,
+      100252,
+      "Berry PLC"
+   ]
+},
+ {
+   "Material Code": [
+      1000253,
+      8138188
+   ],
+   "Material Description": "PPGL COIL TSBM55 E67S 0.47X734",
+   "Product Code": [
+      "P3699",
+      "C01"
+   ],
+   "Product Name": "Aluminum Sheet Type B",
+   "Coil Number": "K878219844",
+   "Mother Coil Number": "K407837818",
+   "Coil Weight": 4.378,
+   "Coil Age": 792,
+   "Actual Width": 90,
+   "Actual Thickness": 2.05,
+   "Actual Length": 1708,
+   "Quality": "TSB67S",
+   "TDC": "HPL3",
+   "Order Date": "6/25/2025",
+   "Customer Code": [
+      147955,
+      100253,
+      "Watkins LLC"
+   ]
+},
+ {
+   "Material Code": [
+      1000254,
+      8697325
+   ],
+   "Material Description": "PPGL COIL TSBM55 HPL3 0.52X1084",
+   "Product Code": [
+      "P1722",
+      "C01"
+   ],
+   "Product Name": "Copper Sheet Type B",
+   "Coil Number": "K546200530",
+   "Mother Coil Number": "K512261177",
+   "Coil Weight": 5.294,
+   "Coil Age": 288,
+   "Actual Width": 152.4,
+   "Actual Thickness": 0.49,
+   "Actual Length": 2985,
+   "Quality": "Y550PL",
+   "TDC": "HPL3",
+   "Order Date": "12/10/2024",
+   "Customer Code": [
+      156290,
+      100254,
+      "May Inc"
+   ]
+},
+ {
+   "Material Code": [
+      1000255,
+      4656383
+   ],
+   "Material Description": "CRCA COIL TSBM55 C162 0.59X205",
+   "Product Code": [
+      "P4692",
+      "C01"
+   ],
+   "Product Name": "Aluminum Sheet Type C",
+   "Coil Number": "K863948847",
+   "Mother Coil Number": "K244899532",
+   "Coil Weight": 2.596,
+   "Coil Age": 330,
+   "Actual Width": 82,
+   "Actual Thickness": 1.47,
+   "Actual Length": 610.2,
+   "Quality": "TSBH62",
+   "TDC": "LG02",
+   "Order Date": "9/3/2024",
+   "Customer Code": [
+      298673,
+      100255,
+      "Palmer-Garcia"
+   ]
+},
+ {
+   "Material Code": [
+      1000256,
+      9868985
+   ],
+   "Material Description": "CRCA COIL TSB67S LG02 0.67X540",
+   "Product Code": [
+      "P3778",
+      "B28"
+   ],
+   "Product Name": "Copper Sheet Type B",
+   "Coil Number": "K780418131",
+   "Mother Coil Number": "K956836287",
+   "Coil Weight": 5.278,
+   "Coil Age": 784,
+   "Actual Width": 290,
+   "Actual Thickness": 2.39,
+   "Actual Length": 549.4,
+   "Quality": "Y550PL",
+   "TDC": "E67S",
+   "Order Date": "5/22/2025",
+   "Customer Code": [
+      965292,
+      100256,
+      "Ramirez-Olsen"
+   ]
+},
+ {
+   "Material Code": [
+      1000257,
+      1558247
+   ],
+   "Material Description": "PPGL COIL TSBH62 C162 0.84X540",
+   "Product Code": [
+      "P7687",
+      "B28"
+   ],
+   "Product Name": "Aluminum Sheet Type B",
+   "Coil Number": "K543413400",
+   "Mother Coil Number": "K270632655",
+   "Coil Weight": 0.971,
+   "Coil Age": 709,
+   "Actual Width": 90,
+   "Actual Thickness": 1.66,
+   "Actual Length": 2173.6,
+   "Quality": "Y550PL",
+   "TDC": "HPL3",
+   "Order Date": "1/26/2025",
+   "Customer Code": [
+      392526,
+      100257,
+      "Hill, Cruz and Khan"
+   ]
+},
+ {
+   "Material Code": [
+      1000258,
+      6280672
+   ],
+   "Material Description": "PPGL COIL TSB67S HPL3 0.98X938",
+   "Product Code": [
+      "P2646",
+      "C01"
+   ],
+   "Product Name": "Copper Sheet Type A",
+   "Coil Number": "K940473316",
+   "Mother Coil Number": "K124756413",
+   "Coil Weight": 2.152,
+   "Coil Age": 812,
+   "Actual Width": 290,
+   "Actual Thickness": 1.17,
+   "Actual Length": 737.7,
+   "Quality": "TSBM55",
+   "TDC": "LG02",
+   "Order Date": "2/7/2024",
+   "Customer Code": [
+      966125,
+      100258,
+      "Nicholson Group"
+   ]
+},
+ {
+   "Material Code": [
+      1000259,
+      3683608
+   ],
+   "Material Description": "CRCA COIL TSB67S LG02 0.99X678",
+   "Product Code": [
+      "P6003",
+      "B18"
+   ],
+   "Product Name": "Aluminum Sheet Type C",
+   "Coil Number": "K686700370",
+   "Mother Coil Number": "K294560054",
+   "Coil Weight": 3.24,
+   "Coil Age": 714,
+   "Actual Width": 152.4,
+   "Actual Thickness": 0.8,
+   "Actual Length": 2042.1,
+   "Quality": "TSBH62",
+   "TDC": "C162",
+   "Order Date": "7/2/2025",
+   "Customer Code": [
+      451298,
+      100259,
+      "Cox, Nelson and Frost"
+   ]
+},
+ {
+   "Material Code": [
+      1000260,
+      5351773
+   ],
+   "Material Description": "H&T COIL TSBH62 C162 0.59X418",
+   "Product Code": [
+      "P9287",
+      "C01"
+   ],
+   "Product Name": "Copper Sheet Type A",
+   "Coil Number": "K523242147",
+   "Mother Coil Number": "K992547103",
+   "Coil Weight": 4.587,
+   "Coil Age": 695,
+   "Actual Width": 90,
+   "Actual Thickness": 0.6,
+   "Actual Length": 2152.4,
+   "Quality": "TSBM55",
+   "TDC": "HPL3",
+   "Order Date": "11/4/2023",
+   "Customer Code": [
+      606297,
+      100260,
+      "Blake-Lara"
+   ]
+},
+ {
+   "Material Code": [
+      1000261,
+      4448290
+   ],
+   "Material Description": "CRCA COIL TSBM55 E67S 0.49X962",
+   "Product Code": [
+      "P4650",
+      "B18"
+   ],
+   "Product Name": "Steel Sheet Type B",
+   "Coil Number": "K230625439",
+   "Mother Coil Number": "K181734013",
+   "Coil Weight": 0.812,
+   "Coil Age": 157,
+   "Actual Width": 90,
+   "Actual Thickness": 2.31,
+   "Actual Length": 1863.1,
+   "Quality": "Y550PL",
+   "TDC": "C162",
+   "Order Date": "10/13/2024",
+   "Customer Code": [
+      974667,
+      100261,
+      "Mills, Richardson and Johnson"
+   ]
+},
+ {
+   "Material Code": [
+      1000262,
+      3096311
+   ],
+   "Material Description": "PPGL COIL TSB67S HPL3 1.05X807",
+   "Product Code": [
+      "P2240",
+      "B18"
+   ],
+   "Product Name": "Steel Sheet Type C",
+   "Coil Number": "K377332860",
+   "Mother Coil Number": "K904155569",
+   "Coil Weight": 2.541,
+   "Coil Age": 607,
+   "Actual Width": 1220,
+   "Actual Thickness": 0.66,
+   "Actual Length": 1736.7,
+   "Quality": "TSB67S",
+   "TDC": "E67S",
+   "Order Date": "6/30/2025",
+   "Customer Code": [
+      652225,
+      100262,
+      "Soto-Martinez"
+   ]
+},
+ {
+   "Material Code": [
+      1000263,
+      3983018
+   ],
+   "Material Description": "CRCA COIL TSB67S LG02 0.6X886",
+   "Product Code": [
+      "P2527",
+      "B18"
+   ],
+   "Product Name": "Copper Sheet Type B",
+   "Coil Number": "K750469868",
+   "Mother Coil Number": "K536705106",
+   "Coil Weight": 5.238,
+   "Coil Age": 541,
+   "Actual Width": 290,
+   "Actual Thickness": 1.62,
+   "Actual Length": 159.1,
+   "Quality": "TSBM55",
+   "TDC": "C162",
+   "Order Date": "1/6/2024",
+   "Customer Code": [
+      343598,
+      100263,
+      "Davis, Moore and Thompson"
+   ]
+},
+ {
+   "Material Code": [
+      1000264,
+      9072289
+   ],
+   "Material Description": "PPGL COIL TSBM55 E67S 0.55X818",
+   "Product Code": [
+      "P8961",
+      "C01"
+   ],
+   "Product Name": "Steel Sheet Type B",
+   "Coil Number": "K309024185",
+   "Mother Coil Number": "K584733021",
+   "Coil Weight": 4.975,
+   "Coil Age": 770,
+   "Actual Width": 290,
+   "Actual Thickness": 2.4,
+   "Actual Length": 1695.7,
+   "Quality": "TSBH62",
+   "TDC": "HPL3",
+   "Order Date": "6/30/2025",
+   "Customer Code": [
+      846803,
+      100264,
+      "Jimenez, Horton and Koch"
+   ]
+},
+ {
+   "Material Code": [
+      1000265,
+      7486324
+   ],
+   "Material Description": "PPGL COIL TSBM55 HPL3 0.36X351",
+   "Product Code": [
+      "P2389",
+      "C01"
+   ],
+   "Product Name": "Aluminum Sheet Type C",
+   "Coil Number": "K460609399",
+   "Mother Coil Number": "K609339689",
+   "Coil Weight": 2.376,
+   "Coil Age": 692,
+   "Actual Width": 82,
+   "Actual Thickness": 1.51,
+   "Actual Length": 2094.3,
+   "Quality": "TSBH62",
+   "TDC": "E67S",
+   "Order Date": "8/28/2023",
+   "Customer Code": [
+      177979,
+      100265,
+      "Steele-Smith"
+   ]
+},
+ {
+   "Material Code": [
+      1000266,
+      9321608
+   ],
+   "Material Description": "CRCA COIL TSBM55 LG02 0.33X570",
+   "Product Code": [
+      "P6717",
+      "B28"
+   ],
+   "Product Name": "Aluminum Sheet Type B",
+   "Coil Number": "K430265869",
+   "Mother Coil Number": "K793394027",
+   "Coil Weight": 5.187,
+   "Coil Age": 338,
+   "Actual Width": 90,
+   "Actual Thickness": 0.59,
+   "Actual Length": 280.2,
+   "Quality": "Y550PL",
+   "TDC": "E67S",
+   "Order Date": "7/3/2024",
+   "Customer Code": [
+      344847,
+      100266,
+      "Thomas, Cook and Howard"
+   ]
+},
+ {
+   "Material Code": [
+      1000267,
+      6204434
+   ],
+   "Material Description": "H&T COIL TSB67S C162 0.57X599",
+   "Product Code": [
+      "P1594",
+      "B28"
+   ],
+   "Product Name": "Aluminum Sheet Type A",
+   "Coil Number": "K623122967",
+   "Mother Coil Number": "K619128198",
+   "Coil Weight": 5.301,
+   "Coil Age": 596,
+   "Actual Width": 90,
+   "Actual Thickness": 1.26,
+   "Actual Length": 416.2,
+   "Quality": "TSBM55",
+   "TDC": "HPL3",
+   "Order Date": "3/28/2025",
+   "Customer Code": [
+      989608,
+      100267,
+      "Smith-Mendoza"
+   ]
+},
+ {
+   "Material Code": [
+      1000268,
+      1729203
+   ],
+   "Material Description": "CRCA COIL TSB67S LG02 1.18X493",
+   "Product Code": [
+      "P8235",
+      "B18"
+   ],
+   "Product Name": "Copper Sheet Type A",
+   "Coil Number": "K788271250",
+   "Mother Coil Number": "K532053852",
+   "Coil Weight": 3.964,
+   "Coil Age": 248,
+   "Actual Width": 82,
+   "Actual Thickness": 0.53,
+   "Actual Length": 1988.9,
+   "Quality": "Y550PL",
+   "TDC": "C162",
+   "Order Date": "3/18/2025",
+   "Customer Code": [
+      374516,
+      100268,
+      "Gomez LLC"
+   ]
+},
+ {
+   "Material Code": [
+      1000269,
+      9445348
+   ],
+   "Material Description": "CRCA COIL TSBM55 E67S 0.58X987",
+   "Product Code": [
+      "P4875",
+      "B18"
+   ],
+   "Product Name": "Aluminum Sheet Type B",
+   "Coil Number": "K827983589",
+   "Mother Coil Number": "K935610781",
+   "Coil Weight": 3.72,
+   "Coil Age": 640,
+   "Actual Width": 82,
+   "Actual Thickness": 0.43,
+   "Actual Length": 1499,
+   "Quality": "Y550PL",
+   "TDC": "HPL3",
+   "Order Date": "10/16/2024",
+   "Customer Code": [
+      748823,
+      100269,
+      "Johnson-Hernandez"
+   ]
+},
+ {
+   "Material Code": [
+      1000270,
+      5888627
+   ],
+   "Material Description": "PPGL COIL TSB67S LG02 0.98X200",
+   "Product Code": [
+      "P4787",
+      "B18"
+   ],
+   "Product Name": "Aluminum Sheet Type A",
+   "Coil Number": "K747614501",
+   "Mother Coil Number": "K918995824",
+   "Coil Weight": 4.46,
+   "Coil Age": 709,
+   "Actual Width": 90,
+   "Actual Thickness": 0.39,
+   "Actual Length": 647.6,
+   "Quality": "TSB67S",
+   "TDC": "HPL3",
+   "Order Date": "8/12/2023",
+   "Customer Code": [
+      729535,
+      100270,
+      "Sims and Sons"
+   ]
+},
+ {
+   "Material Code": [
+      1000271,
+      7207910
+   ],
+   "Material Description": "PPGL COIL TSB67S LG02 0.74X507",
+   "Product Code": [
+      "P9451",
+      "B18"
+   ],
+   "Product Name": "Copper Sheet Type C",
+   "Coil Number": "K101593610",
+   "Mother Coil Number": "K988362399",
+   "Coil Weight": 1.787,
+   "Coil Age": 184,
+   "Actual Width": 1220,
+   "Actual Thickness": 0.35,
+   "Actual Length": 2230.2,
+   "Quality": "TSBM55",
+   "TDC": "C162",
+   "Order Date": "3/4/2024",
+   "Customer Code": [
+      969310,
+      100271,
+      "Terry PLC"
+   ]
+},
+ {
+   "Material Code": [
+      1000272,
+      8982645
+   ],
+   "Material Description": "CRCA COIL TSBH62 E67S 0.47X960",
+   "Product Code": [
+      "P7824",
+      "B18"
+   ],
+   "Product Name": "Aluminum Sheet Type C",
+   "Coil Number": "K879454060",
+   "Mother Coil Number": "K681903176",
+   "Coil Weight": 0.869,
+   "Coil Age": 907,
+   "Actual Width": 152.4,
+   "Actual Thickness": 0.93,
+   "Actual Length": 2295.1,
+   "Quality": "TSBM55",
+   "TDC": "HPL3",
+   "Order Date": "8/17/2024",
+   "Customer Code": [
+      663733,
+      100272,
+      "Macdonald, Brown and Woods"
+   ]
+},
+ {
+   "Material Code": [
+      1000273,
+      7445550
+   ],
+   "Material Description": "PPGL COIL TSBM55 E67S 0.7X304",
+   "Product Code": [
+      "P3999",
+      "B28"
+   ],
+   "Product Name": "Steel Sheet Type B",
+   "Coil Number": "K694980770",
+   "Mother Coil Number": "K286042678",
+   "Coil Weight": 2.009,
+   "Coil Age": 412,
+   "Actual Width": 1220,
+   "Actual Thickness": 0.33,
+   "Actual Length": 2172.5,
+   "Quality": "TSBM55",
+   "TDC": "HPL3",
+   "Order Date": "2/22/2025",
+   "Customer Code": [
+      930900,
+      100273,
+      "Hall-Skinner"
+   ]
+},
+ {
+   "Material Code": [
+      1000274,
+      9264723
+   ],
+   "Material Description": "CRCA COIL TSB67S LG02 1.07X1136",
+   "Product Code": [
+      "P3400",
+      "C01"
+   ],
+   "Product Name": "Aluminum Sheet Type C",
+   "Coil Number": "K397303471",
+   "Mother Coil Number": "K229224439",
+   "Coil Weight": 2.019,
+   "Coil Age": 272,
+   "Actual Width": 90,
+   "Actual Thickness": 1.36,
+   "Actual Length": 2827.2,
+   "Quality": "Y550PL",
+   "TDC": "LG02",
+   "Order Date": "1/14/2024",
+   "Customer Code": [
+      342911,
+      100274,
+      "Martinez Ltd"
+   ]
+},
+ {
+   "Material Code": [
+      1000275,
+      7620014
+   ],
+   "Material Description": "CRCA COIL TSB67S LG02 1.08X694",
+   "Product Code": [
+      "P2040",
+      "B18"
+   ],
+   "Product Name": "Aluminum Sheet Type C",
+   "Coil Number": "K348959066",
+   "Mother Coil Number": "K315190308",
+   "Coil Weight": 1.04,
+   "Coil Age": 848,
+   "Actual Width": 82,
+   "Actual Thickness": 0.49,
+   "Actual Length": 1221.6,
+   "Quality": "TSB67S",
+   "TDC": "HPL3",
+   "Order Date": "10/17/2023",
+   "Customer Code": [
+      129223,
+      100275,
+      "Andrews, Barnes and Moore"
+   ]
+},
+ {
+   "Material Code": [
+      1000276,
+      7231185
+   ],
+   "Material Description": "CRCA COIL TSBM55 E67S 0.76X1232",
+   "Product Code": [
+      "P3134",
+      "B18"
+   ],
+   "Product Name": "Aluminum Sheet Type A",
+   "Coil Number": "K726294286",
+   "Mother Coil Number": "K965683662",
+   "Coil Weight": 3.643,
+   "Coil Age": 164,
+   "Actual Width": 82,
+   "Actual Thickness": 0.96,
+   "Actual Length": 1866.7,
+   "Quality": "TSB67S",
+   "TDC": "HPL3",
+   "Order Date": "1/8/2025",
+   "Customer Code": [
+      585904,
+      100276,
+      "Smith-Turner"
+   ]
+},
+ {
+   "Material Code": [
+      1000277,
+      8955539
+   ],
+   "Material Description": "CRCA COIL TSBM55 E67S 0.69X187",
+   "Product Code": [
+      "P5198",
+      "B28"
+   ],
+   "Product Name": "Steel Sheet Type C",
+   "Coil Number": "K163930126",
+   "Mother Coil Number": "K240681568",
+   "Coil Weight": 4.552,
+   "Coil Age": 940,
+   "Actual Width": 82,
+   "Actual Thickness": 1.27,
+   "Actual Length": 1571.4,
+   "Quality": "TSBH62",
+   "TDC": "HPL3",
+   "Order Date": "9/21/2024",
+   "Customer Code": [
+      815162,
+      100277,
+      "Lewis-Campbell"
+   ]
+},
+ {
+   "Material Code": [
+      1000278,
+      3466402
+   ],
+   "Material Description": "PPGL COIL TSBM55 C162 0.31X118",
+   "Product Code": [
+      "P5072",
+      "C01"
+   ],
+   "Product Name": "Copper Sheet Type C",
+   "Coil Number": "K291108661",
+   "Mother Coil Number": "K773144433",
+   "Coil Weight": 5.392,
+   "Coil Age": 139,
+   "Actual Width": 1220,
+   "Actual Thickness": 1.79,
+   "Actual Length": 1303.3,
+   "Quality": "TSB67S",
+   "TDC": "HPL3",
+   "Order Date": "3/12/2025",
+   "Customer Code": [
+      781696,
+      100278,
+      "Barron PLC"
+   ]
+},
+ {
+   "Material Code": [
+      1000279,
+      2095160
+   ],
+   "Material Description": "H&T COIL TSBH62 C162 0.36X145",
+   "Product Code": [
+      "P7165",
+      "B18"
+   ],
+   "Product Name": "Copper Sheet Type B",
+   "Coil Number": "K241060898",
+   "Mother Coil Number": "K408578482",
+   "Coil Weight": 1.911,
+   "Coil Age": 160,
+   "Actual Width": 290,
+   "Actual Thickness": 2.06,
+   "Actual Length": 529.3,
+   "Quality": "TSBH62",
+   "TDC": "E67S",
+   "Order Date": "6/9/2024",
+   "Customer Code": [
+      902145,
+      100279,
+      "Massey, Brooks and Thomas"
+   ]
+},
+ {
+   "Material Code": [
+      1000280,
+      5327932
+   ],
+   "Material Description": "H&T COIL TSB67S E67S 0.35X448",
+   "Product Code": [
+      "P2335",
+      "B18"
+   ],
+   "Product Name": "Steel Sheet Type A",
+   "Coil Number": "K203429365",
+   "Mother Coil Number": "K167114475",
+   "Coil Weight": 4.977,
+   "Coil Age": 406,
+   "Actual Width": 152.4,
+   "Actual Thickness": 2.48,
+   "Actual Length": 1879.6,
+   "Quality": "TSBM55",
+   "TDC": "LG02",
+   "Order Date": "2/10/2025",
+   "Customer Code": [
+      832533,
+      100280,
+      "Glass Group"
+   ]
+},
+ {
+   "Material Code": [
+      1000281,
+      9365689
+   ],
+   "Material Description": "H&T COIL TSBM55 C162 1.15X473",
+   "Product Code": [
+      "P7558",
+      "B28"
+   ],
+   "Product Name": "Aluminum Sheet Type A",
+   "Coil Number": "K140871371",
+   "Mother Coil Number": "K838177266",
+   "Coil Weight": 5.239,
+   "Coil Age": 347,
+   "Actual Width": 152.4,
+   "Actual Thickness": 0.83,
+   "Actual Length": 2807,
+   "Quality": "TSB67S",
+   "TDC": "C162",
+   "Order Date": "11/15/2023",
+   "Customer Code": [
+      629854,
+      100281,
+      "Wong PLC"
+   ]
+},
+ {
+   "Material Code": [
+      1000282,
+      4873720
+   ],
+   "Material Description": "PPGL COIL TSBM55 HPL3 0.34X1099",
+   "Product Code": [
+      "P2293",
+      "C01"
+   ],
+   "Product Name": "Steel Sheet Type B",
+   "Coil Number": "K652320755",
+   "Mother Coil Number": "K641828053",
+   "Coil Weight": 5.314,
+   "Coil Age": 831,
+   "Actual Width": 82,
+   "Actual Thickness": 0.84,
+   "Actual Length": 2753.4,
+   "Quality": "TSBM55",
+   "TDC": "E67S",
+   "Order Date": "4/22/2024",
+   "Customer Code": [
+      531738,
+      100282,
+      "Wilson-Johnson"
+   ]
+},
+ {
+   "Material Code": [
+      1000283,
+      1929606
+   ],
+   "Material Description": "CRCA COIL TSBH62 LG02 0.31X551",
+   "Product Code": [
+      "P6920",
+      "B18"
+   ],
+   "Product Name": "Steel Sheet Type B",
+   "Coil Number": "K410916779",
+   "Mother Coil Number": "K932496194",
+   "Coil Weight": 5.627,
+   "Coil Age": 946,
+   "Actual Width": 82,
+   "Actual Thickness": 2.42,
+   "Actual Length": 1781.7,
+   "Quality": "TSBH62",
+   "TDC": "E67S",
+   "Order Date": "5/12/2025",
+   "Customer Code": [
+      343503,
+      100283,
+      "Taylor-Taylor"
+   ]
+},
+ {
+   "Material Code": [
+      1000284,
+      1274203
+   ],
+   "Material Description": "CRCA COIL TSBM55 E67S 0.88X162",
+   "Product Code": [
+      "P6483",
+      "C01"
+   ],
+   "Product Name": "Copper Sheet Type A",
+   "Coil Number": "K410659427",
+   "Mother Coil Number": "K805240869",
+   "Coil Weight": 0.65,
+   "Coil Age": 390,
+   "Actual Width": 82,
+   "Actual Thickness": 0.42,
+   "Actual Length": 477.9,
+   "Quality": "TSBM55",
+   "TDC": "LG02",
+   "Order Date": "5/26/2024",
+   "Customer Code": [
+      291240,
+      100284,
+      "Williams-Page"
+   ]
+},
+ {
+   "Material Code": [
+      1000285,
+      3228010
+   ],
+   "Material Description": "CRCA COIL TSBH62 LG02 1.0X595",
+   "Product Code": [
+      "P2676",
+      "C01"
+   ],
+   "Product Name": "Aluminum Sheet Type C",
+   "Coil Number": "K852855197",
+   "Mother Coil Number": "K152845844",
+   "Coil Weight": 0.788,
+   "Coil Age": 348,
+   "Actual Width": 290,
+   "Actual Thickness": 0.42,
+   "Actual Length": 1719.2,
+   "Quality": "TSBM55",
+   "TDC": "HPL3",
+   "Order Date": "5/19/2024",
+   "Customer Code": [
+      398952,
+      100285,
+      "Dixon, Bender and Robinson"
+   ]
+},
+ {
+   "Material Code": [
+      1000286,
+      1054299
+   ],
+   "Material Description": "PPGL COIL TSB67S E67S 0.48X305",
+   "Product Code": [
+      "P4496",
+      "B28"
+   ],
+   "Product Name": "Steel Sheet Type A",
+   "Coil Number": "K613436594",
+   "Mother Coil Number": "K209868195",
+   "Coil Weight": 3.399,
+   "Coil Age": 811,
+   "Actual Width": 82,
+   "Actual Thickness": 1,
+   "Actual Length": 823.4,
+   "Quality": "Y550PL",
+   "TDC": "LG02",
+   "Order Date": "6/18/2025",
+   "Customer Code": [
+      984661,
+      100286,
+      "Fox, Howell and Lopez"
+   ]
+},
+ {
+   "Material Code": [
+      1000287,
+      3037720
+   ],
+   "Material Description": "H&T COIL TSB67S HPL3 0.66X887",
+   "Product Code": [
+      "P5048",
+      "B28"
+   ],
+   "Product Name": "Steel Sheet Type C",
+   "Coil Number": "K890680230",
+   "Mother Coil Number": "K483050567",
+   "Coil Weight": 5.869,
+   "Coil Age": 264,
+   "Actual Width": 82,
+   "Actual Thickness": 0.34,
+   "Actual Length": 1503.8,
+   "Quality": "TSB67S",
+   "TDC": "LG02",
+   "Order Date": "8/1/2024",
+   "Customer Code": [
+      295131,
+      100287,
+      "Adams, Gomez and Juarez"
+   ]
+},
+ {
+   "Material Code": [
+      1000288,
+      2549378
+   ],
+   "Material Description": "CRCA COIL TSBH62 LG02 1.17X214",
+   "Product Code": [
+      "P5381",
+      "C01"
+   ],
+   "Product Name": "Copper Sheet Type B",
+   "Coil Number": "K881676852",
+   "Mother Coil Number": "K840734266",
+   "Coil Weight": 5.41,
+   "Coil Age": 871,
+   "Actual Width": 90,
+   "Actual Thickness": 1.83,
+   "Actual Length": 2450.7,
+   "Quality": "Y550PL",
+   "TDC": "E67S",
+   "Order Date": "2/26/2024",
+   "Customer Code": [
+      919371,
+      100288,
+      "Fitzgerald and Sons"
+   ]
+},
+ {
+   "Material Code": [
+      1000289,
+      6562732
+   ],
+   "Material Description": "H&T COIL TSBM55 HPL3 0.61X570",
+   "Product Code": [
+      "P9703",
+      "C01"
+   ],
+   "Product Name": "Copper Sheet Type A",
+   "Coil Number": "K314587352",
+   "Mother Coil Number": "K587801151",
+   "Coil Weight": 1.119,
+   "Coil Age": 440,
+   "Actual Width": 290,
+   "Actual Thickness": 0.43,
+   "Actual Length": 1571.9,
+   "Quality": "TSBM55",
+   "TDC": "C162",
+   "Order Date": "4/14/2024",
+   "Customer Code": [
+      790776,
+      100289,
+      "Ponce, Chen and Lee"
+   ]
+},
+ {
+   "Material Code": [
+      1000290,
+      8131933
+   ],
+   "Material Description": "H&T COIL TSBH62 C162 0.72X1002",
+   "Product Code": [
+      "P3736",
+      "B28"
+   ],
+   "Product Name": "Steel Sheet Type A",
+   "Coil Number": "K715267188",
+   "Mother Coil Number": "K109972256",
+   "Coil Weight": 1.375,
+   "Coil Age": 559,
+   "Actual Width": 290,
+   "Actual Thickness": 1.65,
+   "Actual Length": 1219,
+   "Quality": "TSB67S",
+   "TDC": "HPL3",
+   "Order Date": "11/22/2023",
+   "Customer Code": [
+      247867,
+      100290,
+      "Wallace Group"
+   ]
+},
+ {
+   "Material Code": [
+      1000291,
+      6142745
+   ],
+   "Material Description": "PPGL COIL TSB67S HPL3 0.96X1008",
+   "Product Code": [
+      "P9980",
+      "C01"
+   ],
+   "Product Name": "Steel Sheet Type B",
+   "Coil Number": "K173696007",
+   "Mother Coil Number": "K576506181",
+   "Coil Weight": 2.091,
+   "Coil Age": 764,
+   "Actual Width": 90,
+   "Actual Thickness": 0.58,
+   "Actual Length": 2702.7,
+   "Quality": "TSBM55",
+   "TDC": "E67S",
+   "Order Date": "5/21/2024",
+   "Customer Code": [
+      160039,
+      100291,
+      "Baker-Jordan"
+   ]
+},
+ {
+   "Material Code": [
+      1000292,
+      6812522
+   ],
+   "Material Description": "PPGL COIL TSB67S C162 1.03X413",
+   "Product Code": [
+      "P3287",
+      "B18"
+   ],
+   "Product Name": "Aluminum Sheet Type B",
+   "Coil Number": "K835545194",
+   "Mother Coil Number": "K830878707",
+   "Coil Weight": 5.26,
+   "Coil Age": 112,
+   "Actual Width": 90,
+   "Actual Thickness": 1.84,
+   "Actual Length": 1114.2,
+   "Quality": "Y550PL",
+   "TDC": "C162",
+   "Order Date": "3/24/2024",
+   "Customer Code": [
+      297271,
+      100292,
+      "Davis LLC"
+   ]
+},
+ {
+   "Material Code": [
+      1000293,
+      1083226
+   ],
+   "Material Description": "H&T COIL TSBH62 C162 0.72X411",
+   "Product Code": [
+      "P2708",
+      "B28"
+   ],
+   "Product Name": "Copper Sheet Type B",
+   "Coil Number": "K395687404",
+   "Mother Coil Number": "K585034610",
+   "Coil Weight": 1.667,
+   "Coil Age": 435,
+   "Actual Width": 1220,
+   "Actual Thickness": 1.96,
+   "Actual Length": 2205.8,
+   "Quality": "TSBM55",
+   "TDC": "HPL3",
+   "Order Date": "8/21/2023",
+   "Customer Code": [
+      715779,
+      100293,
+      "Macdonald PLC"
+   ]
+},
+ {
+   "Material Code": [
+      1000294,
+      7230702
+   ],
+   "Material Description": "CRCA COIL TSBM55 C162 0.48X431",
+   "Product Code": [
+      "P6566",
+      "B18"
+   ],
+   "Product Name": "Steel Sheet Type B",
+   "Coil Number": "K417854392",
+   "Mother Coil Number": "K342853977",
+   "Coil Weight": 5.11,
+   "Coil Age": 963,
+   "Actual Width": 1220,
+   "Actual Thickness": 0.8,
+   "Actual Length": 647.7,
+   "Quality": "Y550PL",
+   "TDC": "C162",
+   "Order Date": "12/9/2024",
+   "Customer Code": [
+      938567,
+      100294,
+      "Jones PLC"
+   ]
+},
+ {
+   "Material Code": [
+      1000295,
+      2237477
+   ],
+   "Material Description": "PPGL COIL TSB67S LG02 0.85X973",
+   "Product Code": [
+      "P8949",
+      "C01"
+   ],
+   "Product Name": "Aluminum Sheet Type B",
+   "Coil Number": "K162907235",
+   "Mother Coil Number": "K590621605",
+   "Coil Weight": 1.613,
+   "Coil Age": 781,
+   "Actual Width": 1220,
+   "Actual Thickness": 1.88,
+   "Actual Length": 2415.4,
+   "Quality": "TSB67S",
+   "TDC": "C162",
+   "Order Date": "9/12/2024",
+   "Customer Code": [
+      399202,
+      100295,
+      "Thompson LLC"
+   ]
+},
+ {
+   "Material Code": [
+      1000296,
+      7083383
+   ],
+   "Material Description": "PPGL COIL TSB67S C162 1.18X859",
+   "Product Code": [
+      "P2517",
+      "C01"
+   ],
+   "Product Name": "Aluminum Sheet Type C",
+   "Coil Number": "K124498948",
+   "Mother Coil Number": "K314792785",
+   "Coil Weight": 1.944,
+   "Coil Age": 858,
+   "Actual Width": 1220,
+   "Actual Thickness": 1.68,
+   "Actual Length": 1715.2,
+   "Quality": "TSB67S",
+   "TDC": "LG02",
+   "Order Date": "3/13/2024",
+   "Customer Code": [
+      592345,
+      100296,
+      "Caldwell, Rivera and Miller"
+   ]
+},
+ {
+   "Material Code": [
+      1000297,
+      9996590
+   ],
+   "Material Description": "CRCA COIL TSB67S E67S 0.92X789",
+   "Product Code": [
+      "P8440",
+      "B28"
+   ],
+   "Product Name": "Copper Sheet Type A",
+   "Coil Number": "K989846602",
+   "Mother Coil Number": "K788464067",
+   "Coil Weight": 4.853,
+   "Coil Age": 814,
+   "Actual Width": 90,
+   "Actual Thickness": 0.62,
+   "Actual Length": 2217.4,
+   "Quality": "TSB67S",
+   "TDC": "E67S",
+   "Order Date": "9/30/2023",
+   "Customer Code": [
+      305797,
+      100297,
+      "Anderson, Clark and Benson"
+   ]
+},
+ {
+   "Material Code": [
+      1000298,
+      4454606
+   ],
+   "Material Description": "PPGL COIL TSBM55 E67S 0.81X828",
+   "Product Code": [
+      "P4085",
+      "B18"
+   ],
+   "Product Name": "Copper Sheet Type C",
+   "Coil Number": "K794426564",
+   "Mother Coil Number": "K595793656",
+   "Coil Weight": 2.389,
+   "Coil Age": 771,
+   "Actual Width": 152.4,
+   "Actual Thickness": 1.15,
+   "Actual Length": 824.8,
+   "Quality": "Y550PL",
+   "TDC": "HPL3",
+   "Order Date": "11/27/2024",
+   "Customer Code": [
+      559070,
+      100298,
+      "Reed, Warren and Valdez"
+   ]
+},
+ {
+   "Material Code": [
+      1000299,
+      4064591
+   ],
+   "Material Description": "PPGL COIL TSB67S HPL3 0.54X436",
+   "Product Code": [
+      "P7762",
+      "B18"
+   ],
+   "Product Name": "Steel Sheet Type C",
+   "Coil Number": "K801399087",
+   "Mother Coil Number": "K429814496",
+   "Coil Weight": 3.358,
+   "Coil Age": 410,
+   "Actual Width": 90,
+   "Actual Thickness": 0.82,
+   "Actual Length": 2262.1,
+   "Quality": "TSBH62",
+   "TDC": "LG02",
+   "Order Date": "3/21/2024",
+   "Customer Code": [
+      446473,
+      100299,
+      "Owen PLC"
+   ]
+}
+]

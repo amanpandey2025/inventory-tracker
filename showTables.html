@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Show Table</title>
+  <!-- Include DataTables CSS and jQuery + DataTables JS for interactive table features:contentReference[oaicite:6]{index=6} -->
+  <link rel="stylesheet" href="https://cdn.datatables.net/1.13.2/css/jquery.dataTables.min.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://cdn.datatables.net/1.13.2/js/jquery.dataTables.min.js"></script>
+  <!-- Custom CSS for styling -->
+  <link rel="stylesheet" href="showTables.css">
+  <!-- CSS -->
+<link rel="stylesheet" href="showTable.css" />
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+
+<!-- JS -->
+<script src="showTable.js" defer></script>
+
+</head>
+<body>
+  <h1>Inventory Show Table</h1>
+  <button id="backButton" onclick="window.location.href='index.html'">Back</button>
+  <!-- Table Container -->
+<div id="filteredTableContainer"></div>
+
+
+  <div id="filters">
+    Year: 
+    <select id="yearFilter"><option value="">All</option></select>
+    &nbsp;&nbsp;
+    Exclude TDC: 
+    <select id="tdcFilter" multiple></select>
+  </div>
+  
+  <div id="summary">Showing 0 records (Total Weight: 0)</div>
+  
+  <table id="showTable" class="display">
+    <thead>
+      <tr>
+        <th>Material Code</th>
+        <th>Description</th>
+        <th>Product Name</th>
+        <th>Coil Number</th>
+        <th>Weight</th>
+        <th>TDC</th>
+        <th>Order Date</th>
+        <th>Storage Loc</th>
+        <th>Sales Org</th>
+      </tr>
+    </thead>
+    <tbody id="tableBody"></tbody>
+  </table>
+  <script src="showTable.js"></script>
+</body>
+</html>
